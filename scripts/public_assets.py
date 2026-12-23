@@ -34,7 +34,7 @@ def inside(directory, name):
     return p
 
 
-def download(url, dest, expected, size=None, *, source=None):
+def download(url, dest, expected, size=None, *, source=None, ceiling=150_000_000):
     dest.parent.mkdir(parents=True, exist_ok=True)
     if dest.exists():
         if sha(dest) != expected:
@@ -60,7 +60,7 @@ def download(url, dest, expected, size=None, *, source=None):
                     with tmp.open("ab" if resume else "wb") as f:
                         while chunk := response.read(1024 * 512):
                             f.write(chunk)
-                            if f.tell() > (size or 150_000_000):
+                            if f.tell() > (size or ceiling):
                                 raise ValueError("Input larger than expected")
             if (size and tmp.stat().st_size != size) or sha(tmp) != expected:
                 raise ValueError(f"SHA-256 mismatch: {dest.name}")

@@ -47,7 +47,7 @@ REQUIRED_PATHS = (
     "docs/EXPERIMENTS.md",
 )
 TEXT_SUFFIXES = {
-    ".c", ".conf", ".cpp", ".css", ".csv", ".env", ".go", ".h", ".html",
+    ".c", ".cmd", ".conf", ".cpp", ".css", ".csv", ".env", ".go", ".h", ".html",
     ".ini", ".java", ".js", ".json", ".jsonl", ".jsx", ".md", ".properties",
     ".ps1", ".py", ".rb", ".rs", ".sh", ".sql", ".toml", ".ts", ".tsx",
     ".txt", ".vue", ".xml", ".yaml", ".yml",

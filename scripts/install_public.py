@@ -104,9 +104,10 @@ def main():
         if args.restore_only:
             print("Local inputs, PDF audit and retrieval replay are ready in .runtime/public.")
             return
+        if not (ROOT / ".local_runtime/native/package-readiness.json").exists():
+            py("prepare-native-packages")
         if not (STATE / "build.ok").exists() or not (ROOT / "frontend/node_modules/vite/bin/vite.js").is_file() or not (
                 ROOT / "backend-java/target/finsight-api-3.1.0.jar").is_file():
-            py("prepare-native-packages")
             run([shutil.which("npm.cmd"), "--prefix", "frontend", "ci", "--no-audit", "--no-fund"], "Vue dependencies")
             run([shutil.which("mvn.cmd"), "-B", "-ntp", "-f", "backend-java/pom.xml", "package"], "Spring Boot")
             (STATE / "build.ok").write_text("v1")

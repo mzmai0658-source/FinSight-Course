@@ -12,7 +12,7 @@ def require(test, message):
         raise RuntimeError(message)
 
 
-def check(versions=False, online=False):
+def check(versions=False, online=False, check_pdfs=False):
     cfg, env = config()
     ports = cfg["ports"]
     base = "http://127.0.0.1:"
@@ -73,6 +73,27 @@ def check(versions=False, online=False):
             if state != initial["version"]:
                 select(initial)
     inspect(initial)
+
+    if check_pdfs:
+        from hashlib import sha256
+        expected = {v["source_sha256"]: (v["stock_code"], v["year"], v["period"])
+                    for v in load(ROOT / "datasets/disclosures-134.json")}
+        verified = set()
+        for page in range(1, (initial["reports"] + 11) // 12 + 1):
+            listing = call(f"/materials/financial?page={page}&size=12")
+            require(listing["dataset"]["dataVersion"] == initial["version"], "Active version changed")
+            for row in listing["records"]:
+                code, year, period = row["stockCode"], row["reportYear"], row["reportPeriod"]
+                require(expected[row["sha256"]] == (code, year, period), "Source metadata mismatch")
+                pdf = get(api + f"/materials/financial/{code}/{year}/{period}/file")
+                require(pdf.headers.get("Content-Type", "").split(";")[0] == "application/pdf"
+                        and sha256(pdf.content).hexdigest() == row["sha256"], "Source digest mismatch")
+                verified.add(row["sha256"])
+                if len(verified) % 25 == 0:
+                    print("Checked PDF downloads", len(verified), flush=True)
+        require(len(verified) == initial["reports"], "Incomplete PDF coverage")
+        print("Verified PDF downloads", len(verified))
+        write(STATE / "pdf-check.json", dict(dataset=initial["dataset"], matched=len(verified)))
     report = dict(versions=checked, batches=len(items), pairs=pairs["count"], health=checks,
                   verified=load(STATE / "verified.json")["count"])
     require(report["verified"] == 180, "Missing core PDF checks")
@@ -89,5 +110,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--versions", action="store_true")
     parser.add_argument("--online", action="store_true")
+    parser.add_argument("--pdfs", action="store_true")
     args = parser.parse_args()
-    check(args.versions, args.online)
+    check(args.versions, args.online, args.pdfs)

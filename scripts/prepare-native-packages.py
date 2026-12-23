@@ -1,5 +1,5 @@
 """准备验收使用的固定版本本机依赖，避免跟随最新版产生环境漂移。"""
-import hashlib,json,sys,urllib.request,zipfile,zlib
+import hashlib,json,sys,zipfile,zlib
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 
@@ -9,13 +9,8 @@ def main():
     for item in manifest['packages']:
         target=folder/item['url'].rsplit('/',1)[-1]
         if not target.exists():
-            partial=target.with_suffix(target.suffix+'.partial')
-            request=urllib.request.Request(item['url'],headers={'User-Agent':'FinSight-native-setup'})
-            with urllib.request.urlopen(request,timeout=60) as response,partial.open('wb') as output:
-                while block:=response.read(1024*1024):output.write(block)
-            if hashlib.sha256(partial.read_bytes()).hexdigest()!=item['sha256']:
-                raise RuntimeError('Native package checksum mismatch; no extraction performed')
-            partial.replace(target)
+            from public_assets import download
+            download(item["url"], target, item["sha256"], ceiling=300_000_000)
         if hashlib.sha256(target.read_bytes()).hexdigest()!=item['sha256']:
             raise RuntimeError('Existing native package checksum mismatch')
         destination=folder/item['name'];destination.mkdir(exist_ok=True)
