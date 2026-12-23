@@ -1,0 +1,1342 @@
+[
+  {
+    "stock_code": "000333",
+    "company": "美的集团",
+    "year": 2023,
+    "period": "FY",
+    "page_count": 291,
+    "source_sha256": "22f4915d91ada74a37eab8d074aef4c15420f3b1a8b5f5bd5777c00f97d58b86",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-03-28/1219429374.PDF",
+    "source_path": "data_root/financial_reports/submissions/22f4915d91ada74a37eab8d074aef4c15420f3b1a8b5f5bd5777c00f97d58b86.pdf"
+  },
+  {
+    "stock_code": "000333",
+    "company": "美的集团",
+    "year": 2023,
+    "period": "HY",
+    "page_count": 207,
+    "source_sha256": "bb754f075aa243e18debeb9d42d4e09116cd644192a33c3da83680f38281894f",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-08-31/1217718574.PDF",
+    "source_path": "data_root/financial_reports/submissions/bb754f075aa243e18debeb9d42d4e09116cd644192a33c3da83680f38281894f.pdf"
+  },
+  {
+    "stock_code": "000333",
+    "company": "美的集团",
+    "year": 2023,
+    "period": "Q1",
+    "page_count": 10,
+    "source_sha256": "a292fe0c0abeb8d47e4db0868bf9e398a19cd47f75d6d14937013bd344cbfb74",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-04-29/1216695016.PDF",
+    "source_path": "data_root/financial_reports/submissions/a292fe0c0abeb8d47e4db0868bf9e398a19cd47f75d6d14937013bd344cbfb74.pdf"
+  },
+  {
+    "stock_code": "000333",
+    "company": "美的集团",
+    "year": 2023,
+    "period": "Q3",
+    "page_count": 12,
+    "source_sha256": "9910e4fbd94e54710da10432ca691bfd79b2fb824b723604a4d563ea8232a341",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-10-31/1218202543.PDF",
+    "source_path": "data_root/financial_reports/submissions/9910e4fbd94e54710da10432ca691bfd79b2fb824b723604a4d563ea8232a341.pdf"
+  },
+  {
+    "stock_code": "000333",
+    "company": "美的集团",
+    "year": 2024,
+    "period": "FY",
+    "page_count": 295,
+    "source_sha256": "b17a9b9b84bca1d2a4e4a3cadc5dd5ba5c85e3f1fd2d758acd3315b5b040ecd9",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-03-29/1222951181.PDF",
+    "source_path": "data_root/financial_reports/submissions/b17a9b9b84bca1d2a4e4a3cadc5dd5ba5c85e3f1fd2d758acd3315b5b040ecd9.pdf"
+  },
+  {
+    "stock_code": "000333",
+    "company": "美的集团",
+    "year": 2024,
+    "period": "HY",
+    "page_count": 212,
+    "source_sha256": "29987795727aa66db08035eb9eff80eaf5622940fadcf05d44bca31cd2f47521",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-08-20/1220909926.PDF",
+    "source_path": "data_root/financial_reports/submissions/29987795727aa66db08035eb9eff80eaf5622940fadcf05d44bca31cd2f47521.pdf"
+  },
+  {
+    "stock_code": "000333",
+    "company": "美的集团",
+    "year": 2024,
+    "period": "Q1",
+    "page_count": 13,
+    "source_sha256": "6dd7c1759a73b2209bdf189266eb2761010c927423318e7a5250e5bd83de81e1",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-04-30/1219910111.PDF",
+    "source_path": "data_root/financial_reports/submissions/6dd7c1759a73b2209bdf189266eb2761010c927423318e7a5250e5bd83de81e1.pdf"
+  },
+  {
+    "stock_code": "000333",
+    "company": "美的集团",
+    "year": 2024,
+    "period": "Q3",
+    "page_count": 13,
+    "source_sha256": "684d66248c30b0d9f2ab1bdf3f85338ef48b6ede0b6ff0725b405ed82a32c51f",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-10-31/1221570980.PDF",
+    "source_path": "data_root/financial_reports/submissions/684d66248c30b0d9f2ab1bdf3f85338ef48b6ede0b6ff0725b405ed82a32c51f.pdf"
+  },
+  {
+    "stock_code": "000333",
+    "company": "美的集团",
+    "year": 2025,
+    "period": "FY",
+    "page_count": 276,
+    "source_sha256": "16f95f70527db59dcf2736f276a9479cf7ee917e5f71e4f6cbbe83acbad9f4b6",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225065145.PDF",
+    "source_path": "data_root/financial_reports/submissions/16f95f70527db59dcf2736f276a9479cf7ee917e5f71e4f6cbbe83acbad9f4b6.pdf"
+  },
+  {
+    "stock_code": "000333",
+    "company": "美的集团",
+    "year": 2025,
+    "period": "HY",
+    "page_count": 205,
+    "source_sha256": "cec88d9c6ded328ac9b467ba55254ab831b906dfc613982f6ac0504fc2055a12",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-08-30/1224626720.PDF",
+    "source_path": "data_root/financial_reports/submissions/cec88d9c6ded328ac9b467ba55254ab831b906dfc613982f6ac0504fc2055a12.pdf"
+  },
+  {
+    "stock_code": "000333",
+    "company": "美的集团",
+    "year": 2025,
+    "period": "Q1",
+    "page_count": 11,
+    "source_sha256": "d99c61dec30e4fe226734c95ec5aa5508b1e994ed9e234a26846c7abcb147c21",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-30/1223412432.PDF",
+    "source_path": "data_root/financial_reports/submissions/d99c61dec30e4fe226734c95ec5aa5508b1e994ed9e234a26846c7abcb147c21.pdf"
+  },
+  {
+    "stock_code": "000333",
+    "company": "美的集团",
+    "year": 2025,
+    "period": "Q3",
+    "page_count": 11,
+    "source_sha256": "9367216dcb6d6aaf15d3cfe5b7dc375b665eb3c8946d82d0725fefde48913a90",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-10-30/1224767336.PDF",
+    "source_path": "data_root/financial_reports/submissions/9367216dcb6d6aaf15d3cfe5b7dc375b665eb3c8946d82d0725fefde48913a90.pdf"
+  },
+  {
+    "stock_code": "002475",
+    "company": "立讯精密",
+    "year": 2023,
+    "period": "FY",
+    "page_count": 260,
+    "source_sha256": "631d4d331124b052a1c0bf9b5e2414f53866ec9c595fd8d8c9047c8dd24f6b66",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-04-25/1219799516.PDF",
+    "source_path": "data_root/financial_reports/submissions/631d4d331124b052a1c0bf9b5e2414f53866ec9c595fd8d8c9047c8dd24f6b66.pdf"
+  },
+  {
+    "stock_code": "002475",
+    "company": "立讯精密",
+    "year": 2023,
+    "period": "HY",
+    "page_count": 191,
+    "source_sha256": "75f207794c558d2d08effbecee542b922d68a01eb0736ea8de8dc2cd2e72017e",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-08-29/1217674543.PDF",
+    "source_path": "data_root/financial_reports/submissions/75f207794c558d2d08effbecee542b922d68a01eb0736ea8de8dc2cd2e72017e.pdf"
+  },
+  {
+    "stock_code": "002475",
+    "company": "立讯精密",
+    "year": 2023,
+    "period": "Q1",
+    "page_count": 11,
+    "source_sha256": "797fde540d93fbcc9b6064a5e56b374f00b1536c9aaf9630ef684f8b817b99ad",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-04-28/1216646548.PDF",
+    "source_path": "data_root/financial_reports/submissions/797fde540d93fbcc9b6064a5e56b374f00b1536c9aaf9630ef684f8b817b99ad.pdf"
+  },
+  {
+    "stock_code": "002475",
+    "company": "立讯精密",
+    "year": 2023,
+    "period": "Q3",
+    "page_count": 11,
+    "source_sha256": "a19f93148e6caf93177237f6f15768c820fc49dedbd4e884f037512d178691e8",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-10-21/1218107512.PDF",
+    "source_path": "data_root/financial_reports/submissions/a19f93148e6caf93177237f6f15768c820fc49dedbd4e884f037512d178691e8.pdf"
+  },
+  {
+    "stock_code": "002475",
+    "company": "立讯精密",
+    "year": 2024,
+    "period": "FY",
+    "page_count": 276,
+    "source_sha256": "e436b5ab1775cfa05aacb4a16dd8e5c6b89e926ed18a7a55a86728bab6fcb1da",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-26/1223326862.PDF",
+    "source_path": "data_root/financial_reports/submissions/e436b5ab1775cfa05aacb4a16dd8e5c6b89e926ed18a7a55a86728bab6fcb1da.pdf"
+  },
+  {
+    "stock_code": "002475",
+    "company": "立讯精密",
+    "year": 2024,
+    "period": "HY",
+    "page_count": 192,
+    "source_sha256": "1acad953d35a632da1e1001ca3d0cd986513899884dd166c54c2995ff51b22b6",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-08-24/1220960528.PDF",
+    "source_path": "data_root/financial_reports/submissions/1acad953d35a632da1e1001ca3d0cd986513899884dd166c54c2995ff51b22b6.pdf"
+  },
+  {
+    "stock_code": "002475",
+    "company": "立讯精密",
+    "year": 2024,
+    "period": "Q1",
+    "page_count": 12,
+    "source_sha256": "4f398f064179ccdd4323a22aa70f90d5c75f4e1946fec52fd80858be6a9549a7",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-04-25/1219799518.PDF",
+    "source_path": "data_root/financial_reports/submissions/4f398f064179ccdd4323a22aa70f90d5c75f4e1946fec52fd80858be6a9549a7.pdf"
+  },
+  {
+    "stock_code": "002475",
+    "company": "立讯精密",
+    "year": 2024,
+    "period": "Q3",
+    "page_count": 12,
+    "source_sha256": "ef4298f2cbc1eb89e632a187e75d9bbda3547d93a070e7563468ee92e42e7831",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-10-26/1221522020.PDF",
+    "source_path": "data_root/financial_reports/submissions/ef4298f2cbc1eb89e632a187e75d9bbda3547d93a070e7563468ee92e42e7831.pdf"
+  },
+  {
+    "stock_code": "002475",
+    "company": "立讯精密",
+    "year": 2025,
+    "period": "FY",
+    "page_count": 309,
+    "source_sha256": "957556c331a237cc3235b63659e884c7e1e877b6460f06d5039159f1598e4e46",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225104908.PDF",
+    "source_path": "data_root/financial_reports/submissions/957556c331a237cc3235b63659e884c7e1e877b6460f06d5039159f1598e4e46.pdf"
+  },
+  {
+    "stock_code": "002475",
+    "company": "立讯精密",
+    "year": 2025,
+    "period": "HY",
+    "page_count": 193,
+    "source_sha256": "1bbfe5530cf43230de8d1b5813a4ba686939c258d91a94c64576b85824814b31",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-08-26/1224571100.PDF",
+    "source_path": "data_root/financial_reports/submissions/1bbfe5530cf43230de8d1b5813a4ba686939c258d91a94c64576b85824814b31.pdf"
+  },
+  {
+    "stock_code": "002475",
+    "company": "立讯精密",
+    "year": 2025,
+    "period": "Q1",
+    "page_count": 11,
+    "source_sha256": "00fd637fa80ff418b849098e1aa46c23c5f1c2d56e467ad23f5b956c5218f2c2",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-26/1223326799.PDF",
+    "source_path": "data_root/financial_reports/submissions/00fd637fa80ff418b849098e1aa46c23c5f1c2d56e467ad23f5b956c5218f2c2.pdf"
+  },
+  {
+    "stock_code": "002475",
+    "company": "立讯精密",
+    "year": 2025,
+    "period": "Q3",
+    "page_count": 12,
+    "source_sha256": "f4d4c70051dd0a0d130bc036a68834118fe6eb958f39b592f8e886bda591b6c4",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-10-31/1224777620.PDF",
+    "source_path": "data_root/financial_reports/submissions/f4d4c70051dd0a0d130bc036a68834118fe6eb958f39b592f8e886bda591b6c4.pdf"
+  },
+  {
+    "stock_code": "002594",
+    "company": "比亚迪",
+    "year": 2023,
+    "period": "FY",
+    "page_count": 266,
+    "source_sha256": "959b00a12055470a63962303d90557dca90e84d104d92025aeb70805aa7cc036",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-03-27/1219412018.PDF",
+    "source_path": "data_root/financial_reports/submissions/959b00a12055470a63962303d90557dca90e84d104d92025aeb70805aa7cc036.pdf"
+  },
+  {
+    "stock_code": "002594",
+    "company": "比亚迪",
+    "year": 2023,
+    "period": "HY",
+    "page_count": 213,
+    "source_sha256": "5e6d31c56f73e9ef5f664fb3b3211f58bf11b4931af7fbafb5fa905b803dcf04",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-08-29/1217680503.PDF",
+    "source_path": "data_root/financial_reports/submissions/5e6d31c56f73e9ef5f664fb3b3211f58bf11b4931af7fbafb5fa905b803dcf04.pdf"
+  },
+  {
+    "stock_code": "002594",
+    "company": "比亚迪",
+    "year": 2023,
+    "period": "Q1",
+    "page_count": 11,
+    "source_sha256": "45826320cf7d3c984d82b37c0deba24129537ae6b0943ed7c68fbf9abfaff832",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-04-28/1216651767.PDF",
+    "source_path": "data_root/financial_reports/submissions/45826320cf7d3c984d82b37c0deba24129537ae6b0943ed7c68fbf9abfaff832.pdf"
+  },
+  {
+    "stock_code": "002594",
+    "company": "比亚迪",
+    "year": 2023,
+    "period": "Q3",
+    "page_count": 10,
+    "source_sha256": "61f893148a6de41d46058ff296a1aa56b733cad49633a001e207d5da2ee55cda",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-10-31/1218200103.PDF",
+    "source_path": "data_root/financial_reports/submissions/61f893148a6de41d46058ff296a1aa56b733cad49633a001e207d5da2ee55cda.pdf"
+  },
+  {
+    "stock_code": "002594",
+    "company": "比亚迪",
+    "year": 2024,
+    "period": "FY",
+    "page_count": 290,
+    "source_sha256": "e9c2d7fdd088e151ccb6c8ad3d95587b2b014b10f2c9731508d23ce07fde4de3",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-03-25/1222881496.PDF",
+    "source_path": "data_root/financial_reports/submissions/e9c2d7fdd088e151ccb6c8ad3d95587b2b014b10f2c9731508d23ce07fde4de3.pdf"
+  },
+  {
+    "stock_code": "002594",
+    "company": "比亚迪",
+    "year": 2024,
+    "period": "HY",
+    "page_count": 222,
+    "source_sha256": "769e9fc195141e7f525d65f0daa308d441c7e39408f0dd584a3722cfc8a306ba",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-08-29/1221030552.PDF",
+    "source_path": "data_root/financial_reports/submissions/769e9fc195141e7f525d65f0daa308d441c7e39408f0dd584a3722cfc8a306ba.pdf"
+  },
+  {
+    "stock_code": "002594",
+    "company": "比亚迪",
+    "year": 2024,
+    "period": "Q1",
+    "page_count": 10,
+    "source_sha256": "1dc4c027549816ddf5d932599bc1b97bd4d35bb022a98c1cf98cdc9528fd1f16",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-04-30/1219909910.PDF",
+    "source_path": "data_root/financial_reports/submissions/1dc4c027549816ddf5d932599bc1b97bd4d35bb022a98c1cf98cdc9528fd1f16.pdf"
+  },
+  {
+    "stock_code": "002594",
+    "company": "比亚迪",
+    "year": 2024,
+    "period": "Q3",
+    "page_count": 10,
+    "source_sha256": "20625a0f315cdcd02f8a87140ffb7053c5519f8f412d88c1d5c9d8d0ab013587",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-10-31/1221574602.PDF",
+    "source_path": "data_root/financial_reports/submissions/20625a0f315cdcd02f8a87140ffb7053c5519f8f412d88c1d5c9d8d0ab013587.pdf"
+  },
+  {
+    "stock_code": "002594",
+    "company": "比亚迪",
+    "year": 2025,
+    "period": "FY",
+    "page_count": 268,
+    "source_sha256": "710d8b2e08e37ba521f1c4071d2c3e2369d3cadabc21a45073215d9f72138b0b",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225045351.PDF",
+    "source_path": "data_root/financial_reports/submissions/710d8b2e08e37ba521f1c4071d2c3e2369d3cadabc21a45073215d9f72138b0b.pdf"
+  },
+  {
+    "stock_code": "002594",
+    "company": "比亚迪",
+    "year": 2025,
+    "period": "HY",
+    "page_count": 200,
+    "source_sha256": "c42620b87a67995ed7c2bc78fbcc99bede6732fede6a0dbb3f49221ac1ec96ea",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-08-30/1224626653.PDF",
+    "source_path": "data_root/financial_reports/submissions/c42620b87a67995ed7c2bc78fbcc99bede6732fede6a0dbb3f49221ac1ec96ea.pdf"
+  },
+  {
+    "stock_code": "002594",
+    "company": "比亚迪",
+    "year": 2025,
+    "period": "Q1",
+    "page_count": 9,
+    "source_sha256": "6ae70e06d80b96f3ae790583c5eb861d01e08cb738eee1152ef1269ad2609db6",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-26/1223309368.PDF",
+    "source_path": "data_root/financial_reports/submissions/6ae70e06d80b96f3ae790583c5eb861d01e08cb738eee1152ef1269ad2609db6.pdf"
+  },
+  {
+    "stock_code": "002594",
+    "company": "比亚迪",
+    "year": 2025,
+    "period": "Q3",
+    "page_count": 10,
+    "source_sha256": "f811d53ccf948c7119c90f423b08a6f8dd8a24b738ab063f612ab17d66725593",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-10-31/1224776127.PDF",
+    "source_path": "data_root/financial_reports/submissions/f811d53ccf948c7119c90f423b08a6f8dd8a24b738ab063f612ab17d66725593.pdf"
+  },
+  {
+    "stock_code": "300750",
+    "company": "宁德时代",
+    "year": 2023,
+    "period": "FY",
+    "page_count": 231,
+    "source_sha256": "6081f0377617dddb82f900569d6458c278a7ab26697b34c87684188eac083471",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-03-16/1219313047.PDF",
+    "source_path": "data_root/financial_reports/submissions/6081f0377617dddb82f900569d6458c278a7ab26697b34c87684188eac083471.pdf"
+  },
+  {
+    "stock_code": "300750",
+    "company": "宁德时代",
+    "year": 2023,
+    "period": "HY",
+    "page_count": 180,
+    "source_sha256": "cb01f44d74b1c6a190fa5607498fd50bb0d064b535c9728a4c3d12563e8979b2",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-07-26/1217386504.PDF",
+    "source_path": "data_root/financial_reports/submissions/cb01f44d74b1c6a190fa5607498fd50bb0d064b535c9728a4c3d12563e8979b2.pdf"
+  },
+  {
+    "stock_code": "300750",
+    "company": "宁德时代",
+    "year": 2023,
+    "period": "Q1",
+    "page_count": 12,
+    "source_sha256": "dac9d224709d247633ffb6f6cffd71000c2dc682033987641840f75d6966cc5c",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-04-21/1216489857.PDF",
+    "source_path": "data_root/financial_reports/submissions/dac9d224709d247633ffb6f6cffd71000c2dc682033987641840f75d6966cc5c.pdf"
+  },
+  {
+    "stock_code": "300750",
+    "company": "宁德时代",
+    "year": 2023,
+    "period": "Q3",
+    "page_count": 13,
+    "source_sha256": "7681bd022913880699d1c58c404ae8c5a526f891f4275851b09b5da19f82cad3",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-10-20/1218095874.PDF",
+    "source_path": "data_root/financial_reports/submissions/7681bd022913880699d1c58c404ae8c5a526f891f4275851b09b5da19f82cad3.pdf"
+  },
+  {
+    "stock_code": "300750",
+    "company": "宁德时代",
+    "year": 2024,
+    "period": "FY",
+    "page_count": 229,
+    "source_sha256": "b4f1713d7b821eb076c102711d177fe942ccc2bc8dd171ae5d7a95799a65b0ad",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-03-15/1222806982.PDF",
+    "source_path": "data_root/financial_reports/submissions/b4f1713d7b821eb076c102711d177fe942ccc2bc8dd171ae5d7a95799a65b0ad.pdf"
+  },
+  {
+    "stock_code": "300750",
+    "company": "宁德时代",
+    "year": 2024,
+    "period": "HY",
+    "page_count": 174,
+    "source_sha256": "2a690cb2471c1f0d4539d909a9f068c03710a838ddd35313175790169e85eab1",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-07-27/1220740372.PDF",
+    "source_path": "data_root/financial_reports/submissions/2a690cb2471c1f0d4539d909a9f068c03710a838ddd35313175790169e85eab1.pdf"
+  },
+  {
+    "stock_code": "300750",
+    "company": "宁德时代",
+    "year": 2024,
+    "period": "Q1",
+    "page_count": 12,
+    "source_sha256": "7be8765c33298b96a1010e61a7bcac3212db7f58dc3d360888548cfd11424265",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-04-16/1219619642.PDF",
+    "source_path": "data_root/financial_reports/submissions/7be8765c33298b96a1010e61a7bcac3212db7f58dc3d360888548cfd11424265.pdf"
+  },
+  {
+    "stock_code": "300750",
+    "company": "宁德时代",
+    "year": 2024,
+    "period": "Q3",
+    "page_count": 13,
+    "source_sha256": "a0134958d264a2a1630f4006208952f9498bafa8d74f3362b5d6c50a1cbce331",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-10-19/1221432744.PDF",
+    "source_path": "data_root/financial_reports/submissions/a0134958d264a2a1630f4006208952f9498bafa8d74f3362b5d6c50a1cbce331.pdf"
+  },
+  {
+    "stock_code": "300750",
+    "company": "宁德时代",
+    "year": 2025,
+    "period": "FY",
+    "page_count": 232,
+    "source_sha256": "c15272977147dee7e6935a38ea0e4fd6855370aabb106f54cfe20f7cf6048ec9",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-10/1225002214.PDF",
+    "source_path": "data_root/financial_reports/submissions/c15272977147dee7e6935a38ea0e4fd6855370aabb106f54cfe20f7cf6048ec9.pdf"
+  },
+  {
+    "stock_code": "300750",
+    "company": "宁德时代",
+    "year": 2025,
+    "period": "HY",
+    "page_count": 173,
+    "source_sha256": "94da19aaaf50205fa69d8afa9598262e1c785159c34c42f459bd1104fa14c46f",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-07-31/1224342874.PDF",
+    "source_path": "data_root/financial_reports/submissions/94da19aaaf50205fa69d8afa9598262e1c785159c34c42f459bd1104fa14c46f.pdf"
+  },
+  {
+    "stock_code": "300750",
+    "company": "宁德时代",
+    "year": 2025,
+    "period": "Q1",
+    "page_count": 11,
+    "source_sha256": "55e17a28dc23b45def5d8383aa9c084b90110ef51ab5afa209856545ee2e62a0",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-15/1223094849.PDF",
+    "source_path": "data_root/financial_reports/submissions/55e17a28dc23b45def5d8383aa9c084b90110ef51ab5afa209856545ee2e62a0.pdf"
+  },
+  {
+    "stock_code": "300750",
+    "company": "宁德时代",
+    "year": 2025,
+    "period": "Q3",
+    "page_count": 12,
+    "source_sha256": "d099bc0054f4bf8624d34fffa2c82399b7d8e31cce8f84aab909955da9d84f50",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-10-21/1224721971.PDF",
+    "source_path": "data_root/financial_reports/submissions/d099bc0054f4bf8624d34fffa2c82399b7d8e31cce8f84aab909955da9d84f50.pdf"
+  },
+  {
+    "stock_code": "600031",
+    "company": "三一重工",
+    "year": 2023,
+    "period": "FY",
+    "page_count": 247,
+    "source_sha256": "4cab0da4413e97becc91cac969d4cd19dc0fb87d8645d750424e1bdf600ebee9",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-04-29/1219890100.PDF",
+    "source_path": "data_root/financial_reports/submissions/4cab0da4413e97becc91cac969d4cd19dc0fb87d8645d750424e1bdf600ebee9.pdf"
+  },
+  {
+    "stock_code": "600031",
+    "company": "三一重工",
+    "year": 2023,
+    "period": "HY",
+    "page_count": 195,
+    "source_sha256": "b4843e575af6b7583f97ab77df7e05e3c1b6e1e53c27b743e51bac6d7a986b6f",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-08-31/1217719259.PDF",
+    "source_path": "data_root/financial_reports/submissions/b4843e575af6b7583f97ab77df7e05e3c1b6e1e53c27b743e51bac6d7a986b6f.pdf"
+  },
+  {
+    "stock_code": "600031",
+    "company": "三一重工",
+    "year": 2023,
+    "period": "Q1",
+    "page_count": 16,
+    "source_sha256": "9421ab0cd5d540052f04ffb61a03dde9e7474d98bd3f80994ec9b108d433f6f6",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-04-26/1216594752.PDF",
+    "source_path": "data_root/financial_reports/submissions/9421ab0cd5d540052f04ffb61a03dde9e7474d98bd3f80994ec9b108d433f6f6.pdf"
+  },
+  {
+    "stock_code": "600031",
+    "company": "三一重工",
+    "year": 2023,
+    "period": "Q3",
+    "page_count": 17,
+    "source_sha256": "37cd5185510426fa4cfd5cb1a898faa598621208d81d4c25d4be17f2167cd4c3",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-10-31/1218205796.PDF",
+    "source_path": "data_root/financial_reports/submissions/37cd5185510426fa4cfd5cb1a898faa598621208d81d4c25d4be17f2167cd4c3.pdf"
+  },
+  {
+    "stock_code": "600031",
+    "company": "三一重工",
+    "year": 2024,
+    "period": "FY",
+    "page_count": 255,
+    "source_sha256": "09b21df2cef24fd85b4efa625579138241ae1de4fa7ad4f2c9fcef0c694a0d1a",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-18/1223129214.PDF",
+    "source_path": "data_root/financial_reports/submissions/09b21df2cef24fd85b4efa625579138241ae1de4fa7ad4f2c9fcef0c694a0d1a.pdf"
+  },
+  {
+    "stock_code": "600031",
+    "company": "三一重工",
+    "year": 2024,
+    "period": "HY",
+    "page_count": 198,
+    "source_sha256": "f6629c3e318a798a6b63c04ab643b8559812caa4e38e058681eb75eb15c181e8",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-08-30/1221054988.PDF",
+    "source_path": "data_root/financial_reports/submissions/f6629c3e318a798a6b63c04ab643b8559812caa4e38e058681eb75eb15c181e8.pdf"
+  },
+  {
+    "stock_code": "600031",
+    "company": "三一重工",
+    "year": 2024,
+    "period": "Q1",
+    "page_count": 17,
+    "source_sha256": "c04555ceecc2ff50433124225a6be6e42e24528a97531c6f2024df1b9f859a3c",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-04-29/1219890320.PDF",
+    "source_path": "data_root/financial_reports/submissions/c04555ceecc2ff50433124225a6be6e42e24528a97531c6f2024df1b9f859a3c.pdf"
+  },
+  {
+    "stock_code": "600031",
+    "company": "三一重工",
+    "year": 2024,
+    "period": "Q3",
+    "page_count": 16,
+    "source_sha256": "40944e8032ffca50a2b0219b37483c5f002dd096a1b4eadbc7913bb490ff122c",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-10-31/1221572403.PDF",
+    "source_path": "data_root/financial_reports/submissions/40944e8032ffca50a2b0219b37483c5f002dd096a1b4eadbc7913bb490ff122c.pdf"
+  },
+  {
+    "stock_code": "600031",
+    "company": "三一重工",
+    "year": 2025,
+    "period": "FY",
+    "page_count": 250,
+    "source_sha256": "d3f470600ec7d03ff9eb6257a74d1a07486406e02beb55b1f2bab5aaabb173e5",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225061378.PDF",
+    "source_path": "data_root/financial_reports/submissions/d3f470600ec7d03ff9eb6257a74d1a07486406e02beb55b1f2bab5aaabb173e5.pdf"
+  },
+  {
+    "stock_code": "600031",
+    "company": "三一重工",
+    "year": 2025,
+    "period": "HY",
+    "page_count": 195,
+    "source_sha256": "a107769fc7452a665d7c7e792c59411f0aeb7253888cf0c0d757d051d595e925",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-08-22/1224536360.PDF",
+    "source_path": "data_root/financial_reports/submissions/a107769fc7452a665d7c7e792c59411f0aeb7253888cf0c0d757d051d595e925.pdf"
+  },
+  {
+    "stock_code": "600031",
+    "company": "三一重工",
+    "year": 2025,
+    "period": "Q3",
+    "page_count": 17,
+    "source_sha256": "65189befd8a3393e15109b9055794aa4ec81cf9ac4459d64694310be96525ec1",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-10-31/1224770559.PDF",
+    "source_path": "data_root/financial_reports/new120/600031/600031_2025_Q3.pdf"
+  },
+  {
+    "stock_code": "600519",
+    "company": "贵州茅台",
+    "year": 2023,
+    "period": "FY",
+    "page_count": 143,
+    "source_sha256": "2125ff97a452ea79b0d784e2432f7d224b6aecc330b644b593477d69e22f4ed1",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-04-03/1219506510.PDF",
+    "source_path": "data_root/financial_reports/submissions/2125ff97a452ea79b0d784e2432f7d224b6aecc330b644b593477d69e22f4ed1.pdf"
+  },
+  {
+    "stock_code": "600519",
+    "company": "贵州茅台",
+    "year": 2023,
+    "period": "HY",
+    "page_count": 102,
+    "source_sha256": "68e0f9f282227e9502ae201320c8358d98dfce25643f7d595a1a869eeea5c222",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-08-03/1217453695.PDF",
+    "source_path": "data_root/financial_reports/submissions/68e0f9f282227e9502ae201320c8358d98dfce25643f7d595a1a869eeea5c222.pdf"
+  },
+  {
+    "stock_code": "600519",
+    "company": "贵州茅台",
+    "year": 2023,
+    "period": "Q1",
+    "page_count": 14,
+    "source_sha256": "70cc980307009fad33d485d6bd570dc1e7f03507b5e13dc56d7fad652d8d7f73",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-04-26/1216595064.PDF",
+    "source_path": "data_root/financial_reports/submissions/70cc980307009fad33d485d6bd570dc1e7f03507b5e13dc56d7fad652d8d7f73.pdf"
+  },
+  {
+    "stock_code": "600519",
+    "company": "贵州茅台",
+    "year": 2023,
+    "period": "Q3",
+    "page_count": 15,
+    "source_sha256": "cd3dfa7c07f692a2173639acd08e2153ba80a4e9070a5e189fcf16831050a7d3",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-10-21/1218110141.PDF",
+    "source_path": "data_root/financial_reports/submissions/cd3dfa7c07f692a2173639acd08e2153ba80a4e9070a5e189fcf16831050a7d3.pdf"
+  },
+  {
+    "stock_code": "600519",
+    "company": "贵州茅台",
+    "year": 2024,
+    "period": "FY",
+    "page_count": 143,
+    "source_sha256": "5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993920.PDF",
+    "source_path": "data_root/financial_reports/submissions/5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30.pdf"
+  },
+  {
+    "stock_code": "600519",
+    "company": "贵州茅台",
+    "year": 2024,
+    "period": "HY",
+    "page_count": 105,
+    "source_sha256": "898b37d6529d0042aa66461bae11b84a47f9337c2ff1d572155bfa71fca77c58",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-08-09/1220825189.PDF",
+    "source_path": "data_root/financial_reports/submissions/898b37d6529d0042aa66461bae11b84a47f9337c2ff1d572155bfa71fca77c58.pdf"
+  },
+  {
+    "stock_code": "600519",
+    "company": "贵州茅台",
+    "year": 2024,
+    "period": "Q1",
+    "page_count": 12,
+    "source_sha256": "b706e237e25ff54a0bde7070a13b019a5e1eec7f412eb9d0baf33e750a7c32e2",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-04-27/1219875828.PDF",
+    "source_path": "data_root/financial_reports/submissions/b706e237e25ff54a0bde7070a13b019a5e1eec7f412eb9d0baf33e750a7c32e2.pdf"
+  },
+  {
+    "stock_code": "600519",
+    "company": "贵州茅台",
+    "year": 2024,
+    "period": "Q3",
+    "page_count": 11,
+    "source_sha256": "ebeccbbe12b5b1a9dfa5ada16c956cba6fa30a6fb917f95856da16c1a719ce98",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-10-26/1221523519.PDF",
+    "source_path": "data_root/financial_reports/submissions/ebeccbbe12b5b1a9dfa5ada16c956cba6fa30a6fb917f95856da16c1a719ce98.pdf"
+  },
+  {
+    "stock_code": "600519",
+    "company": "贵州茅台",
+    "year": 2025,
+    "period": "FY",
+    "page_count": 143,
+    "source_sha256": "474905deeaf0f875fc0a1b097a626c0c7852c427faadc5d7fc7816cbf45ea288",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225114741.PDF",
+    "source_path": "data_root/financial_reports/submissions/474905deeaf0f875fc0a1b097a626c0c7852c427faadc5d7fc7816cbf45ea288.pdf"
+  },
+  {
+    "stock_code": "600519",
+    "company": "贵州茅台",
+    "year": 2025,
+    "period": "HY",
+    "page_count": 103,
+    "source_sha256": "c80fb7180169469053c396e65315414368bcfa9f1f1d4e3bf793c8fb327e6b0c",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-08-13/1224462930.PDF",
+    "source_path": "data_root/financial_reports/submissions/c80fb7180169469053c396e65315414368bcfa9f1f1d4e3bf793c8fb327e6b0c.pdf"
+  },
+  {
+    "stock_code": "600519",
+    "company": "贵州茅台",
+    "year": 2025,
+    "period": "Q1",
+    "page_count": 11,
+    "source_sha256": "f3197b2a4ef7b617bec762b99613eecaf8ea27d1950d4bed5e9ce5f1943d1128",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-30/1223413786.PDF",
+    "source_path": "data_root/financial_reports/submissions/f3197b2a4ef7b617bec762b99613eecaf8ea27d1950d4bed5e9ce5f1943d1128.pdf"
+  },
+  {
+    "stock_code": "600519",
+    "company": "贵州茅台",
+    "year": 2025,
+    "period": "Q3",
+    "page_count": 12,
+    "source_sha256": "622935d03b23310dcde1ba3c3d398b130c3fbf73b753fb79fab934999524307a",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-10-30/1224764517.PDF",
+    "source_path": "data_root/financial_reports/submissions/622935d03b23310dcde1ba3c3d398b130c3fbf73b753fb79fab934999524307a.pdf"
+  },
+  {
+    "stock_code": "600887",
+    "company": "伊利股份",
+    "year": 2023,
+    "period": "FY",
+    "page_count": 265,
+    "source_sha256": "d56b0be917eb89a07f092a3ecf1c269aea9f1698c51b648a53f69a0759ef44fe",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-04-30/1219916433.PDF",
+    "source_path": "data_root/financial_reports/submissions/d56b0be917eb89a07f092a3ecf1c269aea9f1698c51b648a53f69a0759ef44fe.pdf"
+  },
+  {
+    "stock_code": "600887",
+    "company": "伊利股份",
+    "year": 2023,
+    "period": "HY",
+    "page_count": 212,
+    "source_sha256": "c9adc3dcd29d3955cfa8c7c587dca0fac8d7ec0ca8060ec0232e6ad7de5625bf",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-08-29/1217676084.PDF",
+    "source_path": "data_root/financial_reports/submissions/c9adc3dcd29d3955cfa8c7c587dca0fac8d7ec0ca8060ec0232e6ad7de5625bf.pdf"
+  },
+  {
+    "stock_code": "600887",
+    "company": "伊利股份",
+    "year": 2023,
+    "period": "Q1",
+    "page_count": 19,
+    "source_sha256": "d633c180c9ea9750f0f8afbf8846fdc8dafd5aa8c55c805e5a0893fc66d372c0",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-04-28/1216664076.PDF",
+    "source_path": "data_root/financial_reports/submissions/d633c180c9ea9750f0f8afbf8846fdc8dafd5aa8c55c805e5a0893fc66d372c0.pdf"
+  },
+  {
+    "stock_code": "600887",
+    "company": "伊利股份",
+    "year": 2023,
+    "period": "Q3",
+    "page_count": 19,
+    "source_sha256": "beafb852981550c152e9288878ef69a40611701e9c37d92f0a9a6a7f3cff1ce9",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-10-31/1218201536.PDF",
+    "source_path": "data_root/financial_reports/submissions/beafb852981550c152e9288878ef69a40611701e9c37d92f0a9a6a7f3cff1ce9.pdf"
+  },
+  {
+    "stock_code": "600887",
+    "company": "伊利股份",
+    "year": 2024,
+    "period": "FY",
+    "page_count": 270,
+    "source_sha256": "a82a81e52f52da3cd1b7f38ded08625dc18e3d4522b15d3ef76bf921e54c1f43",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-30/1223421123.PDF",
+    "source_path": "data_root/financial_reports/submissions/a82a81e52f52da3cd1b7f38ded08625dc18e3d4522b15d3ef76bf921e54c1f43.pdf"
+  },
+  {
+    "stock_code": "600887",
+    "company": "伊利股份",
+    "year": 2024,
+    "period": "HY",
+    "page_count": 224,
+    "source_sha256": "f45456f48115dbcffcd7e045f6d2ca641616f415e6f3e9a4e564f39d79b270b7",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-08-30/1221051333.PDF",
+    "source_path": "data_root/financial_reports/submissions/f45456f48115dbcffcd7e045f6d2ca641616f415e6f3e9a4e564f39d79b270b7.pdf"
+  },
+  {
+    "stock_code": "600887",
+    "company": "伊利股份",
+    "year": 2024,
+    "period": "Q1",
+    "page_count": 15,
+    "source_sha256": "218d1bec92109d71164e3161f53a42dc4471959c358386d61a393cc26d0ac919",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-04-30/1219916451.PDF",
+    "source_path": "data_root/financial_reports/submissions/218d1bec92109d71164e3161f53a42dc4471959c358386d61a393cc26d0ac919.pdf"
+  },
+  {
+    "stock_code": "600887",
+    "company": "伊利股份",
+    "year": 2024,
+    "period": "Q3",
+    "page_count": 15,
+    "source_sha256": "47e942cccaef6d9e828c63e25581ab82cf0a6995a021928bb899ea7e083b5f25",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-10-31/1221571075.PDF",
+    "source_path": "data_root/financial_reports/submissions/47e942cccaef6d9e828c63e25581ab82cf0a6995a021928bb899ea7e083b5f25.pdf"
+  },
+  {
+    "stock_code": "600887",
+    "company": "伊利股份",
+    "year": 2025,
+    "period": "FY",
+    "page_count": 259,
+    "source_sha256": "d17b8c541c42f65d092317093eb0cfbb5aeed4f44eafa2d2f6182041cdcdbaac",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225259562.PDF",
+    "source_path": "data_root/financial_reports/submissions/d17b8c541c42f65d092317093eb0cfbb5aeed4f44eafa2d2f6182041cdcdbaac.pdf"
+  },
+  {
+    "stock_code": "600887",
+    "company": "伊利股份",
+    "year": 2025,
+    "period": "HY",
+    "page_count": 215,
+    "source_sha256": "0759da4d0bfc4ebc8eeefb84ac3fbcda2b7aaec40983488f7eef6b0f132e377e",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-08-29/1224611750.pdf",
+    "source_path": "data_root/financial_reports/submissions/0759da4d0bfc4ebc8eeefb84ac3fbcda2b7aaec40983488f7eef6b0f132e377e.pdf"
+  },
+  {
+    "stock_code": "600887",
+    "company": "伊利股份",
+    "year": 2025,
+    "period": "Q1",
+    "page_count": 15,
+    "source_sha256": "5495047595e7e7e10dbaabae0063f5bfbfcb4711003179eee6ec93fe3b144b87",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-30/1223421150.PDF",
+    "source_path": "data_root/financial_reports/submissions/5495047595e7e7e10dbaabae0063f5bfbfcb4711003179eee6ec93fe3b144b87.pdf"
+  },
+  {
+    "stock_code": "600887",
+    "company": "伊利股份",
+    "year": 2025,
+    "period": "Q3",
+    "page_count": 15,
+    "source_sha256": "6e5d4a7fb0a450c9d1f71203df14e4a1ba101b5772d5893ba8649ef9ad67493d",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-10-31/1224774251.PDF",
+    "source_path": "data_root/financial_reports/submissions/6e5d4a7fb0a450c9d1f71203df14e4a1ba101b5772d5893ba8649ef9ad67493d.pdf"
+  },
+  {
+    "stock_code": "600900",
+    "company": "长江电力",
+    "year": 2023,
+    "period": "FY",
+    "page_count": 265,
+    "source_sha256": "a32aa92211f533bef9bd426a29158060d6bed4a31fca6c9f6805fd8659c90d38",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-04-30/1219922588.PDF",
+    "source_path": "data_root/financial_reports/submissions/a32aa92211f533bef9bd426a29158060d6bed4a31fca6c9f6805fd8659c90d38.pdf"
+  },
+  {
+    "stock_code": "600900",
+    "company": "长江电力",
+    "year": 2023,
+    "period": "HY",
+    "page_count": 197,
+    "source_sha256": "1b326ffb52f3bd8f9640f85b8659ec8c4643fb3fde43564a075af7b4e819c80c",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-08-31/1217717242.PDF",
+    "source_path": "data_root/financial_reports/submissions/1b326ffb52f3bd8f9640f85b8659ec8c4643fb3fde43564a075af7b4e819c80c.pdf"
+  },
+  {
+    "stock_code": "600900",
+    "company": "长江电力",
+    "year": 2023,
+    "period": "Q1",
+    "page_count": 23,
+    "source_sha256": "2456156054e0b11766348ff0bc70da830750266ed12773b7caee4ed6edb1b228",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-04-28/1216664112.PDF",
+    "source_path": "data_root/financial_reports/submissions/2456156054e0b11766348ff0bc70da830750266ed12773b7caee4ed6edb1b228.pdf"
+  },
+  {
+    "stock_code": "600900",
+    "company": "长江电力",
+    "year": 2023,
+    "period": "Q3",
+    "page_count": 23,
+    "source_sha256": "a6c193ccb9e67ed8119292aca04fd0a4e3fad4ed04c8125a6bd7b63f2792360c",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-10-31/1218205888.PDF",
+    "source_path": "data_root/financial_reports/submissions/a6c193ccb9e67ed8119292aca04fd0a4e3fad4ed04c8125a6bd7b63f2792360c.pdf"
+  },
+  {
+    "stock_code": "600900",
+    "company": "长江电力",
+    "year": 2024,
+    "period": "FY",
+    "page_count": 262,
+    "source_sha256": "556767ca1f7c06bb679c827aa6522ff9927d2a63dc2ab64b57194fdc57192048",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-30/1223421172.PDF",
+    "source_path": "data_root/financial_reports/submissions/556767ca1f7c06bb679c827aa6522ff9927d2a63dc2ab64b57194fdc57192048.pdf"
+  },
+  {
+    "stock_code": "600900",
+    "company": "长江电力",
+    "year": 2024,
+    "period": "HY",
+    "page_count": 197,
+    "source_sha256": "33945f9f9fe17b040b65c5d1727f68f722baf65105f30d9d154b73400cbd4cef",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-08-31/1221085411.PDF",
+    "source_path": "data_root/financial_reports/submissions/33945f9f9fe17b040b65c5d1727f68f722baf65105f30d9d154b73400cbd4cef.pdf"
+  },
+  {
+    "stock_code": "600900",
+    "company": "长江电力",
+    "year": 2024,
+    "period": "Q1",
+    "page_count": 18,
+    "source_sha256": "34ea6669bf5500e91ab45a3a49b5be474ef1c3bd155849d2e344aabd958114d0",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-04-30/1219922595.PDF",
+    "source_path": "data_root/financial_reports/submissions/34ea6669bf5500e91ab45a3a49b5be474ef1c3bd155849d2e344aabd958114d0.pdf"
+  },
+  {
+    "stock_code": "600900",
+    "company": "长江电力",
+    "year": 2024,
+    "period": "Q3",
+    "page_count": 18,
+    "source_sha256": "ca56555310e8284a0620693cc547ec3f0b46660415ab988d9b8514a046c98ccb",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-10-31/1221572470.PDF",
+    "source_path": "data_root/financial_reports/submissions/ca56555310e8284a0620693cc547ec3f0b46660415ab988d9b8514a046c98ccb.pdf"
+  },
+  {
+    "stock_code": "600900",
+    "company": "长江电力",
+    "year": 2025,
+    "period": "FY",
+    "page_count": 259,
+    "source_sha256": "aa0cdb92e3aad81b1e6454594a64cacbcfeb9013b10dd31f47a93a94e7a70f91",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262036.PDF",
+    "source_path": "data_root/financial_reports/submissions/aa0cdb92e3aad81b1e6454594a64cacbcfeb9013b10dd31f47a93a94e7a70f91.pdf"
+  },
+  {
+    "stock_code": "600900",
+    "company": "长江电力",
+    "year": 2025,
+    "period": "HY",
+    "page_count": 196,
+    "source_sha256": "856f2e23502c6db50f6bbd10cddc041718cdd8b1b6554df91c326c9efa514b20",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-08-30/1224627986.PDF",
+    "source_path": "data_root/financial_reports/submissions/856f2e23502c6db50f6bbd10cddc041718cdd8b1b6554df91c326c9efa514b20.pdf"
+  },
+  {
+    "stock_code": "600900",
+    "company": "长江电力",
+    "year": 2025,
+    "period": "Q1",
+    "page_count": 16,
+    "source_sha256": "f99878c81236eb98a0748d3cbb45464d9082109217ad639ba454f976da1a2c56",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-30/1223421165.PDF",
+    "source_path": "data_root/financial_reports/submissions/f99878c81236eb98a0748d3cbb45464d9082109217ad639ba454f976da1a2c56.pdf"
+  },
+  {
+    "stock_code": "600900",
+    "company": "长江电力",
+    "year": 2025,
+    "period": "Q3",
+    "page_count": 17,
+    "source_sha256": "1efb73a0c2327419f6c9d571bd34814f8c4672cbc4d3def87c414e65b3f6d3c0",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-10-31/1224776945.PDF",
+    "source_path": "data_root/financial_reports/submissions/1efb73a0c2327419f6c9d571bd34814f8c4672cbc4d3def87c414e65b3f6d3c0.pdf"
+  },
+  {
+    "stock_code": "601088",
+    "company": "中国神华",
+    "year": 2023,
+    "period": "FY",
+    "page_count": 307,
+    "source_sha256": "451aaacb1779c2572807a0f25985d8c18db355c2b40f3eef0a673210c9820bf9",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-03-23/1219390021.PDF",
+    "source_path": "data_root/financial_reports/submissions/451aaacb1779c2572807a0f25985d8c18db355c2b40f3eef0a673210c9820bf9.pdf"
+  },
+  {
+    "stock_code": "601088",
+    "company": "中国神华",
+    "year": 2023,
+    "period": "HY",
+    "page_count": 232,
+    "source_sha256": "3830759feadf01ea23206c646d07519074ac5f7eb0a69bc49c940a25fe56f4bc",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-08-26/1217655503.PDF",
+    "source_path": "data_root/financial_reports/submissions/3830759feadf01ea23206c646d07519074ac5f7eb0a69bc49c940a25fe56f4bc.pdf"
+  },
+  {
+    "stock_code": "601088",
+    "company": "中国神华",
+    "year": 2023,
+    "period": "Q1",
+    "page_count": 17,
+    "source_sha256": "f77cae45b5308c79d1bfbc5ae031a8a461e2f4c5afe572ed6708cd26866dd570",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-04-29/1216706766.PDF",
+    "source_path": "data_root/financial_reports/submissions/f77cae45b5308c79d1bfbc5ae031a8a461e2f4c5afe572ed6708cd26866dd570.pdf"
+  },
+  {
+    "stock_code": "601088",
+    "company": "中国神华",
+    "year": 2023,
+    "period": "Q3",
+    "page_count": 19,
+    "source_sha256": "b86555c7da5daf1b097812e57d6e9afd23efa86a3fbe4ec240923776104de3ed",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-10-28/1218191527.PDF",
+    "source_path": "data_root/financial_reports/submissions/b86555c7da5daf1b097812e57d6e9afd23efa86a3fbe4ec240923776104de3ed.pdf"
+  },
+  {
+    "stock_code": "601088",
+    "company": "中国神华",
+    "year": 2024,
+    "period": "FY",
+    "page_count": 291,
+    "source_sha256": "4b3a8db26ae2fb07083966fadea0f92535cfbe6d0791c3318c6511113b138e8f",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-03-22/1222870380.PDF",
+    "source_path": "data_root/financial_reports/submissions/4b3a8db26ae2fb07083966fadea0f92535cfbe6d0791c3318c6511113b138e8f.pdf"
+  },
+  {
+    "stock_code": "601088",
+    "company": "中国神华",
+    "year": 2024,
+    "period": "HY",
+    "page_count": 233,
+    "source_sha256": "351fda091560354d7439ed165fcfecc610de7ad3234fa998f6bccb99e1862dc8",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-08-31/1221091658.PDF",
+    "source_path": "data_root/financial_reports/submissions/351fda091560354d7439ed165fcfecc610de7ad3234fa998f6bccb99e1862dc8.pdf"
+  },
+  {
+    "stock_code": "601088",
+    "company": "中国神华",
+    "year": 2024,
+    "period": "Q1",
+    "page_count": 17,
+    "source_sha256": "b407f2bd7beeec4859a0306da00bd92729bc08d29de1377303357da0d3cf2bcb",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-04-27/1219877796.PDF",
+    "source_path": "data_root/financial_reports/submissions/b407f2bd7beeec4859a0306da00bd92729bc08d29de1377303357da0d3cf2bcb.pdf"
+  },
+  {
+    "stock_code": "601088",
+    "company": "中国神华",
+    "year": 2024,
+    "period": "Q3",
+    "page_count": 19,
+    "source_sha256": "83fff92c4279741c2acb2d5bf29948677552b7b3d1266095fc48b899eebeffa1",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-10-26/1221523211.PDF",
+    "source_path": "data_root/financial_reports/submissions/83fff92c4279741c2acb2d5bf29948677552b7b3d1266095fc48b899eebeffa1.pdf"
+  },
+  {
+    "stock_code": "601088",
+    "company": "中国神华",
+    "year": 2025,
+    "period": "FY",
+    "page_count": 310,
+    "source_sha256": "7068df1231922b8a2fcfd0336d9ae6550dabf7c7edc152d680089df8cc126bd2",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225064293.PDF",
+    "source_path": "data_root/financial_reports/submissions/7068df1231922b8a2fcfd0336d9ae6550dabf7c7edc152d680089df8cc126bd2.pdf"
+  },
+  {
+    "stock_code": "601088",
+    "company": "中国神华",
+    "year": 2025,
+    "period": "HY",
+    "page_count": 223,
+    "source_sha256": "7e22b1a78d82daa21b7525db851ff4d9c6b2e120dd8dabb5135d7bf60eccfb83",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-08-30/1224627413.PDF",
+    "source_path": "data_root/financial_reports/submissions/7e22b1a78d82daa21b7525db851ff4d9c6b2e120dd8dabb5135d7bf60eccfb83.pdf"
+  },
+  {
+    "stock_code": "601088",
+    "company": "中国神华",
+    "year": 2025,
+    "period": "Q1",
+    "page_count": 17,
+    "source_sha256": "87d13bf0fe9bf82107a00b112756feec8ca89ee4ac328d1bd5a30f367e5c1af1",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-26/1223307016.PDF",
+    "source_path": "data_root/financial_reports/submissions/87d13bf0fe9bf82107a00b112756feec8ca89ee4ac328d1bd5a30f367e5c1af1.pdf"
+  },
+  {
+    "stock_code": "601088",
+    "company": "中国神华",
+    "year": 2025,
+    "period": "Q3",
+    "page_count": 18,
+    "source_sha256": "e268baba86e13efdeabdb0b57fcc64d1153c30027d9435fbc2b4b272106e9342",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-10-25/1224736591.PDF",
+    "source_path": "data_root/financial_reports/submissions/e268baba86e13efdeabdb0b57fcc64d1153c30027d9435fbc2b4b272106e9342.pdf"
+  },
+  {
+    "stock_code": "601668",
+    "company": "中国建筑",
+    "year": 2023,
+    "period": "FY",
+    "page_count": 390,
+    "source_sha256": "5e4e7e5dcf13b1e4d20ee52fd0f05872729f9bc9d86d08f49785f9400ea82da8",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-04-19/1219674825.PDF",
+    "source_path": "data_root/financial_reports/submissions/5e4e7e5dcf13b1e4d20ee52fd0f05872729f9bc9d86d08f49785f9400ea82da8.pdf"
+  },
+  {
+    "stock_code": "601668",
+    "company": "中国建筑",
+    "year": 2023,
+    "period": "HY",
+    "page_count": 345,
+    "source_sha256": "ca7d2ff0b03656652e992de93014ef07ff64799cb5b066522c204b8bb2d2f1b9",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-08-30/1217701166.PDF",
+    "source_path": "data_root/financial_reports/submissions/ca7d2ff0b03656652e992de93014ef07ff64799cb5b066522c204b8bb2d2f1b9.pdf"
+  },
+  {
+    "stock_code": "601668",
+    "company": "中国建筑",
+    "year": 2023,
+    "period": "Q1",
+    "page_count": 17,
+    "source_sha256": "3f7284115cd0408c85f17c1d5fbc34cc27e1a47b7b898e14ecd7121d574093f2",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-04-28/1216664991.PDF",
+    "source_path": "data_root/financial_reports/submissions/3f7284115cd0408c85f17c1d5fbc34cc27e1a47b7b898e14ecd7121d574093f2.pdf"
+  },
+  {
+    "stock_code": "601668",
+    "company": "中国建筑",
+    "year": 2023,
+    "period": "Q3",
+    "page_count": 19,
+    "source_sha256": "cde7f90873abf71b178104846b8aafad4d6ee1302d583a07c779f86d8347e800",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2023-10-27/1218169877.PDF",
+    "source_path": "data_root/financial_reports/submissions/cde7f90873abf71b178104846b8aafad4d6ee1302d583a07c779f86d8347e800.pdf"
+  },
+  {
+    "stock_code": "601668",
+    "company": "中国建筑",
+    "year": 2024,
+    "period": "FY",
+    "page_count": 392,
+    "source_sha256": "fb6f713453da7dc53c12cb53653ceef590e5cf503d721faf16d9d9b3cdaf090d",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-16/1223102350.PDF",
+    "source_path": "data_root/financial_reports/submissions/fb6f713453da7dc53c12cb53653ceef590e5cf503d721faf16d9d9b3cdaf090d.pdf"
+  },
+  {
+    "stock_code": "601668",
+    "company": "中国建筑",
+    "year": 2024,
+    "period": "HY",
+    "page_count": 320,
+    "source_sha256": "f70a73f1ea23bd22f949e550617da0716f666458e1f17cb3e3b86f66bacbe2cc",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-08-30/1221058985.PDF",
+    "source_path": "data_root/financial_reports/submissions/f70a73f1ea23bd22f949e550617da0716f666458e1f17cb3e3b86f66bacbe2cc.pdf"
+  },
+  {
+    "stock_code": "601668",
+    "company": "中国建筑",
+    "year": 2024,
+    "period": "Q1",
+    "page_count": 19,
+    "source_sha256": "c3aee378bb149b35cfe52e485f4c43f88c594d432a9ab355267374589575c423",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-04-30/1219922919.PDF",
+    "source_path": "data_root/financial_reports/submissions/c3aee378bb149b35cfe52e485f4c43f88c594d432a9ab355267374589575c423.pdf"
+  },
+  {
+    "stock_code": "601668",
+    "company": "中国建筑",
+    "year": 2024,
+    "period": "Q3",
+    "page_count": 22,
+    "source_sha256": "e7ead6d28856bff970f91691a2401deadda533e1020a2597f132ffb940d3acc7",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-10-26/1221524494.PDF",
+    "source_path": "data_root/financial_reports/submissions/e7ead6d28856bff970f91691a2401deadda533e1020a2597f132ffb940d3acc7.pdf"
+  },
+  {
+    "stock_code": "601668",
+    "company": "中国建筑",
+    "year": 2025,
+    "period": "FY",
+    "page_count": 370,
+    "source_sha256": "be7c5a9a87af23f0f08405942c4159aac7be9dbb72c6979da56b81e69f588815",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-18/1225123321.PDF",
+    "source_path": "data_root/financial_reports/submissions/be7c5a9a87af23f0f08405942c4159aac7be9dbb72c6979da56b81e69f588815.pdf"
+  },
+  {
+    "stock_code": "601668",
+    "company": "中国建筑",
+    "year": 2025,
+    "period": "HY",
+    "page_count": 322,
+    "source_sha256": "d40d6d25b9381f59456cefbbdf5f14146919e8b671b69cd92b3614fb00a56633",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-08-29/1224610866.PDF",
+    "source_path": "data_root/financial_reports/submissions/d40d6d25b9381f59456cefbbdf5f14146919e8b671b69cd92b3614fb00a56633.pdf"
+  },
+  {
+    "stock_code": "601668",
+    "company": "中国建筑",
+    "year": 2025,
+    "period": "Q1",
+    "page_count": 22,
+    "source_sha256": "24c890451ade2ed247501a85f317acc517dc3698060dd7f206f7ec7a50619608",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-29/1223364547.PDF",
+    "source_path": "data_root/financial_reports/submissions/24c890451ade2ed247501a85f317acc517dc3698060dd7f206f7ec7a50619608.pdf"
+  },
+  {
+    "stock_code": "601668",
+    "company": "中国建筑",
+    "year": 2025,
+    "period": "Q3",
+    "page_count": 22,
+    "source_sha256": "15a888c7d68cecd7db8387bd6bac098b41ff2641f3b61169dbc254661a798b37",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-10-31/1224776735.PDF",
+    "source_path": "data_root/financial_reports/submissions/15a888c7d68cecd7db8387bd6bac098b41ff2641f3b61169dbc254661a798b37.pdf"
+  },
+  {
+    "stock_code": "600276",
+    "company": "恒瑞医药",
+    "year": 2023,
+    "period": "FY",
+    "page_count": 246,
+    "source_sha256": "4fe601137654acbb46898486bb61501678ba952426e66e7b0efbbd8fa48639cc",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-04-18/1219650115.PDF",
+    "source_path": "data_root/financial_reports/submissions/4fe601137654acbb46898486bb61501678ba952426e66e7b0efbbd8fa48639cc.pdf"
+  },
+  {
+    "stock_code": "600276",
+    "company": "恒瑞医药",
+    "year": 2024,
+    "period": "FY",
+    "page_count": 249,
+    "source_sha256": "7fad40fef23755f81ce5322f45483ea257ef026ebf1f7f5655c8d5998d7049fc",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-03-31/1222961962.PDF",
+    "source_path": "data_root/financial_reports/submissions/7fad40fef23755f81ce5322f45483ea257ef026ebf1f7f5655c8d5998d7049fc.pdf"
+  },
+  {
+    "stock_code": "600276",
+    "company": "恒瑞医药",
+    "year": 2025,
+    "period": "FY",
+    "page_count": 236,
+    "source_sha256": "fae80e2d132f5b6f2bfbb8bcdfd40e1267edb91d689389d63c8e291b0856ace6",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032585.PDF",
+    "source_path": "data_root/financial_reports/submissions/fae80e2d132f5b6f2bfbb8bcdfd40e1267edb91d689389d63c8e291b0856ace6.pdf"
+  },
+  {
+    "stock_code": "002352",
+    "company": "顺丰控股",
+    "year": 2023,
+    "period": "FY",
+    "page_count": 226,
+    "source_sha256": "f6b8df37483caf043756a4c06249d99b994cae0157ed797a1344229091411a5c",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-03-27/1219410699.PDF",
+    "source_path": "data_root/financial_reports/submissions/f6b8df37483caf043756a4c06249d99b994cae0157ed797a1344229091411a5c.pdf"
+  },
+  {
+    "stock_code": "002352",
+    "company": "顺丰控股",
+    "year": 2024,
+    "period": "FY",
+    "page_count": 250,
+    "source_sha256": "e17ec642bafcdade70524523a6fdda031d75accf57c034d96a3595933645025d",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-03-29/1222943385.PDF",
+    "source_path": "data_root/financial_reports/submissions/e17ec642bafcdade70524523a6fdda031d75accf57c034d96a3595933645025d.pdf"
+  },
+  {
+    "stock_code": "002352",
+    "company": "顺丰控股",
+    "year": 2025,
+    "period": "FY",
+    "page_count": 283,
+    "source_sha256": "240c05b80783bc350ba9fedf22487bc4ed0e370ccd3943ed6c2736de06050ae2",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225057387.PDF",
+    "source_path": "data_root/financial_reports/submissions/240c05b80783bc350ba9fedf22487bc4ed0e370ccd3943ed6c2736de06050ae2.pdf"
+  },
+  {
+    "stock_code": "600050",
+    "company": "中国联通",
+    "year": 2023,
+    "period": "FY",
+    "page_count": 215,
+    "source_sha256": "744478c65f5194900185e52fc9f4b7b26905dd30331e6bd1cad175e91c53ca52",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-03-20/1219348063.PDF",
+    "source_path": "data_root/financial_reports/submissions/744478c65f5194900185e52fc9f4b7b26905dd30331e6bd1cad175e91c53ca52.pdf"
+  },
+  {
+    "stock_code": "600050",
+    "company": "中国联通",
+    "year": 2024,
+    "period": "FY",
+    "page_count": 216,
+    "source_sha256": "7042aab8d1bd3b1583c216e7757d107c7db627d5284854eb18def52434c44d8b",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-03-19/1222833552.PDF",
+    "source_path": "data_root/financial_reports/submissions/7042aab8d1bd3b1583c216e7757d107c7db627d5284854eb18def52434c44d8b.pdf"
+  },
+  {
+    "stock_code": "600050",
+    "company": "中国联通",
+    "year": 2025,
+    "period": "FY",
+    "page_count": 213,
+    "source_sha256": "f13c0ee26f35fa8d3486c0464f372dd6189c6f591e36dc38c3110c89d4638c4b",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-20/1225078768.PDF",
+    "source_path": "data_root/financial_reports/submissions/f13c0ee26f35fa8d3486c0464f372dd6189c6f591e36dc38c3110c89d4638c4b.pdf"
+  },
+  {
+    "stock_code": "688111",
+    "company": "金山办公",
+    "year": 2023,
+    "period": "FY",
+    "page_count": 305,
+    "source_sha256": "e07701bbf871a58308efc05126c25377e37f8cc917fbec6ab52530c557829dce",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-03-21/1219361803.PDF",
+    "source_path": "data_root/financial_reports/submissions/e07701bbf871a58308efc05126c25377e37f8cc917fbec6ab52530c557829dce.pdf"
+  },
+  {
+    "stock_code": "688111",
+    "company": "金山办公",
+    "year": 2024,
+    "period": "FY",
+    "page_count": 296,
+    "source_sha256": "168fb9dcaaedb27756391912837ddb96098726829305d251a8f8bd64ee908848",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-03-20/1222847501.PDF",
+    "source_path": "data_root/financial_reports/submissions/168fb9dcaaedb27756391912837ddb96098726829305d251a8f8bd64ee908848.pdf"
+  },
+  {
+    "stock_code": "688111",
+    "company": "金山办公",
+    "year": 2025,
+    "period": "FY",
+    "page_count": 262,
+    "source_sha256": "bf6ade124527896edb1c1be6af04a7d6b4c0eb964de42a96a77db7dbc6cee281",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2026-03-26/1225032227.PDF",
+    "source_path": "data_root/financial_reports/submissions/bf6ade124527896edb1c1be6af04a7d6b4c0eb964de42a96a77db7dbc6cee281.pdf"
+  },
+  {
+    "stock_code": "600019",
+    "company": "宝钢股份",
+    "year": 2023,
+    "period": "FY",
+    "page_count": 280,
+    "source_sha256": "2bd0a79214c24e45b43d5c64cd8bbc5b114c0fd727811b8865b5b3656f22db04",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2024-04-27/1219853660.PDF",
+    "source_path": "data_root/financial_reports/submissions/2bd0a79214c24e45b43d5c64cd8bbc5b114c0fd727811b8865b5b3656f22db04.pdf"
+  },
+  {
+    "stock_code": "600019",
+    "company": "宝钢股份",
+    "year": 2024,
+    "period": "FY",
+    "page_count": 272,
+    "source_sha256": "0f607360d5977d9ede8ade0fc4c9de176545b04c30ec269059dd7754b4ebebaa",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-26/1223329102.PDF",
+    "source_path": "data_root/financial_reports/submissions/0f607360d5977d9ede8ade0fc4c9de176545b04c30ec269059dd7754b4ebebaa.pdf"
+  },
+  {
+    "stock_code": "600019",
+    "company": "宝钢股份",
+    "year": 2025,
+    "period": "FY",
+    "page_count": 245,
+    "source_sha256": "9d910b7b6a78fe2ccae1345c8651ca2e592d83b04bc2705f51d611ec0e1545a8",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225257227.PDF",
+    "source_path": "data_root/financial_reports/submissions/9d910b7b6a78fe2ccae1345c8651ca2e592d83b04bc2705f51d611ec0e1545a8.pdf"
+  }
+]

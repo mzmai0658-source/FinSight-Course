@@ -1,0 +1,25 @@
+{
+  "tag": "course-assets-v1",
+  "files": {
+    "FinSight-BERT-2026.zip": {
+      "sha256": "aedb6dad406d58f96cf5b2bdd6cf86c5b1ffecbe71d35090cdc11c3381567419",
+      "bytes": 381093292
+    },
+    "FinSight-BERT-3407.zip": {
+      "sha256": "1472e62ef9412e87bbffdf4fe8a42797248fdb83330deb0f47a6953cb9c64b76",
+      "bytes": 381095584
+    },
+    "FinSight-BERT-42.zip": {
+      "sha256": "6a5929a9d2547bb8e0368758a048f8e6b1e73f8570aba27f90aa55b5a0d4b797",
+      "bytes": 381094265
+    },
+    "FinSight-Data.zip": {
+      "sha256": "edc910a7d64e0325c11526e1b516a7d19c112ae6a75737ad58f104e61599326e",
+      "bytes": 9547122
+    },
+    "FinSight-Vectors.zip": {
+      "sha256": "041c676910934c24117b3279eb8bfbf955b3e615766930259458e271b5998db7",
+      "bytes": 95573083
+    }
+  }
+}
