@@ -29,5 +29,10 @@ with socket.create_connection(("127.0.0.1", cfg["ports"]["REDIS_PORT"]), timeout
         if Path(config_path.decode("ascii")).resolve() != (ROOT / ".local_runtime/redis.conf").resolve():
             raise RuntimeError("Unexpected Redis configuration")
         sock.sendall(command("SHUTDOWN", "SAVE"))
-        if stream.readline():
-            raise RuntimeError("Shutdown failed")
+        try:
+            if stream.readline():
+                raise RuntimeError("Shutdown failed")
+        except ConnectionResetError:
+            # Windows can reset this connection after the final save.
+            # The parent checks that all service ports have actually closed.
+            pass
