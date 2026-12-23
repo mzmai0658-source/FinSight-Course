@@ -11,7 +11,7 @@ $process = Get-CimInstance Win32_Process -Filter "ProcessId=$($listener.OwningPr
 $parent = Get-CimInstance Win32_Process -Filter "ProcessId=$launcher"
 if ($process.ParentProcessId -ne $launcher -or
     $parent.ExecutablePath -ne (Join-Path $root ".venv\Scripts\python.exe") -or
-    $process.CommandLine -notmatch "uvicorn src\.api\.main:app --host 127\.0\.0\.1 --port $port$") {
+    $process.CommandLine.TrimEnd() -notmatch "uvicorn src\.api\.main:app --host 127\.0\.0\.1 --port $port$") {
     throw "Cannot establish that this process belongs to the current checkout. Nothing stopped."
 }
 Stop-Process -Id $process.ProcessId -ErrorAction Stop
