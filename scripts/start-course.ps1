@@ -4,7 +4,13 @@ $ErrorActionPreference = "Stop"
 $Root = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
 if (-not $EnvFile) { $EnvFile = Join-Path $Root ".env" }
 $EnvFile = (Resolve-Path -LiteralPath $EnvFile).Path
+$providedLLM = $env:LLM_API_KEY
+$providedEmbedding = $env:DASHSCOPE_API_KEY
 . (Join-Path $PSScriptRoot "Load-Env.ps1") -EnvFile $EnvFile -Override -SkipCredentialPreparation
+if ($env:PUBLIC_INSTALL_ID) {
+    if ($providedLLM -and -not $env:LLM_API_KEY) { $env:LLM_API_KEY = $providedLLM }
+    if ($providedEmbedding -and -not $env:DASHSCOPE_API_KEY) { $env:DASHSCOPE_API_KEY = $providedEmbedding }
+}
 if ($env:COURSE_ENABLED -ne "true" -or $env:DB_NAME -notmatch '^finsight_course_[a-zA-Z0-9_]+$' -or
     $env:MYSQL_DATABASE -ne $env:DB_NAME -or $env:SQL_DB_NAME -ne $env:DB_NAME -or
     $env:SQL_DB_USER -eq $env:DB_USER -or $env:DB_USER -eq "root") {
