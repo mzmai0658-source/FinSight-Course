@@ -6,6 +6,7 @@ export interface Report extends FinancialMaterial {
   unverified: number;
   derived: number;
   ocr: boolean;
+  textOrigin?: string;
   sourceUrl?: string;
 }
 export interface Catalog {

@@ -17,9 +17,9 @@ import java.nio.charset.StandardCharsets;
 import static org.junit.jupiter.api.Assertions.*;
 
 class FinancialMaterialControllerTest {
-    @Test void supportsSelectedReportsLargerThanTheSharedEightMiBLimit() throws Exception {
+    @Test void supportsExpandedReportsOverTheOldThirtyTwoMiBLimit() throws Exception {
         login();
-        byte[] pdf = new byte[10 * 1024 * 1024];
+        byte[] pdf = new byte[56 * 1024 * 1024];
         System.arraycopy("%PDF-1.7".getBytes(StandardCharsets.US_ASCII), 0, pdf, 0, 8);
         var server = com.sun.net.httpserver.HttpServer.create(new java.net.InetSocketAddress("127.0.0.1",0),0);
         server.createContext("/internal/materials/financial/601668/2025/FY/file", exchange -> {

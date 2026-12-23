@@ -57,10 +57,10 @@ public class FinancialMaterialController {
         if(!code.matches("\\d{6}") || year<1900 || year>2200 || !period.matches("FY|HY|Q1|Q3")) throw new BizException(ErrorCode.NOT_FOUND);
         ResponseEntity<byte[]> response;
         try {
-            // The selected 119-report corpus includes PDFs larger than the shared 8 MiB JSON limit.
+            // The 134-report edition includes a 55.6 MiB PDF. Keep bounded, pre-commit validation.
             // Bound this PDF request separately; leave other client response limits unchanged.
             response=agentWebClient.mutate()
-                    .codecs(config -> config.defaultCodecs().maxInMemorySize(32 * 1024 * 1024)).build()
+                    .codecs(config -> config.defaultCodecs().maxInMemorySize(64 * 1024 * 1024)).build()
                     .get().uri("/internal/materials/financial/{code}/{year}/{period}/file",code,year,period)
                     .retrieve().toEntity(byte[].class).block(Duration.ofSeconds(30));
         } catch(WebClientResponseException.NotFound e) {

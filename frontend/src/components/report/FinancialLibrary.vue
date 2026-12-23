@@ -124,7 +124,7 @@ onBeforeUnmount(()=>{disposed=true;version++;Object.values(pdfUrls.value).forEac
 
         <p v-if="item.identityStatus === 'unresolved'" class="card__note">公司或报告期尚待确认。</p>
         <div v-if="item.chunks!=null" class="processing">
-           <p>PDF {{item.pdfAvailable?'可查':'缺失'}} · OCR {{item.ocr?'已收录':'待处理'}} · 向量 {{item.chunks}} 段</p>
+           <p>PDF {{item.pdfAvailable?'可查':'缺失'}} · {{item.textOrigin==='pdf-page-projection-v1'?'按 PDF 页定位':item.ocr?'OCR 已收录':'正文待处理'}} · 向量 {{item.chunks}} 段</p>
            <p>已核验 {{item.verified}} · 待核验 {{item.unverified}} · 派生 {{item.derived}}</p>
            <a v-if="item.sourceUrl?.startsWith('https://')" :href="item.sourceUrl" target="_blank" rel="noopener noreferrer">披露来源 ↗</a>
          </div>
