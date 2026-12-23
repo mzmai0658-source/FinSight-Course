@@ -28,6 +28,7 @@ ROOTS = (
     "datasets",
 )
 TOP = (
+    "Start-FinSight.cmd",
     ".env.example",
     ".env.demo.example",
     ".gitattributes",

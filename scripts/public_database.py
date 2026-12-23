@@ -29,6 +29,10 @@ def config():
             raise RuntimeError("Use a fresh directory. Existing .env or database is protected.")
         ports = dict(DB_PORT=23317,REDIS_PORT=26389,RABBITMQ_PORT=25688,
                      COURSE_DIST_PORT=25689,API_PORT=28129,SERVER_PORT=28290,COURSE_UI_PORT=25210)
+        offset=int(os.getenv("FINSIGHT_PORT_OFFSET","0"))
+        if not 0 <= offset <= 30000:
+            raise ValueError("Invalid local port offset")
+        ports={k: p+offset for k,p in ports.items()}
         for k,p in ports.items():
             with socket.socket() as sock:
                 try:

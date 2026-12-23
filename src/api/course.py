@@ -77,7 +77,8 @@ def inventory(version):
                 industry=r.get("industry") or INDUSTRIES.get(r["company"], "其他"),
                 pdfAvailable=(ROOT / r["source_path"]).is_file(),
                 structured=bool(s),
-                ocr=bool(chunks.get(k)),
+                ocr=bool(chunks.get(k)) and idx.get("restored_passages") != "pdf-page-projection-v1",
+                textOrigin=idx.get("restored_passages", "original-ocr"),
                 chunks=chunks.get(k, 0),
                 sourceUrl=r.get("source_url"),
                 verified=s["verified"],
@@ -141,6 +142,21 @@ def switch(request: Switch):
     from src.agent.v3.repository import facts
     from src.retrieval import collection
 
+    def index_count(name, metadata):
+        if os.getenv("PUBLIC_INSTALL_ID") and not os.getenv("DASHSCOPE_API_KEY"):
+            # Only count stored vectors. A new text query still requires credentials.
+            import chromadb
+            from src.agent.tool_shared import resolve_chroma_db_path
+            col = chromadb.PersistentClient(path=str(resolve_chroma_db_path())).get_collection(
+                name, embedding_function=None
+            )
+            if not metadata.get("embedding_fingerprint") or (
+                col.metadata.get("embedding_fingerprint") != metadata["embedding_fingerprint"]
+            ):
+                raise HTTPException(409)
+            return col.count()
+        return collection(name)[0].count()
+
     item = next((x for x in versions() if x["dataset"] == request.dataset), None)
     if not item:
         raise HTTPException(422)
@@ -155,7 +171,7 @@ def switch(request: Switch):
             or len(repo.report_catalog()) != item["reports"]
             or len({v["stock_code"] for v in repo.report_catalog()})
             != item["companies"]
-            or collection(repo.collection)[0].count() != idx["chunks"]
+            or index_count(repo.collection, idx) != idx["chunks"]
             or not all(r["pdfAvailable"] and r["chunks"] for r in inventory(version))
         ):
             raise HTTPException(409)
