@@ -22,9 +22,11 @@ with socket.create_connection(("127.0.0.1", cfg["ports"]["REDIS_PORT"]), timeout
         size = stream.readline()
         if not size.startswith(b"$") or not 0 < int(size[1:]) <= 65536:
             raise RuntimeError("Redis INFO unavailable")
-        pairs = dict(line.split(":", 1) for line in stream.read(int(size[1:])).decode().splitlines() if ":" in line)
+        fields = stream.read(int(size[1:])).splitlines()
+        # Windows INFO may include localized OS names. Decode only the ASCII installation path.
+        config_path = next((line.split(b":", 1)[1] for line in fields if line.startswith(b"config_file:")), b"")
         stream.read(2)
-        if Path(pairs.get("config_file", "")).resolve() != (ROOT / ".local_runtime/redis.conf").resolve():
+        if Path(config_path.decode("ascii")).resolve() != (ROOT / ".local_runtime/redis.conf").resolve():
             raise RuntimeError("Unexpected Redis configuration")
         sock.sendall(command("SHUTDOWN", "SAVE"))
         if stream.readline():
