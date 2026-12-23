@@ -7,10 +7,6 @@ $EnvFile = (Resolve-Path -LiteralPath $EnvFile).Path
 $providedLLM = $env:LLM_API_KEY
 $providedEmbedding = $env:DASHSCOPE_API_KEY
 . (Join-Path $PSScriptRoot "Load-Env.ps1") -EnvFile $EnvFile -Override -SkipCredentialPreparation
-if ($env:PUBLIC_INSTALL_ID) {
-    if ($providedLLM -and -not $env:LLM_API_KEY) { $env:LLM_API_KEY = $providedLLM }
-    if ($providedEmbedding -and -not $env:DASHSCOPE_API_KEY) { $env:DASHSCOPE_API_KEY = $providedEmbedding }
-}
 if ($env:COURSE_ENABLED -ne "true" -or $env:DB_NAME -notmatch '^finsight_course_[a-zA-Z0-9_]+$' -or
     $env:MYSQL_DATABASE -ne $env:DB_NAME -or $env:SQL_DB_NAME -ne $env:DB_NAME -or
     $env:SQL_DB_USER -eq $env:DB_USER -or $env:DB_USER -eq "root") {
@@ -70,7 +66,12 @@ if (-not (Test-CourseQueues)) {
     for ($i=0; $i -lt 60 -and -not (Test-CourseQueues); $i++) { Start-Sleep -Seconds 1 }
     if (-not (Test-CourseQueues)) { throw "Check Redis and RabbitMQ logs in .local_runtime." }
 }
+if ($env:PUBLIC_INSTALL_ID) {
+    if ($providedLLM -and -not $env:LLM_API_KEY) { $env:LLM_API_KEY = $providedLLM }
+    if ($providedEmbedding -and -not $env:DASHSCOPE_API_KEY) { $env:DASHSCOPE_API_KEY = $providedEmbedding }
+}
 Start-CourseComponent "course-agent" $Root $python @("-m","uvicorn","src.api.main:app","--host","127.0.0.1","--port",$env:API_PORT) $env:API_PORT "/api/health" '"knowledge_base"'
+if ($env:PUBLIC_INSTALL_ID) { $env:LLM_API_KEY = $null; $env:DASHSCOPE_API_KEY = $null }
 Start-CourseComponent "course-api" $Root $java @("-jar","backend-java/target/$($jar.Name)","--server.address=127.0.0.1") $env:SERVER_PORT "/actuator/health" '"status"\s*:\s*"UP"'
 # Keep service credentials out of Vite and its plugins.
 foreach ($key in @("LLM_API_KEY","DASHSCOPE_API_KEY","ADMIN_PASSWORD","JWT_SECRET","INTERNAL_API_TOKEN","DB_PASSWORD","SQL_DB_PASSWORD","MYSQL_PASSWORD","RABBITMQ_PASSWORD","REDIS_PASSWORD","PADDLEOCR_API_TOKEN","RABBITMQ_ERLANG_COOKIE","ERL_FLAGS")) {

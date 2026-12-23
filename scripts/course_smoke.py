@@ -38,7 +38,7 @@ questions = [
     ("clarify", "请查2024年年报的营业收入。"),
     ("cancel", "请比较美的集团和比亚迪2025年全年营业收入并解释变化原因。"),
 ]
-output = Path("results/sse-v31.json")
+output = Path(".runtime/public/sse-check.json" if env.get("PUBLIC_INSTALL_ID") else "results/sse-v31.json")
 if "--resume" in sys.argv and output.is_file():
     summary = json.loads(output.read_text("utf8"))
     if [r["scenario"] for r in summary] != [x[0] for x in questions[: len(summary)]]:
