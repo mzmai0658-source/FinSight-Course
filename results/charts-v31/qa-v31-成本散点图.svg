@@ -1,0 +1,88 @@
+<svg width="1188" height="385" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="full" viewBox="0 0 1188 385">
+<rect width="1188" height="385" x="0" y="0" fill="#fff"></rect>
+<path d="M49.7871 323.5L1163 323.5" fill="none" stroke="#dbdee4" class="zr2-cls-24"></path>
+<path d="M49.7871 281.5L1163 281.5" fill="none" stroke="#dbdee4" class="zr2-cls-24"></path>
+<path d="M49.7871 240.5L1163 240.5" fill="none" stroke="#dbdee4" class="zr2-cls-24"></path>
+<path d="M49.7871 198.5L1163 198.5" fill="none" stroke="#dbdee4" class="zr2-cls-24"></path>
+<path d="M49.7871 156.5L1163 156.5" fill="none" stroke="#dbdee4" class="zr2-cls-24"></path>
+<path d="M49.7871 115.5L1163 115.5" fill="none" stroke="#dbdee4" class="zr2-cls-24"></path>
+<path d="M50.5 115L50.5 323" fill="none" stroke="#dbdee4" class="zr2-cls-24"></path>
+<path d="M328.5 115L328.5 323" fill="none" stroke="#dbdee4" class="zr2-cls-24"></path>
+<path d="M606.5 115L606.5 323" fill="none" stroke="#dbdee4" class="zr2-cls-24"></path>
+<path d="M884.5 115L884.5 323" fill="none" stroke="#dbdee4" class="zr2-cls-24"></path>
+<path d="M1163.5 115L1163.5 323" fill="none" stroke="#dbdee4" class="zr2-cls-24"></path>
+<path d="M50.5 323L50.5 115" fill="none" stroke="#54555a" stroke-linecap="round" class="zr2-cls-24"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" xml:space="preserve" y="6" transform="translate(606.3936 349)" fill="#54555a">已知生成用量估算上限（元 / 题）</text>
+<path d="M49.7871 323.5L1163 323.5" fill="none" stroke="#54555a" stroke-linecap="round" class="zr2-cls-24"></path>
+<path d="M49.7871 323.5L44.7871 323.5" fill="none" stroke="#54555a" class="zr2-cls-24"></path>
+<path d="M49.7871 281.5L44.7871 281.5" fill="none" stroke="#54555a" class="zr2-cls-24"></path>
+<path d="M49.7871 240.5L44.7871 240.5" fill="none" stroke="#54555a" class="zr2-cls-24"></path>
+<path d="M49.7871 198.5L44.7871 198.5" fill="none" stroke="#54555a" class="zr2-cls-24"></path>
+<path d="M49.7871 156.5L44.7871 156.5" fill="none" stroke="#54555a" class="zr2-cls-24"></path>
+<path d="M49.7871 115.5L44.7871 115.5" fill="none" stroke="#54555a" class="zr2-cls-24"></path>
+<path d="M50.5 323L50.5 328" fill="none" stroke="#54555a" class="zr2-cls-24"></path>
+<path d="M328.5 323L328.5 328" fill="none" stroke="#54555a" class="zr2-cls-24"></path>
+<path d="M606.5 323L606.5 328" fill="none" stroke="#54555a" class="zr2-cls-24"></path>
+<path d="M884.5 323L884.5 328" fill="none" stroke="#54555a" class="zr2-cls-24"></path>
+<path d="M1163.5 323L1163.5 328" fill="none" stroke="#54555a" class="zr2-cls-24"></path>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(41.7871 323)" fill="#54555a">0%</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(41.7871 281.4)" fill="#54555a">20%</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(41.7871 239.8)" fill="#54555a">40%</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(41.7871 198.2)" fill="#54555a">60%</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(41.7871 156.6)" fill="#54555a">80%</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(41.7871 115)" fill="#54555a">100%</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" y="6" transform="translate(49.7871 331)" fill="#54555a">0</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" y="6" transform="translate(328.0903 331)" fill="#54555a">0.002</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" y="6" transform="translate(606.3936 331)" fill="#54555a">0.004</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" y="6" transform="translate(884.6968 331)" fill="#54555a">0.006</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" y="6" transform="translate(1163 331)" fill="#54555a">0.008</text>
+<path d="M1 0A1 1 0 1 1 1 -0.0001" transform="matrix(8,0,0,8,95.9251,302.2)" fill="#2456c1" fill-opacity="0.8" class="zr2-cls-25"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.0001" transform="matrix(8,0,0,8,622.4957,187.8)" fill="#13a082" fill-opacity="0.8" class="zr2-cls-26"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.0001" transform="matrix(8,0,0,8,1158.1784,163.464)" fill="#df8726" fill-opacity="0.8" class="zr2-cls-27"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.0001" transform="matrix(8,0,0,8,1084.4814,128.936)" fill="#8265c3" fill-opacity="0.8" class="zr2-cls-28"></path>
+<path d="M-5 -5.5l165.1406 0l0 25l-165.1406 0Z" transform="translate(516.4297 62.5)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#b7b9be" stroke-width="0" class="zr2-cls-24"></path>
+<path d="M19.5 7A7 7 0 1 1 19.5 6.9993" transform="translate(510.9297 62.5)" fill="#2456c1" fill-opacity="0.8" class="zr2-cls-24"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" x="30" y="7" transform="translate(510.9297 62.5)" fill="#54555a">A</text>
+<path d="M5.5 0l32.9434 0l0 14l-32.9434 0Z" transform="translate(510.9297 62.5)" fill="none" class="zr2-cls-29"></path>
+<path d="M19.5 7A7 7 0 1 1 19.5 6.9993" transform="translate(551.873 62.5)" fill="#13a082" fill-opacity="0.8" class="zr2-cls-24"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" x="30" y="7" transform="translate(551.873 62.5)" fill="#54555a">B</text>
+<path d="M5.5 0l32.0293 0l0 14l-32.0293 0Z" transform="translate(551.873 62.5)" fill="none" class="zr2-cls-29"></path>
+<path d="M19.5 7A7 7 0 1 1 19.5 6.9993" transform="translate(591.9023 62.5)" fill="#df8726" fill-opacity="0.8" class="zr2-cls-24"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" x="30" y="7" transform="translate(591.9023 62.5)" fill="#54555a">C</text>
+<path d="M5.5 0l32.5273 0l0 14l-32.5273 0Z" transform="translate(591.9023 62.5)" fill="none" class="zr2-cls-29"></path>
+<path d="M19.5 7A7 7 0 1 1 19.5 6.9993" transform="translate(632.4297 62.5)" fill="#8265c3" fill-opacity="0.8" class="zr2-cls-24"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" x="30" y="7" transform="translate(632.4297 62.5)" fill="#54555a">D</text>
+<path d="M5.5 0l33.6406 0l0 14l-33.6406 0Z" transform="translate(632.4297 62.5)" fill="none" class="zr2-cls-29"></path>
+<path d="M-5 -5l1183 0l0 51l-1183 0Z" transform="translate(5 5)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#3c3c41" stroke-width="0" class="zr2-cls-24"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:15px;font-family:Microsoft YaHei;font-weight:bold;" xml:space="preserve" y="7.5" transform="translate(5 5)" fill="#14294a">成本散点图 · 程序初评</text>
+<path d="M0 25l1173 0l0 16l-1173 0Z" transform="translate(5 5)" fill="none" class="zr2-cls-24"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:11px;font-family:Microsoft YaHei;" xml:space="preserve" y="33" transform="translate(5 5)" fill="#86878c">n=240 · course-base-v1 · deepseek-flash · T=0 · 2026/12/15 19:05:27 · 重算 3.1.1</text>
+<style ><![CDATA[
+.zr2-cls-24:hover {
+pointer-events:none;
+}
+.zr2-cls-25:hover {
+cursor:pointer;
+fill:rgba(39,94,212,1);
+}
+.zr2-cls-26:hover {
+cursor:pointer;
+fill:rgba(20,176,143,1);
+}
+.zr2-cls-27:hover {
+cursor:pointer;
+fill:rgba(245,148,41,1);
+}
+.zr2-cls-28:hover {
+cursor:pointer;
+fill:rgba(143,111,214,1);
+}
+.zr2-cls-29:hover {
+cursor:pointer;
+fill:rgba(0,0,0,0);
+}
+
+]]>
+
+</style>
+</svg>

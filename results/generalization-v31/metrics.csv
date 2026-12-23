@@ -1,0 +1,34 @@
+﻿id,mode,category,question,answer,error,ms,tokens,calls_count,complete,provisional,pending,numeric,citation,partial,status,subtasks,cause_success,gap_disclosed,correct_gap,hallucination,unsupported_proxy,refusal,context,wrong_value,wrong_inheritance
+generalization-001,D,跨行业查询,恒瑞医药2023年报的合并营业收入是多少？以亿元保留两位小数。,恒瑞医药 2023 年报的营业收入为 **228.20 亿元**（合并口径）。,,1610.0,6175,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+generalization-002,D,跨行业查询,恒瑞医药2024年报的合并营业收入是多少？以亿元保留两位小数。,恒瑞医药 2024 年报的营业收入为 **279.85 亿元**（合并口径）。,,1453.0,6175,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+generalization-003,D,跨行业查询,恒瑞医药2025年报的合并营业收入是多少？以亿元保留两位小数。,恒瑞医药 2025 年报的营业收入为 **316.29 亿元**（合并口径）。,,1484.0,6175,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+generalization-004,D,跨年计算,恒瑞医药2025全年合并营业收入减去2024年全年，差额为多少亿元？保留两位小数。,恒瑞医药的合并营业收入 差额为 **36.45 亿元**；比较2025 年报与2024 年报，本期减基期。,,1656.0,6252,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'formula': True}",,,,False,False,,,False,
+generalization-005,D,跨年趋势,画出恒瑞医药2023年至2025年各年合并营业收入折线图，亿元，保留两位小数。,恒瑞医药营业收入（合并口径）为2023 年报 228.20 亿元、2024 年报 279.85 亿元、2025 年报 316.29 亿元。,,1672.0,6224,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'chart': True}",,,,False,False,,,False,
+generalization-006,D,跨行业查询,顺丰控股2023年报的合并营业收入是多少？以亿元保留两位小数。,"顺丰控股 2023 年报的营业收入为 **2,584.09 亿元**（合并口径）。",,1625.0,6175,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+generalization-007,D,跨行业查询,顺丰控股2024年报的合并营业收入是多少？以亿元保留两位小数。,"顺丰控股 2024 年报的营业收入为 **2,844.20 亿元**（合并口径）。",,1688.0,6175,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+generalization-008,D,跨行业查询,顺丰控股2025年报的合并营业收入是多少？以亿元保留两位小数。,"顺丰控股 2025 年报的营业收入为 **3,082.27 亿元**（合并口径）。",,1547.0,6175,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+generalization-009,D,跨年计算,顺丰控股2025全年合并营业收入减去2024年全年，差额为多少亿元？保留两位小数。,顺丰控股的合并营业收入 差额为 **238.07 亿元**；比较2025 年报与2024 年报，本期减基期。,,1672.0,6252,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'formula': True}",,,,False,False,,,False,
+generalization-010,D,跨年趋势,画出顺丰控股2023年至2025年各年合并营业收入折线图，亿元，保留两位小数。,"顺丰控股营业收入（合并口径）为2023 年报 2,584.09 亿元、2024 年报 2,844.20 亿元、2025 年报 3,082.27 亿元。",,1625.0,6224,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'chart': True}",,,,False,False,,,False,
+generalization-011,D,跨行业查询,中国联通2023年报的合并营业收入是多少？以亿元保留两位小数。,"中国联通 2023 年报的营业收入为 **3,725.97 亿元**（合并口径）。",,1547.0,6173,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+generalization-012,D,跨行业查询,中国联通2024年报的合并营业收入是多少？以亿元保留两位小数。,"中国联通 2024 年报的营业收入为 **3,895.89 亿元**（合并口径）。",,1500.0,6173,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+generalization-013,D,跨行业查询,中国联通2025年报的合并营业收入是多少？以亿元保留两位小数。,"中国联通 2025 年报的营业收入为 **3,922.23 亿元**（合并口径）。",,1860.0,6173,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+generalization-014,D,跨年计算,中国联通2025全年合并营业收入减去2024年全年，差额为多少亿元？保留两位小数。,中国联通的合并营业收入 差额为 **26.34 亿元**；比较2025 年报与2024 年报，本期减基期。,,1641.0,6250,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'formula': True}",,,,False,False,,,False,
+generalization-015,D,跨年趋势,画出中国联通2023年至2025年各年合并营业收入折线图，亿元，保留两位小数。,"| 公司 | 报告期 | 指标 | 口径 | 数值 | 单位 |
+|---|---|---|---|---:|---|
+| 中国联通 | 2023 年报 | 营业收入 | 合并 | 3,725.97 | 亿元 |
+| 中国联通 | 2024 年报 | 营业收入 | 合并 | 3,895.89 | 亿元 |
+| 中国联通 | 2025 年报 | 营业收入 | 合并 | 3,922.23 | 亿元 |",,1672.0,6207,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'chart': True}",,,,False,False,,,False,
+generalization-016,D,跨行业查询,金山办公2023年报的合并营业收入是多少？以亿元保留两位小数。,金山办公 2023 年报的营业收入为 **45.56 亿元**（合并口径）。,,1546.0,6173,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+generalization-017,D,跨行业查询,金山办公2024年报的合并营业收入是多少？以亿元保留两位小数。,金山办公 2024 年报的营业收入为 **51.21 亿元**（合并口径）。,,1484.0,6173,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+generalization-018,D,跨行业查询,金山办公2025年报的合并营业收入是多少？以亿元保留两位小数。,金山办公 2025 年报的营业收入为 **59.29 亿元**（合并口径）。,,1484.0,6173,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+generalization-019,D,跨年计算,金山办公2025全年合并营业收入减去2024年全年，差额为多少亿元？保留两位小数。,金山办公的合并营业收入 差额为 **8.08 亿元**；比较2025 年报与2024 年报，本期减基期。,,1782.0,6250,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'formula': True}",,,,False,False,,,False,
+generalization-020,D,跨年趋势,画出金山办公2023年至2025年各年合并营业收入折线图，亿元，保留两位小数。,"| 公司 | 报告期 | 指标 | 口径 | 数值 | 单位 |
+|---|---|---|---|---:|---|
+| 金山办公 | 2023 年报 | 营业收入 | 合并 | 45.56 | 亿元 |
+| 金山办公 | 2024 年报 | 营业收入 | 合并 | 51.21 | 亿元 |
+| 金山办公 | 2025 年报 | 营业收入 | 合并 | 59.29 | 亿元 |",,1578.0,6207,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'chart': True}",,,,False,False,,,False,
+generalization-021,D,跨行业查询,宝钢股份2023年报的合并营业收入是多少？以亿元保留两位小数。,"宝钢股份 2023 年报的营业收入为 **3,445.00 亿元**（合并口径）。",,1531.0,6175,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+generalization-022,D,跨行业查询,宝钢股份2024年报的合并营业收入是多少？以亿元保留两位小数。,"宝钢股份 2024 年报的营业收入为 **3,221.16 亿元**（合并口径）。",,1610.0,6175,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+generalization-023,D,跨行业查询,宝钢股份2025年报的合并营业收入是多少？以亿元保留两位小数。,"宝钢股份 2025 年报的营业收入为 **3,175.08 亿元**（合并口径）。",,1500.0,6175,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+generalization-024,D,跨年计算,宝钢股份2025全年合并营业收入减去2024年全年，差额为多少亿元？保留两位小数。,宝钢股份的合并营业收入 差额为 **-46.08 亿元**；比较2025 年报与2024 年报，本期减基期。,,2032.0,6252,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'formula': True}",,,,False,False,,,False,
+generalization-025,D,跨年趋势,画出宝钢股份2023年至2025年各年合并营业收入折线图，亿元，保留两位小数。,"宝钢股份营业收入（合并口径）为2023 年报 3,445.00 亿元、2024 年报 3,221.16 亿元、2025 年报 3,175.08 亿元。",,1640.0,6224,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'chart': True}",,,,False,False,,,False,

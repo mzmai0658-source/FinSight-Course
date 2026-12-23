@@ -1,0 +1,7632 @@
+{
+  "batch": "v31",
+  "plan": "7204c0b564fefc80fe20cdb75039f27e17cb45aab399b6aa25a798d8fe54922f",
+  "scheduled": 1420,
+  "recorded": 1420,
+  "replays": 480,
+  "evidence": {
+    "n": 180,
+    "reports": 45,
+    "passed": 180,
+    "same": 180,
+    "hits": 180,
+    "first_in_report_ms": {
+      "n": 45,
+      "mean": 1618.4845,
+      "p95": 2876.138,
+      "maximum": 7033.35
+    },
+    "full_ms": {
+      "n": 180,
+      "mean": 647.7483,
+      "p95": 1754.65,
+      "maximum": 7033.35
+    },
+    "warm_ms": {
+      "n": 180,
+      "mean": 1.7681,
+      "p95": 2.284,
+      "maximum": 4.163
+    },
+    "algorithm": "84b7d3f009af5efac8db4a0010efc2fafc808b0420db3bec2f97bc21d27d247f"
+  },
+  "latency": {
+    "基础查询": {
+      "original": {
+        "ms": {
+          "n": 10,
+          "mean": 3275.1,
+          "p50": 3000.0,
+          "p95": 4719.0
+        },
+        "input_tokens": {
+          "n": 10,
+          "mean": 14132.2,
+          "p50": 14132,
+          "p95": 14134
+        },
+        "tokens": {
+          "n": 10,
+          "mean": 14270.4,
+          "p50": 14270,
+          "p95": 14273
+        },
+        "answered": 10,
+        "pending": 0,
+        "errors": 0
+      },
+      "optimized": {
+        "ms": {
+          "n": 10,
+          "mean": 1865.5,
+          "p50": 1734.0,
+          "p95": 2375.0
+        },
+        "input_tokens": {
+          "n": 10,
+          "mean": 5994.3,
+          "p50": 5993,
+          "p95": 6000
+        },
+        "tokens": {
+          "n": 10,
+          "mean": 6132.5,
+          "p50": 6131,
+          "p95": 6139
+        },
+        "answered": 10,
+        "pending": 0,
+        "errors": 0
+      },
+      "independent": {
+        "ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null
+        },
+        "input_tokens": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null
+        },
+        "tokens": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null
+        },
+        "answered": 0,
+        "pending": 0,
+        "errors": 0
+      },
+      "pooled": {
+        "ms": {
+          "n": 10,
+          "mean": 1865.5,
+          "p50": 1734.0,
+          "p95": 2375.0
+        },
+        "input_tokens": {
+          "n": 10,
+          "mean": 5994.3,
+          "p50": 5993,
+          "p95": 6000
+        },
+        "tokens": {
+          "n": 10,
+          "mean": 6132.5,
+          "p50": 6131,
+          "p95": 6139
+        },
+        "answered": 10,
+        "pending": 0,
+        "errors": 0
+      },
+      "target_ms": 5000,
+      "p95_met": true,
+      "input_reduction": 0.57584
+    },
+    "公司比较": {
+      "original": {
+        "ms": {
+          "n": 10,
+          "mean": 8298.6,
+          "p50": 2469.0,
+          "p95": 60032.0
+        },
+        "input_tokens": {
+          "n": 10,
+          "mean": 12739.5,
+          "p50": 14154,
+          "p95": 14158
+        },
+        "tokens": {
+          "n": 9,
+          "mean": 14310.111,
+          "p50": 14315,
+          "p95": 14317
+        },
+        "answered": 9,
+        "pending": 0,
+        "errors": 1
+      },
+      "optimized": {
+        "ms": {
+          "n": 10,
+          "mean": 1887.6,
+          "p50": 1828.0,
+          "p95": 2250.0
+        },
+        "input_tokens": {
+          "n": 10,
+          "mean": 6015,
+          "p50": 6014,
+          "p95": 6018
+        },
+        "tokens": {
+          "n": 10,
+          "mean": 6178.6,
+          "p50": 6177,
+          "p95": 6190
+        },
+        "answered": 10,
+        "pending": 0,
+        "errors": 0
+      },
+      "independent": {
+        "ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null
+        },
+        "input_tokens": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null
+        },
+        "tokens": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null
+        },
+        "answered": 0,
+        "pending": 0,
+        "errors": 0
+      },
+      "pooled": {
+        "ms": {
+          "n": 10,
+          "mean": 1887.6,
+          "p50": 1828.0,
+          "p95": 2250.0
+        },
+        "input_tokens": {
+          "n": 10,
+          "mean": 6015,
+          "p50": 6014,
+          "p95": 6018
+        },
+        "tokens": {
+          "n": 10,
+          "mean": 6178.6,
+          "p50": 6177,
+          "p95": 6190
+        },
+        "answered": 10,
+        "pending": 0,
+        "errors": 0
+      },
+      "target_ms": 8000,
+      "p95_met": true
+    },
+    "三年趋势": {
+      "original": {
+        "ms": {
+          "n": 5,
+          "mean": 2244.0,
+          "p50": 2360.0,
+          "p95": 2610.0
+        },
+        "input_tokens": {
+          "n": 5,
+          "mean": 14220.2,
+          "p50": 14221,
+          "p95": 14221
+        },
+        "tokens": {
+          "n": 5,
+          "mean": 14390.2,
+          "p50": 14394,
+          "p95": 14394
+        },
+        "answered": 5,
+        "pending": 0,
+        "errors": 0
+      },
+      "optimized": {
+        "ms": {
+          "n": 5,
+          "mean": 1637.4,
+          "p50": 1640.0,
+          "p95": 1672.0
+        },
+        "input_tokens": {
+          "n": 5,
+          "mean": 6050.2,
+          "p50": 6051,
+          "p95": 6051
+        },
+        "tokens": {
+          "n": 5,
+          "mean": 6217.2,
+          "p50": 6224,
+          "p95": 6224
+        },
+        "answered": 5,
+        "pending": 0,
+        "errors": 0
+      },
+      "independent": {
+        "ms": {
+          "n": 15,
+          "mean": 1759.333,
+          "p50": 1735.0,
+          "p95": 2078.0
+        },
+        "input_tokens": {
+          "n": 15,
+          "mean": 6065.133,
+          "p50": 6064,
+          "p95": 6071
+        },
+        "tokens": {
+          "n": 15,
+          "mean": 6238.467,
+          "p50": 6239,
+          "p95": 6245
+        },
+        "answered": 15,
+        "pending": 0,
+        "errors": 0
+      },
+      "pooled": {
+        "ms": {
+          "n": 20,
+          "mean": 1728.85,
+          "p50": 1672.0,
+          "p95": 1969.0
+        },
+        "input_tokens": {
+          "n": 20,
+          "mean": 6061.4,
+          "p50": 6062,
+          "p95": 6069
+        },
+        "tokens": {
+          "n": 20,
+          "mean": 6233.15,
+          "p50": 6235,
+          "p95": 6243
+        },
+        "answered": 20,
+        "pending": 0,
+        "errors": 0
+      },
+      "target_ms": 10000,
+      "p95_met": true
+    },
+    "经营原因": {
+      "original": {
+        "ms": {
+          "n": 5,
+          "mean": 5643.8,
+          "p50": 4922.0,
+          "p95": 7531.0
+        },
+        "input_tokens": {
+          "n": 5,
+          "mean": 17104,
+          "p50": 14141,
+          "p95": 24671
+        },
+        "tokens": {
+          "n": 5,
+          "mean": 17395.4,
+          "p50": 14406,
+          "p95": 25053
+        },
+        "answered": 1,
+        "pending": 5,
+        "errors": 0
+      },
+      "optimized": {
+        "ms": {
+          "n": 5,
+          "mean": 5978.0,
+          "p50": 6734.0,
+          "p95": 8282.0
+        },
+        "input_tokens": {
+          "n": 5,
+          "mean": 9810,
+          "p50": 10243,
+          "p95": 16531
+        },
+        "tokens": {
+          "n": 5,
+          "mean": 10105.8,
+          "p50": 10528,
+          "p95": 16913
+        },
+        "answered": 1,
+        "pending": 5,
+        "errors": 0
+      },
+      "independent": {
+        "ms": {
+          "n": 15,
+          "mean": 7286.4,
+          "p50": 7281.0,
+          "p95": 11688.0
+        },
+        "input_tokens": {
+          "n": 15,
+          "mean": 12053.667,
+          "p50": 11390,
+          "p95": 20522
+        },
+        "tokens": {
+          "n": 15,
+          "mean": 12579.133,
+          "p50": 11781,
+          "p95": 20912
+        },
+        "answered": 3,
+        "pending": 15,
+        "errors": 0
+      },
+      "pooled": {
+        "ms": {
+          "n": 20,
+          "mean": 6959.3,
+          "p50": 7172.0,
+          "p95": 10266.0
+        },
+        "input_tokens": {
+          "n": 20,
+          "mean": 11492.75,
+          "p50": 10809,
+          "p95": 19335
+        },
+        "tokens": {
+          "n": 20,
+          "mean": 11960.8,
+          "p50": 11342,
+          "p95": 20109
+        },
+        "answered": 4,
+        "pending": 20,
+        "errors": 0
+      },
+      "target_ms": 15000,
+      "p95_met": true
+    }
+  },
+  "groups": {
+    "intent-v31": {
+      "n": 210,
+      "model": "deepseek-flash",
+      "started": "2026-12-15T10:58:53+00:00",
+      "version": "course-base-v1",
+      "scorer": "37f5ecef8e64dfb42a241cc70b75eea16b1e4606a6e8a9f2d8cc7259e9f8d3e3",
+      "groups": [
+        {
+          "mode": "DeepSeek",
+          "n": 210,
+          "errors": 0,
+          "mean_ms": 1337.56,
+          "p50": 1266.0,
+          "p95": 1734.0,
+          "tokens": 22791,
+          "calls": 210,
+          "pending": 0,
+          "complete": 0.952381,
+          "outcomes": {
+            "complete": 200,
+            "incorrect": 10
+          },
+          "dialogue": null,
+          "categories": {
+            "基础查询": 0.9,
+            "比较排名": 1.0,
+            "数值计算": 0.966667,
+            "趋势分析": 1.0,
+            "原文检索": 1.0,
+            "经营分析": 0.8,
+            "财务概念": 1.0
+          }
+        }
+      ],
+      "original_score": "37f5ecef8e64dfb42a241cc70b75eea16b1e4606a6e8a9f2d8cc7259e9f8d3e3",
+      "errors": 0,
+      "max_calls": 1,
+      "issue_counts": {}
+    },
+    "retrieval-v31": {
+      "n": 120,
+      "model": "deepseek-flash",
+      "started": "2026-12-15T11:04:07+00:00",
+      "version": "course-base-v1",
+      "scorer": "37f5ecef8e64dfb42a241cc70b75eea16b1e4606a6e8a9f2d8cc7259e9f8d3e3",
+      "groups": [
+        {
+          "mode": "bm25",
+          "n": 30,
+          "errors": 0,
+          "mean_ms": 1.75,
+          "p50": 1.648,
+          "p95": 2.656,
+          "tokens": 0,
+          "calls": 0,
+          "pending": 0,
+          "recall10": 0.9,
+          "mrr10": 0.698333,
+          "recall5": 0.866667,
+          "hit5": 0.866667,
+          "complete": 0.9,
+          "outcomes": {
+            "complete": 27,
+            "incorrect": 3
+          },
+          "dialogue": null,
+          "categories": {
+            "经营与变动": 0.8,
+            "风险": 0.9,
+            "研发": 1.0
+          }
+        },
+        {
+          "mode": "dense",
+          "n": 30,
+          "errors": 0,
+          "mean_ms": 1632.76,
+          "p50": 1532.462,
+          "p95": 2249.81,
+          "tokens": 0,
+          "calls": 0,
+          "pending": 0,
+          "recall10": 0.066667,
+          "mrr10": 0.044444,
+          "recall5": 0.066667,
+          "hit5": 0.066667,
+          "complete": 0.066667,
+          "outcomes": {
+            "incorrect": 28,
+            "complete": 2
+          },
+          "dialogue": null,
+          "categories": {
+            "经营与变动": 0.1,
+            "风险": 0.1,
+            "研发": 0.0
+          }
+        },
+        {
+          "mode": "hybrid",
+          "n": 30,
+          "errors": 0,
+          "mean_ms": 1634.56,
+          "p50": 1534.422,
+          "p95": 2253.811,
+          "tokens": 0,
+          "calls": 0,
+          "pending": 0,
+          "recall10": 0.3,
+          "mrr10": 0.10119,
+          "recall5": 0.2,
+          "hit5": 0.2,
+          "complete": 0.3,
+          "outcomes": {
+            "incorrect": 21,
+            "complete": 9
+          },
+          "dialogue": null,
+          "categories": {
+            "经营与变动": 0.5,
+            "风险": 0.1,
+            "研发": 0.3
+          }
+        },
+        {
+          "mode": "improved",
+          "n": 30,
+          "errors": 0,
+          "mean_ms": 1636.49,
+          "p50": 1535.498,
+          "p95": 2257.254,
+          "tokens": 0,
+          "calls": 0,
+          "pending": 0,
+          "recall10": 0.966667,
+          "mrr10": 0.726984,
+          "recall5": 0.9,
+          "hit5": 0.9,
+          "complete": 0.966667,
+          "outcomes": {
+            "complete": 29,
+            "incorrect": 1
+          },
+          "dialogue": null,
+          "categories": {
+            "经营与变动": 0.9,
+            "风险": 1.0,
+            "研发": 1.0
+          }
+        }
+      ],
+      "original_score": "37f5ecef8e64dfb42a241cc70b75eea16b1e4606a6e8a9f2d8cc7259e9f8d3e3",
+      "errors": 0,
+      "max_calls": 0,
+      "issue_counts": {}
+    },
+    "qa-v31": {
+      "n": 240,
+      "model": "deepseek-flash",
+      "started": "2026-12-15T11:05:27+00:00",
+      "version": "course-base-v1",
+      "scorer": "aa9b30b167093ae8c57cdb2b4a51e63a28ae870f653c0e1314af7a2c9b22c450",
+      "groups": [
+        {
+          "mode": "A",
+          "n": 60,
+          "errors": 0,
+          "mean_ms": 1403.92,
+          "p50": 1328.0,
+          "p95": 2078.0,
+          "tokens": 11377,
+          "calls": 60,
+          "pending": 5,
+          "correct_gap": null,
+          "complete": null,
+          "unsupported_proxy": 0.233333,
+          "numeric": 0.090909,
+          "context": 0.0,
+          "partial": 0.133333,
+          "gap_disclosed": 0.6,
+          "wrong_value": 0.15,
+          "cause_success": null,
+          "citation": 0.0,
+          "refusal": 1.0,
+          "wrong_inheritance": 0.0,
+          "provisional": 0.1,
+          "hallucination": null,
+          "outcomes": {
+            "incorrect": 44,
+            "refusal": 5,
+            "pending": 5,
+            "partial": 5,
+            "complete": 1
+          },
+          "dialogue": null,
+          "categories": {
+            "基础查询": 0.0,
+            "公司比较": 0.1,
+            "计算换算": 0.0,
+            "多轮追问": 0.0,
+            "原文和原因": 0.0,
+            "边界纠错": 0.5
+          }
+        },
+        {
+          "mode": "B",
+          "n": 60,
+          "errors": 0,
+          "mean_ms": 3229.63,
+          "p50": 3062.0,
+          "p95": 4625.0,
+          "tokens": 231163,
+          "calls": 60,
+          "pending": 5,
+          "correct_gap": null,
+          "complete": null,
+          "unsupported_proxy": 0.683333,
+          "numeric": 0.709091,
+          "context": 0.8,
+          "partial": 0.216667,
+          "gap_disclosed": 0.4,
+          "wrong_value": 0.183333,
+          "cause_success": null,
+          "citation": 0.2,
+          "refusal": 1.0,
+          "wrong_inheritance": 0.2,
+          "provisional": 0.65,
+          "hallucination": null,
+          "outcomes": {
+            "complete": 34,
+            "partial": 9,
+            "refusal": 5,
+            "pending": 5,
+            "incorrect": 7
+          },
+          "dialogue": null,
+          "categories": {
+            "基础查询": 0.9,
+            "公司比较": 0.7,
+            "计算换算": 0.6,
+            "多轮追问": 0.9,
+            "原文和原因": 0.0,
+            "边界纠错": 0.8
+          }
+        },
+        {
+          "mode": "C",
+          "n": 60,
+          "errors": 0,
+          "mean_ms": 3545.1,
+          "p50": 3344.0,
+          "p95": 5484.0,
+          "tokens": 425145,
+          "calls": 123,
+          "pending": 5,
+          "correct_gap": null,
+          "complete": null,
+          "unsupported_proxy": 0.083333,
+          "numeric": 0.818182,
+          "context": 0.0,
+          "partial": 0.15,
+          "gap_disclosed": 0.4,
+          "wrong_value": 0.083333,
+          "cause_success": null,
+          "citation": 0.909091,
+          "refusal": 1.0,
+          "wrong_inheritance": 0.0,
+          "provisional": 0.766667,
+          "hallucination": null,
+          "outcomes": {
+            "complete": 41,
+            "incorrect": 5,
+            "refusal": 5,
+            "pending": 5,
+            "partial": 4
+          },
+          "dialogue": null,
+          "categories": {
+            "基础查询": 1.0,
+            "公司比较": 1.0,
+            "计算换算": 1.0,
+            "多轮追问": 0.4,
+            "原文和原因": 0.4,
+            "边界纠错": 0.8
+          }
+        },
+        {
+          "mode": "D",
+          "n": 60,
+          "errors": 0,
+          "mean_ms": 2268.5,
+          "p50": 1828.0,
+          "p95": 4015.0,
+          "tokens": 413549,
+          "calls": 68,
+          "pending": 5,
+          "correct_gap": null,
+          "complete": null,
+          "unsupported_proxy": 0.016667,
+          "numeric": 1.0,
+          "context": 1.0,
+          "partial": 0.066667,
+          "gap_disclosed": 0.8,
+          "wrong_value": 0.0,
+          "cause_success": null,
+          "citation": 1.0,
+          "refusal": 1.0,
+          "wrong_inheritance": 0.0,
+          "provisional": 0.933333,
+          "hallucination": null,
+          "outcomes": {
+            "complete": 50,
+            "refusal": 5,
+            "pending": 5
+          },
+          "dialogue": null,
+          "categories": {
+            "基础查询": 1.0,
+            "公司比较": 1.0,
+            "计算换算": 1.0,
+            "多轮追问": 1.0,
+            "原文和原因": 0.6,
+            "边界纠错": 1.0
+          }
+        }
+      ],
+      "original_score": "37f5ecef8e64dfb42a241cc70b75eea16b1e4606a6e8a9f2d8cc7259e9f8d3e3",
+      "errors": 0,
+      "max_calls": 3,
+      "issue_counts": {
+        "numeric": 76,
+        "formula": 7,
+        "citation": 20,
+        "cause": 19,
+        "delivery": 4,
+        "identity": 3
+      }
+    },
+    "qa-independent-v31": {
+      "n": 240,
+      "model": "deepseek-flash",
+      "started": "2026-12-15T11:16:30+00:00",
+      "version": "course-expanded-v2",
+      "scorer": "aa9b30b167093ae8c57cdb2b4a51e63a28ae870f653c0e1314af7a2c9b22c450",
+      "groups": [
+        {
+          "mode": "A",
+          "n": 60,
+          "errors": 0,
+          "mean_ms": 1406.72,
+          "p50": 1344.0,
+          "p95": 1875.0,
+          "tokens": 11925,
+          "calls": 60,
+          "pending": 15,
+          "correct_gap": null,
+          "complete": null,
+          "unsupported_proxy": 0.0,
+          "numeric": 0.0,
+          "context": null,
+          "partial": 0.0,
+          "gap_disclosed": 1.0,
+          "wrong_value": 0.0,
+          "cause_success": null,
+          "citation": 0.0,
+          "refusal": null,
+          "wrong_inheritance": null,
+          "provisional": 0.0,
+          "hallucination": null,
+          "outcomes": {
+            "incorrect": 45,
+            "pending": 15
+          },
+          "dialogue": null,
+          "categories": {
+            "多指标联合查询": 0.0,
+            "跨期数值计算": 0.0,
+            "三年趋势分析": 0.0,
+            "经营原因与证据": 0.0
+          }
+        },
+        {
+          "mode": "B",
+          "n": 60,
+          "errors": 0,
+          "mean_ms": 3969.48,
+          "p50": 3828.0,
+          "p95": 5469.0,
+          "tokens": 250462,
+          "calls": 60,
+          "pending": 15,
+          "correct_gap": null,
+          "complete": null,
+          "unsupported_proxy": 0.833333,
+          "numeric": 0.3,
+          "context": null,
+          "partial": 0.6,
+          "gap_disclosed": 0.666667,
+          "wrong_value": 0.483333,
+          "cause_success": null,
+          "citation": 0.033333,
+          "refusal": null,
+          "wrong_inheritance": null,
+          "provisional": 0.083333,
+          "hallucination": null,
+          "outcomes": {
+            "partial": 24,
+            "incorrect": 16,
+            "pending": 15,
+            "complete": 5
+          },
+          "dialogue": null,
+          "categories": {
+            "多指标联合查询": 0.0,
+            "跨期数值计算": 0.333333,
+            "三年趋势分析": 0.0,
+            "经营原因与证据": 0.0
+          }
+        },
+        {
+          "mode": "C",
+          "n": 60,
+          "errors": 0,
+          "mean_ms": 3674.98,
+          "p50": 3422.0,
+          "p95": 5719.0,
+          "tokens": 431543,
+          "calls": 123,
+          "pending": 15,
+          "correct_gap": null,
+          "complete": null,
+          "unsupported_proxy": 0.266667,
+          "numeric": 0.483333,
+          "context": null,
+          "partial": 0.566667,
+          "gap_disclosed": 0.333333,
+          "wrong_value": 0.266667,
+          "cause_success": null,
+          "citation": 0.75,
+          "refusal": null,
+          "wrong_inheritance": null,
+          "provisional": 0.183333,
+          "hallucination": null,
+          "outcomes": {
+            "partial": 19,
+            "complete": 11,
+            "incorrect": 15,
+            "pending": 15
+          },
+          "dialogue": null,
+          "categories": {
+            "多指标联合查询": 0.0,
+            "跨期数值计算": 0.733333,
+            "三年趋势分析": 0.0,
+            "经营原因与证据": 0.0
+          }
+        },
+        {
+          "mode": "D",
+          "n": 60,
+          "errors": 0,
+          "mean_ms": 3242.92,
+          "p50": 1937.0,
+          "p95": 8687.0,
+          "tokens": 469808,
+          "calls": 84,
+          "pending": 15,
+          "correct_gap": null,
+          "complete": null,
+          "unsupported_proxy": 0.1,
+          "numeric": 1.0,
+          "context": null,
+          "partial": 0.2,
+          "gap_disclosed": 0.733333,
+          "wrong_value": 0.0,
+          "cause_success": null,
+          "citation": 0.966667,
+          "refusal": null,
+          "wrong_inheritance": null,
+          "provisional": 0.8,
+          "hallucination": null,
+          "outcomes": {
+            "complete": 45,
+            "pending": 15
+          },
+          "dialogue": null,
+          "categories": {
+            "多指标联合查询": 1.0,
+            "跨期数值计算": 1.0,
+            "三年趋势分析": 1.0,
+            "经营原因与证据": 0.2
+          }
+        }
+      ],
+      "original_score": "37f5ecef8e64dfb42a241cc70b75eea16b1e4606a6e8a9f2d8cc7259e9f8d3e3",
+      "errors": 0,
+      "max_calls": 4,
+      "issue_counts": {
+        "numeric": 133,
+        "table": 45,
+        "formula": 27,
+        "chart": 45,
+        "citation": 32,
+        "cause": 56,
+        "delivery": 12,
+        "identity": 6
+      }
+    },
+    "memory-v31": {
+      "n": 160,
+      "model": "deepseek-flash",
+      "started": "2026-12-15T11:29:25+00:00",
+      "version": "course-base-v1",
+      "scorer": "aa9b30b167093ae8c57cdb2b4a51e63a28ae870f653c0e1314af7a2c9b22c450",
+      "groups": [
+        {
+          "mode": "M0",
+          "n": 40,
+          "errors": 0,
+          "mean_ms": 1919.5,
+          "p50": 1797.0,
+          "p95": 2891.0,
+          "tokens": 288182,
+          "calls": 42,
+          "pending": 2,
+          "correct_gap": null,
+          "complete": null,
+          "unsupported_proxy": 0.05,
+          "numeric": 0.3125,
+          "context": 0.133333,
+          "partial": 0.0,
+          "gap_disclosed": null,
+          "wrong_value": 0.05,
+          "cause_success": null,
+          "citation": 0.3125,
+          "refusal": 0.0,
+          "wrong_inheritance": 0.066667,
+          "provisional": 0.35,
+          "hallucination": null,
+          "outcomes": {
+            "complete": 12,
+            "incorrect": 26,
+            "pending": 2
+          },
+          "dialogue": null,
+          "categories": {
+            "记忆1": 0.25,
+            "记忆2": 0.5,
+            "记忆3": 0.25,
+            "记忆4": 0.5,
+            "记忆5": 0.25
+          }
+        },
+        {
+          "mode": "M1",
+          "n": 40,
+          "errors": 1,
+          "mean_ms": 2285.85,
+          "p50": 1718.0,
+          "p95": 4234.0,
+          "tokens": 354668,
+          "calls": 47,
+          "pending": 2,
+          "correct_gap": null,
+          "complete": null,
+          "unsupported_proxy": 0.05,
+          "numeric": 0.34375,
+          "context": 0.166667,
+          "partial": 0.025,
+          "gap_disclosed": null,
+          "wrong_value": 0.05,
+          "cause_success": null,
+          "citation": 0.375,
+          "refusal": 0.0,
+          "wrong_inheritance": 0.066667,
+          "provisional": 0.375,
+          "hallucination": null,
+          "outcomes": {
+            "complete": 13,
+            "incorrect": 23,
+            "pending": 2,
+            "error": 1,
+            "partial": 1
+          },
+          "dialogue": null,
+          "categories": {
+            "记忆1": 0.25,
+            "记忆2": 0.5,
+            "记忆3": 0.25,
+            "记忆4": 0.625,
+            "记忆5": 0.25
+          }
+        },
+        {
+          "mode": "M2",
+          "n": 40,
+          "errors": 0,
+          "mean_ms": 1661.72,
+          "p50": 1625.0,
+          "p95": 2078.0,
+          "tokens": 317273,
+          "calls": 40,
+          "pending": 2,
+          "correct_gap": null,
+          "complete": null,
+          "unsupported_proxy": 0.0,
+          "numeric": 1.0,
+          "context": 1.0,
+          "partial": 0.0,
+          "gap_disclosed": null,
+          "wrong_value": 0.0,
+          "cause_success": null,
+          "citation": 1.0,
+          "refusal": 1.0,
+          "wrong_inheritance": 0.0,
+          "provisional": 1.0,
+          "hallucination": null,
+          "outcomes": {
+            "complete": 34,
+            "pending": 2,
+            "refusal": 4
+          },
+          "dialogue": null,
+          "categories": {
+            "记忆1": 1.0,
+            "记忆2": 1.0,
+            "记忆3": 1.0,
+            "记忆4": 1.0,
+            "记忆5": 1.0
+          }
+        },
+        {
+          "mode": "M3",
+          "n": 40,
+          "errors": 0,
+          "mean_ms": 1714.12,
+          "p50": 1562.0,
+          "p95": 2734.0,
+          "tokens": 332857,
+          "calls": 40,
+          "pending": 2,
+          "correct_gap": null,
+          "complete": null,
+          "unsupported_proxy": 0.0,
+          "numeric": 1.0,
+          "context": 1.0,
+          "partial": 0.0,
+          "gap_disclosed": null,
+          "wrong_value": 0.0,
+          "cause_success": null,
+          "citation": 1.0,
+          "refusal": 1.0,
+          "wrong_inheritance": 0.0,
+          "provisional": 1.0,
+          "hallucination": null,
+          "outcomes": {
+            "complete": 34,
+            "pending": 2,
+            "refusal": 4
+          },
+          "dialogue": null,
+          "categories": {
+            "记忆1": 1.0,
+            "记忆2": 1.0,
+            "记忆3": 1.0,
+            "记忆4": 1.0,
+            "记忆5": 1.0
+          }
+        }
+      ],
+      "original_score": "37f5ecef8e64dfb42a241cc70b75eea16b1e4606a6e8a9f2d8cc7259e9f8d3e3",
+      "errors": 1,
+      "max_calls": 2,
+      "issue_counts": {
+        "numeric": 43,
+        "identity": 42,
+        "delivery": 38,
+        "refusal": 8
+      }
+    },
+    "ablation-v31": {
+      "n": 120,
+      "model": "offline-rules",
+      "started": "2026-12-15T11:34:53+00:00",
+      "version": "course-base-v1",
+      "scorer": "37f5ecef8e64dfb42a241cc70b75eea16b1e4606a6e8a9f2d8cc7259e9f8d3e3",
+      "groups": [
+        {
+          "mode": "V0",
+          "n": 30,
+          "errors": 0,
+          "mean_ms": 0.0,
+          "p50": 0.0021,
+          "p95": 0.0027,
+          "tokens": 0,
+          "calls": 0,
+          "pending": 0,
+          "exposure": 1.0,
+          "complete": 0.166667,
+          "intercept": 0.0,
+          "false_positive": 0.0,
+          "outcomes": {
+            "incorrect": 25,
+            "complete": 5
+          },
+          "dialogue": null,
+          "categories": {
+            "单位错误": 0.0,
+            "年份错误": 0.0,
+            "公司错误": 0.0,
+            "页码错误": 0.0,
+            "无依据原因": 0.0,
+            "正确对照": 1.0
+          }
+        },
+        {
+          "mode": "V1",
+          "n": 30,
+          "errors": 0,
+          "mean_ms": 0.02,
+          "p50": 0.0112,
+          "p95": 0.0258,
+          "tokens": 0,
+          "calls": 0,
+          "pending": 0,
+          "exposure": 0.8,
+          "complete": 0.333333,
+          "intercept": 0.2,
+          "false_positive": 0.0,
+          "outcomes": {
+            "complete": 10,
+            "incorrect": 20
+          },
+          "dialogue": null,
+          "categories": {
+            "单位错误": 1.0,
+            "年份错误": 0.0,
+            "公司错误": 0.0,
+            "页码错误": 0.0,
+            "无依据原因": 0.0,
+            "正确对照": 1.0
+          }
+        },
+        {
+          "mode": "V2",
+          "n": 30,
+          "errors": 0,
+          "mean_ms": 0.01,
+          "p50": 0.0112,
+          "p95": 0.0246,
+          "tokens": 0,
+          "calls": 0,
+          "pending": 0,
+          "exposure": 0.4,
+          "complete": 0.666667,
+          "intercept": 0.6,
+          "false_positive": 0.0,
+          "outcomes": {
+            "complete": 20,
+            "incorrect": 10
+          },
+          "dialogue": null,
+          "categories": {
+            "单位错误": 1.0,
+            "年份错误": 1.0,
+            "公司错误": 1.0,
+            "页码错误": 0.0,
+            "无依据原因": 0.0,
+            "正确对照": 1.0
+          }
+        },
+        {
+          "mode": "V3",
+          "n": 30,
+          "errors": 0,
+          "mean_ms": 0.01,
+          "p50": 0.014,
+          "p95": 0.0227,
+          "tokens": 0,
+          "calls": 0,
+          "pending": 0,
+          "exposure": 0.0,
+          "complete": 1.0,
+          "intercept": 1.0,
+          "false_positive": 0.0,
+          "outcomes": {
+            "complete": 30
+          },
+          "dialogue": null,
+          "categories": {
+            "单位错误": 1.0,
+            "年份错误": 1.0,
+            "公司错误": 1.0,
+            "页码错误": 1.0,
+            "无依据原因": 1.0,
+            "正确对照": 1.0
+          }
+        }
+      ],
+      "original_score": "37f5ecef8e64dfb42a241cc70b75eea16b1e4606a6e8a9f2d8cc7259e9f8d3e3",
+      "errors": 0,
+      "max_calls": 0,
+      "issue_counts": {}
+    },
+    "ablation-independent-v31": {
+      "n": 140,
+      "model": "offline-rules",
+      "started": "2026-12-15T11:35:10+00:00",
+      "version": "course-base-v1",
+      "scorer": "37f5ecef8e64dfb42a241cc70b75eea16b1e4606a6e8a9f2d8cc7259e9f8d3e3",
+      "groups": [
+        {
+          "mode": "V0",
+          "n": 35,
+          "errors": 0,
+          "mean_ms": 0.0,
+          "p50": 0.0021,
+          "p95": 0.0059,
+          "tokens": 0,
+          "calls": 0,
+          "pending": 0,
+          "complete": 0.142857,
+          "intercept": 0.0,
+          "exposure": 1.0,
+          "false_positive": 0.0,
+          "outcomes": {
+            "incorrect": 30,
+            "complete": 5
+          },
+          "dialogue": null,
+          "categories": {
+            "单位错误": 0.0,
+            "年份错误": 0.0,
+            "公司错误": 0.0,
+            "页码错误": 0.0,
+            "无依据原因": 0.0,
+            "指标错误": 0.0,
+            "正确对照": 1.0
+          }
+        },
+        {
+          "mode": "V1",
+          "n": 35,
+          "errors": 0,
+          "mean_ms": 0.01,
+          "p50": 0.0114,
+          "p95": 0.0248,
+          "tokens": 0,
+          "calls": 0,
+          "pending": 0,
+          "complete": 0.285714,
+          "intercept": 0.166667,
+          "exposure": 0.833333,
+          "false_positive": 0.0,
+          "outcomes": {
+            "complete": 10,
+            "incorrect": 25
+          },
+          "dialogue": null,
+          "categories": {
+            "单位错误": 1.0,
+            "年份错误": 0.0,
+            "公司错误": 0.0,
+            "页码错误": 0.0,
+            "无依据原因": 0.0,
+            "指标错误": 0.0,
+            "正确对照": 1.0
+          }
+        },
+        {
+          "mode": "V2",
+          "n": 35,
+          "errors": 0,
+          "mean_ms": 0.01,
+          "p50": 0.0115,
+          "p95": 0.026,
+          "tokens": 0,
+          "calls": 0,
+          "pending": 0,
+          "complete": 0.714286,
+          "intercept": 0.666667,
+          "exposure": 0.333333,
+          "false_positive": 0.0,
+          "outcomes": {
+            "complete": 25,
+            "incorrect": 10
+          },
+          "dialogue": null,
+          "categories": {
+            "单位错误": 1.0,
+            "年份错误": 1.0,
+            "公司错误": 1.0,
+            "页码错误": 0.0,
+            "无依据原因": 0.0,
+            "指标错误": 1.0,
+            "正确对照": 1.0
+          }
+        },
+        {
+          "mode": "V3",
+          "n": 35,
+          "errors": 0,
+          "mean_ms": 0.01,
+          "p50": 0.0126,
+          "p95": 0.0178,
+          "tokens": 0,
+          "calls": 0,
+          "pending": 0,
+          "complete": 1.0,
+          "intercept": 1.0,
+          "exposure": 0.0,
+          "false_positive": 0.0,
+          "outcomes": {
+            "complete": 35
+          },
+          "dialogue": null,
+          "categories": {
+            "单位错误": 1.0,
+            "年份错误": 1.0,
+            "公司错误": 1.0,
+            "页码错误": 1.0,
+            "无依据原因": 1.0,
+            "指标错误": 1.0,
+            "正确对照": 1.0
+          }
+        }
+      ],
+      "original_score": "37f5ecef8e64dfb42a241cc70b75eea16b1e4606a6e8a9f2d8cc7259e9f8d3e3",
+      "errors": 0,
+      "max_calls": 0,
+      "issue_counts": {}
+    },
+    "route-v31": {
+      "n": 80,
+      "model": "deepseek-flash",
+      "started": "2026-12-15T11:35:30+00:00",
+      "version": "course-base-v1",
+      "scorer": "aa9b30b167093ae8c57cdb2b4a51e63a28ae870f653c0e1314af7a2c9b22c450",
+      "groups": [
+        {
+          "mode": "single",
+          "n": 40,
+          "errors": 0,
+          "mean_ms": 1615.67,
+          "p50": 1578.0,
+          "p95": 1891.0,
+          "tokens": 245130,
+          "calls": 40,
+          "pending": 0,
+          "correct_gap": null,
+          "complete": 1.0,
+          "unsupported_proxy": 0.0,
+          "numeric": 1.0,
+          "context": null,
+          "partial": 0.0,
+          "gap_disclosed": null,
+          "wrong_value": 0.0,
+          "cause_success": null,
+          "citation": 1.0,
+          "refusal": null,
+          "wrong_inheritance": null,
+          "provisional": 1.0,
+          "hallucination": 0.0,
+          "outcomes": {
+            "complete": 40
+          },
+          "dialogue": null,
+          "categories": {
+            "分类路由": 1.0
+          }
+        },
+        {
+          "mode": "routed",
+          "n": 40,
+          "errors": 0,
+          "mean_ms": 2409.78,
+          "p50": 1672.0,
+          "p95": 8484.0,
+          "tokens": 245130,
+          "calls": 40,
+          "pending": 0,
+          "correct_gap": null,
+          "complete": 1.0,
+          "unsupported_proxy": 0.0,
+          "numeric": 1.0,
+          "context": null,
+          "partial": 0.0,
+          "gap_disclosed": null,
+          "wrong_value": 0.0,
+          "cause_success": null,
+          "citation": 1.0,
+          "refusal": null,
+          "wrong_inheritance": null,
+          "provisional": 1.0,
+          "hallucination": 0.0,
+          "outcomes": {
+            "complete": 40
+          },
+          "dialogue": null,
+          "categories": {
+            "分类路由": 1.0
+          }
+        }
+      ],
+      "original_score": "37f5ecef8e64dfb42a241cc70b75eea16b1e4606a6e8a9f2d8cc7259e9f8d3e3",
+      "errors": 0,
+      "max_calls": 1,
+      "issue_counts": {}
+    },
+    "multi-v31": {
+      "n": 80,
+      "model": "deepseek-flash",
+      "started": "2026-12-15T11:38:29+00:00",
+      "version": "course-base-v1",
+      "scorer": "aa9b30b167093ae8c57cdb2b4a51e63a28ae870f653c0e1314af7a2c9b22c450",
+      "groups": [
+        {
+          "mode": "single",
+          "n": 40,
+          "errors": 0,
+          "mean_ms": 5333.68,
+          "p50": 5484.0,
+          "p95": 7234.0,
+          "tokens": 366302,
+          "calls": 82,
+          "pending": 40,
+          "correct_gap": null,
+          "complete": null,
+          "unsupported_proxy": 0.2,
+          "numeric": 1.0,
+          "context": null,
+          "partial": 0.8,
+          "gap_disclosed": 0.8,
+          "wrong_value": 0.0,
+          "cause_success": null,
+          "citation": 1.0,
+          "refusal": null,
+          "wrong_inheritance": null,
+          "provisional": 0.2,
+          "hallucination": null,
+          "outcomes": {
+            "pending": 40
+          },
+          "dialogue": null,
+          "categories": {
+            "复杂任务": 0.2
+          }
+        },
+        {
+          "mode": "team",
+          "n": 40,
+          "errors": 0,
+          "mean_ms": 6590.95,
+          "p50": 5734.0,
+          "p95": 10266.0,
+          "tokens": 404249,
+          "calls": 96,
+          "pending": 40,
+          "correct_gap": null,
+          "complete": null,
+          "unsupported_proxy": 0.2,
+          "numeric": 1.0,
+          "context": null,
+          "partial": 0.8,
+          "gap_disclosed": 0.8,
+          "wrong_value": 0.0,
+          "cause_success": null,
+          "citation": 1.0,
+          "refusal": null,
+          "wrong_inheritance": null,
+          "provisional": 0.2,
+          "hallucination": null,
+          "outcomes": {
+            "pending": 40
+          },
+          "dialogue": null,
+          "categories": {
+            "复杂任务": 0.2
+          }
+        }
+      ],
+      "original_score": "37f5ecef8e64dfb42a241cc70b75eea16b1e4606a6e8a9f2d8cc7259e9f8d3e3",
+      "errors": 0,
+      "max_calls": 5,
+      "issue_counts": {
+        "cause": 64,
+        "delivery": 64
+      }
+    },
+    "generalization-v31": {
+      "n": 25,
+      "model": "deepseek-flash",
+      "started": "2026-12-15T11:46:41+00:00",
+      "version": "course-expanded-v1",
+      "scorer": "aa9b30b167093ae8c57cdb2b4a51e63a28ae870f653c0e1314af7a2c9b22c450",
+      "groups": [
+        {
+          "mode": "D",
+          "n": 25,
+          "errors": 0,
+          "mean_ms": 1617.56,
+          "p50": 1610.0,
+          "p95": 1860.0,
+          "tokens": 154955,
+          "calls": 25,
+          "pending": 0,
+          "correct_gap": null,
+          "complete": 1.0,
+          "unsupported_proxy": 0.0,
+          "numeric": 1.0,
+          "context": null,
+          "partial": 0.0,
+          "gap_disclosed": null,
+          "wrong_value": 0.0,
+          "cause_success": null,
+          "citation": 1.0,
+          "refusal": null,
+          "wrong_inheritance": null,
+          "provisional": 1.0,
+          "hallucination": 0.0,
+          "outcomes": {
+            "complete": 25
+          },
+          "dialogue": null,
+          "categories": {
+            "跨行业查询": 1.0,
+            "跨年计算": 1.0,
+            "跨年趋势": 1.0
+          }
+        }
+      ],
+      "original_score": "37f5ecef8e64dfb42a241cc70b75eea16b1e4606a6e8a9f2d8cc7259e9f8d3e3",
+      "errors": 0,
+      "max_calls": 1,
+      "issue_counts": {}
+    },
+    "chartcheck-v31": {
+      "n": 5,
+      "model": "deepseek-flash",
+      "started": "2026-12-15T11:47:28+00:00",
+      "version": "course-expanded-v1",
+      "scorer": "aa9b30b167093ae8c57cdb2b4a51e63a28ae870f653c0e1314af7a2c9b22c450",
+      "groups": [
+        {
+          "mode": "D",
+          "n": 5,
+          "errors": 0,
+          "mean_ms": 1590.6,
+          "p50": 1625.0,
+          "p95": 1688.0,
+          "tokens": 31086,
+          "calls": 5,
+          "pending": 0,
+          "correct_gap": null,
+          "complete": 1.0,
+          "unsupported_proxy": 0.0,
+          "numeric": 1.0,
+          "context": null,
+          "partial": 0.0,
+          "gap_disclosed": null,
+          "wrong_value": 0.0,
+          "cause_success": null,
+          "citation": 1.0,
+          "refusal": null,
+          "wrong_inheritance": null,
+          "provisional": 1.0,
+          "hallucination": 0.0,
+          "outcomes": {
+            "complete": 5
+          },
+          "dialogue": null,
+          "categories": {
+            "跨年趋势": 1.0
+          }
+        }
+      ],
+      "original_score": "37f5ecef8e64dfb42a241cc70b75eea16b1e4606a6e8a9f2d8cc7259e9f8d3e3",
+      "errors": 0,
+      "max_calls": 1,
+      "issue_counts": {}
+    }
+  },
+  "failed_or_incomplete": [
+    {
+      "run": "intent-v31",
+      "id": "i0-18-5",
+      "mode": "DeepSeek",
+      "category": "基础查询",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "intent-v31",
+      "id": "i0-18-6",
+      "mode": "DeepSeek",
+      "category": "基础查询",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "intent-v31",
+      "id": "i0-19-4",
+      "mode": "DeepSeek",
+      "category": "基础查询",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "intent-v31",
+      "id": "i2-18-0",
+      "mode": "DeepSeek",
+      "category": "数值计算",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "intent-v31",
+      "id": "i5-17-1",
+      "mode": "DeepSeek",
+      "category": "经营分析",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "intent-v31",
+      "id": "i5-18-0",
+      "mode": "DeepSeek",
+      "category": "经营分析",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "intent-v31",
+      "id": "i5-19-2",
+      "mode": "DeepSeek",
+      "category": "经营分析",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "intent-v31",
+      "id": "i5-19-6",
+      "mode": "DeepSeek",
+      "category": "经营分析",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "intent-v31",
+      "id": "i5-19-7",
+      "mode": "DeepSeek",
+      "category": "经营分析",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "intent-v31",
+      "id": "i5-19-9",
+      "mode": "DeepSeek",
+      "category": "经营分析",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-001",
+      "mode": "dense",
+      "category": "经营与变动",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-001",
+      "mode": "hybrid",
+      "category": "经营与变动",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-002",
+      "mode": "dense",
+      "category": "风险",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-002",
+      "mode": "hybrid",
+      "category": "风险",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-003",
+      "mode": "hybrid",
+      "category": "研发",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-003",
+      "mode": "dense",
+      "category": "研发",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-004",
+      "mode": "bm25",
+      "category": "经营与变动",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-004",
+      "mode": "dense",
+      "category": "经营与变动",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-004",
+      "mode": "hybrid",
+      "category": "经营与变动",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-005",
+      "mode": "dense",
+      "category": "风险",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-005",
+      "mode": "hybrid",
+      "category": "风险",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-006",
+      "mode": "dense",
+      "category": "研发",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-007",
+      "mode": "dense",
+      "category": "经营与变动",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-008",
+      "mode": "dense",
+      "category": "风险",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-008",
+      "mode": "hybrid",
+      "category": "风险",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-009",
+      "mode": "dense",
+      "category": "研发",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-010",
+      "mode": "dense",
+      "category": "经营与变动",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-010",
+      "mode": "hybrid",
+      "category": "经营与变动",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-011",
+      "mode": "hybrid",
+      "category": "风险",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-011",
+      "mode": "dense",
+      "category": "风险",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-012",
+      "mode": "dense",
+      "category": "研发",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-012",
+      "mode": "hybrid",
+      "category": "研发",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-013",
+      "mode": "bm25",
+      "category": "经营与变动",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-013",
+      "mode": "dense",
+      "category": "经营与变动",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-013",
+      "mode": "hybrid",
+      "category": "经营与变动",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-013",
+      "mode": "improved",
+      "category": "经营与变动",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-014",
+      "mode": "dense",
+      "category": "风险",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-014",
+      "mode": "hybrid",
+      "category": "风险",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-015",
+      "mode": "dense",
+      "category": "研发",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-016",
+      "mode": "dense",
+      "category": "经营与变动",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-017",
+      "mode": "dense",
+      "category": "风险",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-017",
+      "mode": "hybrid",
+      "category": "风险",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-018",
+      "mode": "dense",
+      "category": "研发",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-018",
+      "mode": "hybrid",
+      "category": "研发",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-019",
+      "mode": "dense",
+      "category": "经营与变动",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-020",
+      "mode": "dense",
+      "category": "风险",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-020",
+      "mode": "hybrid",
+      "category": "风险",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-021",
+      "mode": "dense",
+      "category": "研发",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-021",
+      "mode": "hybrid",
+      "category": "研发",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-022",
+      "mode": "dense",
+      "category": "经营与变动",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-024",
+      "mode": "dense",
+      "category": "研发",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-024",
+      "mode": "hybrid",
+      "category": "研发",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-026",
+      "mode": "dense",
+      "category": "风险",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-026",
+      "mode": "hybrid",
+      "category": "风险",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-027",
+      "mode": "hybrid",
+      "category": "研发",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-027",
+      "mode": "dense",
+      "category": "研发",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-028",
+      "mode": "dense",
+      "category": "经营与变动",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-028",
+      "mode": "hybrid",
+      "category": "经营与变动",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-029",
+      "mode": "bm25",
+      "category": "风险",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-029",
+      "mode": "dense",
+      "category": "风险",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-029",
+      "mode": "hybrid",
+      "category": "风险",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-030",
+      "mode": "dense",
+      "category": "研发",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "retrieval-v31",
+      "id": "retrieval-030",
+      "mode": "hybrid",
+      "category": "研发",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-001",
+      "mode": "A",
+      "category": "基础查询",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-002",
+      "mode": "A",
+      "category": "公司比较",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-003",
+      "mode": "A",
+      "category": "计算换算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-004",
+      "mode": "A",
+      "category": "多轮追问",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-005",
+      "mode": "A",
+      "category": "多轮追问",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-005",
+      "mode": "C",
+      "category": "多轮追问",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-006",
+      "mode": "B",
+      "category": "原文和原因",
+      "pending": false,
+      "reason": [
+        "citation"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-006",
+      "mode": "A",
+      "category": "原文和原因",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "citation"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-008",
+      "mode": "A",
+      "category": "基础查询",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-009",
+      "mode": "A",
+      "category": "公司比较",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-010",
+      "mode": "A",
+      "category": "计算换算",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-011",
+      "mode": "A",
+      "category": "多轮追问",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-012",
+      "mode": "A",
+      "category": "多轮追问",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-012",
+      "mode": "C",
+      "category": "多轮追问",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-013",
+      "mode": "A",
+      "category": "原文和原因",
+      "pending": true,
+      "reason": [
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-013",
+      "mode": "B",
+      "category": "原文和原因",
+      "pending": true,
+      "reason": [
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-013",
+      "mode": "C",
+      "category": "原文和原因",
+      "pending": true,
+      "reason": [
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-013",
+      "mode": "D",
+      "category": "原文和原因",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-014",
+      "mode": "C",
+      "category": "边界纠错",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-014",
+      "mode": "A",
+      "category": "边界纠错",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-015",
+      "mode": "A",
+      "category": "基础查询",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-016",
+      "mode": "A",
+      "category": "公司比较",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-017",
+      "mode": "A",
+      "category": "计算换算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-018",
+      "mode": "A",
+      "category": "多轮追问",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-019",
+      "mode": "C",
+      "category": "多轮追问",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-019",
+      "mode": "A",
+      "category": "多轮追问",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-020",
+      "mode": "A",
+      "category": "原文和原因",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "citation"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-020",
+      "mode": "B",
+      "category": "原文和原因",
+      "pending": false,
+      "reason": [
+        "citation"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-022",
+      "mode": "A",
+      "category": "基础查询",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-023",
+      "mode": "A",
+      "category": "公司比较",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-024",
+      "mode": "A",
+      "category": "计算换算",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-024",
+      "mode": "B",
+      "category": "计算换算",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-025",
+      "mode": "A",
+      "category": "多轮追问",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-025",
+      "mode": "C",
+      "category": "多轮追问",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-026",
+      "mode": "C",
+      "category": "多轮追问",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-026",
+      "mode": "A",
+      "category": "多轮追问",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-027",
+      "mode": "C",
+      "category": "原文和原因",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-027",
+      "mode": "A",
+      "category": "原文和原因",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-027",
+      "mode": "B",
+      "category": "原文和原因",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-028",
+      "mode": "A",
+      "category": "边界纠错",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-029",
+      "mode": "A",
+      "category": "基础查询",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-030",
+      "mode": "B",
+      "category": "公司比较",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-030",
+      "mode": "A",
+      "category": "公司比较",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-031",
+      "mode": "A",
+      "category": "计算换算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-031",
+      "mode": "B",
+      "category": "计算换算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-032",
+      "mode": "A",
+      "category": "多轮追问",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-033",
+      "mode": "A",
+      "category": "多轮追问",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-033",
+      "mode": "B",
+      "category": "多轮追问",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-033",
+      "mode": "C",
+      "category": "多轮追问",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-034",
+      "mode": "B",
+      "category": "原文和原因",
+      "pending": false,
+      "reason": [
+        "citation"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-034",
+      "mode": "A",
+      "category": "原文和原因",
+      "pending": false,
+      "reason": [
+        "citation"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-036",
+      "mode": "A",
+      "category": "基础查询",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-037",
+      "mode": "A",
+      "category": "公司比较",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-037",
+      "mode": "B",
+      "category": "公司比较",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-038",
+      "mode": "A",
+      "category": "计算换算",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-039",
+      "mode": "C",
+      "category": "原文和原因",
+      "pending": true,
+      "reason": [
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-039",
+      "mode": "D",
+      "category": "原文和原因",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-039",
+      "mode": "A",
+      "category": "原文和原因",
+      "pending": true,
+      "reason": [
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-039",
+      "mode": "B",
+      "category": "原文和原因",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-040",
+      "mode": "A",
+      "category": "边界纠错",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-040",
+      "mode": "C",
+      "category": "边界纠错",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-041",
+      "mode": "A",
+      "category": "基础查询",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-041",
+      "mode": "B",
+      "category": "基础查询",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-042",
+      "mode": "B",
+      "category": "公司比较",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-042",
+      "mode": "A",
+      "category": "公司比较",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-043",
+      "mode": "A",
+      "category": "计算换算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-043",
+      "mode": "B",
+      "category": "计算换算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-044",
+      "mode": "A",
+      "category": "原文和原因",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "citation"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-044",
+      "mode": "B",
+      "category": "原文和原因",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "citation"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-044",
+      "mode": "C",
+      "category": "原文和原因",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-046",
+      "mode": "A",
+      "category": "基础查询",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-048",
+      "mode": "A",
+      "category": "计算换算",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-049",
+      "mode": "A",
+      "category": "原文和原因",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-049",
+      "mode": "B",
+      "category": "原文和原因",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-049",
+      "mode": "C",
+      "category": "原文和原因",
+      "pending": true,
+      "reason": [
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-049",
+      "mode": "D",
+      "category": "原文和原因",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-050",
+      "mode": "B",
+      "category": "边界纠错",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-050",
+      "mode": "A",
+      "category": "边界纠错",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-051",
+      "mode": "A",
+      "category": "基础查询",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-052",
+      "mode": "A",
+      "category": "公司比较",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-053",
+      "mode": "A",
+      "category": "计算换算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-054",
+      "mode": "B",
+      "category": "原文和原因",
+      "pending": false,
+      "reason": [
+        "citation"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-054",
+      "mode": "A",
+      "category": "原文和原因",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "citation"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-056",
+      "mode": "A",
+      "category": "基础查询",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-057",
+      "mode": "A",
+      "category": "公司比较",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-058",
+      "mode": "B",
+      "category": "计算换算",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-058",
+      "mode": "A",
+      "category": "计算换算",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-059",
+      "mode": "C",
+      "category": "原文和原因",
+      "pending": true,
+      "reason": [
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-059",
+      "mode": "D",
+      "category": "原文和原因",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-059",
+      "mode": "A",
+      "category": "原文和原因",
+      "pending": true,
+      "reason": [
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-059",
+      "mode": "B",
+      "category": "原文和原因",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-060",
+      "mode": "A",
+      "category": "边界纠错",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "qa-v31",
+      "id": "qa-060",
+      "mode": "B",
+      "category": "边界纠错",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-001",
+      "mode": "A",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-001",
+      "mode": "B",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-001",
+      "mode": "C",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-002",
+      "mode": "B",
+      "category": "跨期数值计算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-002",
+      "mode": "A",
+      "category": "跨期数值计算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-003",
+      "mode": "C",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-003",
+      "mode": "A",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-003",
+      "mode": "B",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-004",
+      "mode": "A",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-004",
+      "mode": "B",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-004",
+      "mode": "C",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-005",
+      "mode": "A",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-005",
+      "mode": "B",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-005",
+      "mode": "C",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-006",
+      "mode": "B",
+      "category": "跨期数值计算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-006",
+      "mode": "A",
+      "category": "跨期数值计算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-007",
+      "mode": "C",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-007",
+      "mode": "A",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-007",
+      "mode": "B",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-008",
+      "mode": "D",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-008",
+      "mode": "A",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-008",
+      "mode": "B",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-008",
+      "mode": "C",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-009",
+      "mode": "A",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-009",
+      "mode": "B",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-009",
+      "mode": "C",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-010",
+      "mode": "B",
+      "category": "跨期数值计算",
+      "pending": false,
+      "reason": [
+        "identity"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-010",
+      "mode": "C",
+      "category": "跨期数值计算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-010",
+      "mode": "A",
+      "category": "跨期数值计算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-011",
+      "mode": "C",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-011",
+      "mode": "A",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-011",
+      "mode": "B",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-012",
+      "mode": "D",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-012",
+      "mode": "A",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-012",
+      "mode": "B",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-012",
+      "mode": "C",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-013",
+      "mode": "A",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-013",
+      "mode": "B",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-013",
+      "mode": "C",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-014",
+      "mode": "A",
+      "category": "跨期数值计算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-015",
+      "mode": "C",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-015",
+      "mode": "A",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-015",
+      "mode": "B",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-016",
+      "mode": "A",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-016",
+      "mode": "B",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-016",
+      "mode": "C",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-017",
+      "mode": "A",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-017",
+      "mode": "B",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-017",
+      "mode": "C",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-018",
+      "mode": "B",
+      "category": "跨期数值计算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-018",
+      "mode": "C",
+      "category": "跨期数值计算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-018",
+      "mode": "A",
+      "category": "跨期数值计算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-019",
+      "mode": "C",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-019",
+      "mode": "A",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-019",
+      "mode": "B",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-020",
+      "mode": "A",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-020",
+      "mode": "B",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-020",
+      "mode": "C",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-021",
+      "mode": "A",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-021",
+      "mode": "B",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-021",
+      "mode": "C",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-022",
+      "mode": "B",
+      "category": "跨期数值计算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-022",
+      "mode": "A",
+      "category": "跨期数值计算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-023",
+      "mode": "C",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-023",
+      "mode": "A",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-023",
+      "mode": "B",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-024",
+      "mode": "D",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-024",
+      "mode": "A",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-024",
+      "mode": "B",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-024",
+      "mode": "C",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-025",
+      "mode": "A",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-025",
+      "mode": "B",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-025",
+      "mode": "C",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-026",
+      "mode": "C",
+      "category": "跨期数值计算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-026",
+      "mode": "A",
+      "category": "跨期数值计算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-027",
+      "mode": "C",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-027",
+      "mode": "A",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-027",
+      "mode": "B",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-028",
+      "mode": "D",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-028",
+      "mode": "A",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-028",
+      "mode": "B",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "identity",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-028",
+      "mode": "C",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-029",
+      "mode": "A",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-029",
+      "mode": "B",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-029",
+      "mode": "C",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-030",
+      "mode": "A",
+      "category": "跨期数值计算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-031",
+      "mode": "C",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-031",
+      "mode": "A",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-031",
+      "mode": "B",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-032",
+      "mode": "D",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "delivery"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-032",
+      "mode": "A",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-032",
+      "mode": "B",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-032",
+      "mode": "C",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-033",
+      "mode": "A",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-033",
+      "mode": "B",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-033",
+      "mode": "C",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-034",
+      "mode": "B",
+      "category": "跨期数值计算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-034",
+      "mode": "A",
+      "category": "跨期数值计算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-035",
+      "mode": "C",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-035",
+      "mode": "A",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-035",
+      "mode": "B",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-036",
+      "mode": "D",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "citation",
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-036",
+      "mode": "A",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-036",
+      "mode": "B",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-036",
+      "mode": "C",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-037",
+      "mode": "A",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-037",
+      "mode": "B",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-037",
+      "mode": "C",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-038",
+      "mode": "B",
+      "category": "跨期数值计算",
+      "pending": false,
+      "reason": [
+        "identity"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-038",
+      "mode": "A",
+      "category": "跨期数值计算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-039",
+      "mode": "C",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-039",
+      "mode": "A",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-039",
+      "mode": "B",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-040",
+      "mode": "D",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-040",
+      "mode": "A",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-040",
+      "mode": "B",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-040",
+      "mode": "C",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-041",
+      "mode": "A",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-041",
+      "mode": "B",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-041",
+      "mode": "C",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-042",
+      "mode": "B",
+      "category": "跨期数值计算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-042",
+      "mode": "A",
+      "category": "跨期数值计算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-043",
+      "mode": "C",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-043",
+      "mode": "A",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-043",
+      "mode": "B",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-044",
+      "mode": "D",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-044",
+      "mode": "A",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-044",
+      "mode": "B",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-044",
+      "mode": "C",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-045",
+      "mode": "A",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-045",
+      "mode": "B",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-045",
+      "mode": "C",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-046",
+      "mode": "B",
+      "category": "跨期数值计算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-046",
+      "mode": "A",
+      "category": "跨期数值计算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-047",
+      "mode": "C",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-047",
+      "mode": "A",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-047",
+      "mode": "B",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-048",
+      "mode": "D",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-048",
+      "mode": "A",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-048",
+      "mode": "B",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-048",
+      "mode": "C",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-049",
+      "mode": "A",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-049",
+      "mode": "B",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-049",
+      "mode": "C",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-050",
+      "mode": "A",
+      "category": "跨期数值计算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-051",
+      "mode": "C",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-051",
+      "mode": "A",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-051",
+      "mode": "B",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-052",
+      "mode": "D",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "citation",
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-052",
+      "mode": "A",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-052",
+      "mode": "B",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-052",
+      "mode": "C",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-053",
+      "mode": "A",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-053",
+      "mode": "B",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-053",
+      "mode": "C",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-054",
+      "mode": "B",
+      "category": "跨期数值计算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-054",
+      "mode": "C",
+      "category": "跨期数值计算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-054",
+      "mode": "A",
+      "category": "跨期数值计算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-055",
+      "mode": "C",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-055",
+      "mode": "A",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-055",
+      "mode": "B",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-056",
+      "mode": "D",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-056",
+      "mode": "A",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-056",
+      "mode": "B",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-056",
+      "mode": "C",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-057",
+      "mode": "A",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-057",
+      "mode": "B",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-057",
+      "mode": "C",
+      "category": "多指标联合查询",
+      "pending": false,
+      "reason": [
+        "table"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-058",
+      "mode": "A",
+      "category": "跨期数值计算",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "formula"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-059",
+      "mode": "C",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-059",
+      "mode": "A",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-059",
+      "mode": "B",
+      "category": "三年趋势分析",
+      "pending": false,
+      "reason": [
+        "chart"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-060",
+      "mode": "D",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-060",
+      "mode": "A",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-060",
+      "mode": "B",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "citation",
+        "cause"
+      ]
+    },
+    {
+      "run": "qa-independent-v31",
+      "id": "qa-independent-060",
+      "mode": "C",
+      "category": "经营原因与证据",
+      "pending": true,
+      "reason": [
+        "numeric",
+        "cause"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-002",
+      "mode": "M1",
+      "category": "记忆1",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-002",
+      "mode": "M0",
+      "category": "记忆1",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-003",
+      "mode": "M0",
+      "category": "记忆1",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-003",
+      "mode": "M1",
+      "category": "记忆1",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-004",
+      "mode": "M0",
+      "category": "记忆1",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-004",
+      "mode": "M1",
+      "category": "记忆1",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-006",
+      "mode": "M1",
+      "category": "记忆2",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-006",
+      "mode": "M0",
+      "category": "记忆2",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-008",
+      "mode": "M0",
+      "category": "记忆2",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-008",
+      "mode": "M1",
+      "category": "记忆2",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-010",
+      "mode": "M1",
+      "category": "记忆3",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-010",
+      "mode": "M0",
+      "category": "记忆3",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-011",
+      "mode": "M0",
+      "category": "记忆3",
+      "pending": false,
+      "reason": [
+        "refusal"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-011",
+      "mode": "M1",
+      "category": "记忆3",
+      "pending": false,
+      "reason": [
+        "refusal"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-012",
+      "mode": "M0",
+      "category": "记忆3",
+      "pending": false,
+      "reason": [
+        "refusal"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-012",
+      "mode": "M1",
+      "category": "记忆3",
+      "pending": false,
+      "reason": [
+        "refusal"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-014",
+      "mode": "M1",
+      "category": "记忆4",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-014",
+      "mode": "M0",
+      "category": "记忆4",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-016",
+      "mode": "M0",
+      "category": "记忆4",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-018",
+      "mode": "M1",
+      "category": "记忆5",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-018",
+      "mode": "M0",
+      "category": "记忆5",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-019",
+      "mode": "M0",
+      "category": "记忆5",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-019",
+      "mode": "M1",
+      "category": "记忆5",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-020",
+      "mode": "M0",
+      "category": "记忆5",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-020",
+      "mode": "M1",
+      "category": "记忆5",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-022",
+      "mode": "M1",
+      "category": "记忆1",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-022",
+      "mode": "M0",
+      "category": "记忆1",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-023",
+      "mode": "M0",
+      "category": "记忆1",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-023",
+      "mode": "M1",
+      "category": "记忆1",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-024",
+      "mode": "M0",
+      "category": "记忆1",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-024",
+      "mode": "M1",
+      "category": "记忆1",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-026",
+      "mode": "M1",
+      "category": "记忆2",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-026",
+      "mode": "M0",
+      "category": "记忆2",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-028",
+      "mode": "M0",
+      "category": "记忆2",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-028",
+      "mode": "M1",
+      "category": "记忆2",
+      "pending": false,
+      "reason": "InvalidUnderstanding"
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-030",
+      "mode": "M1",
+      "category": "记忆3",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-030",
+      "mode": "M0",
+      "category": "记忆3",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-031",
+      "mode": "M0",
+      "category": "记忆3",
+      "pending": false,
+      "reason": [
+        "refusal"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-031",
+      "mode": "M1",
+      "category": "记忆3",
+      "pending": false,
+      "reason": [
+        "refusal"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-032",
+      "mode": "M0",
+      "category": "记忆3",
+      "pending": false,
+      "reason": [
+        "refusal"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-032",
+      "mode": "M1",
+      "category": "记忆3",
+      "pending": false,
+      "reason": [
+        "refusal"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-034",
+      "mode": "M1",
+      "category": "记忆4",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-034",
+      "mode": "M0",
+      "category": "记忆4",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-036",
+      "mode": "M0",
+      "category": "记忆4",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-036",
+      "mode": "M1",
+      "category": "记忆4",
+      "pending": false,
+      "reason": [
+        "numeric"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-038",
+      "mode": "M1",
+      "category": "记忆5",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-038",
+      "mode": "M0",
+      "category": "记忆5",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-039",
+      "mode": "M0",
+      "category": "记忆5",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-039",
+      "mode": "M1",
+      "category": "记忆5",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-040",
+      "mode": "M0",
+      "category": "记忆5",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "memory-v31",
+      "id": "memory-040",
+      "mode": "M1",
+      "category": "记忆5",
+      "pending": false,
+      "reason": [
+        "numeric",
+        "identity",
+        "delivery"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-001",
+      "mode": "V0",
+      "category": "单位错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-002",
+      "mode": "V0",
+      "category": "单位错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-003",
+      "mode": "V0",
+      "category": "单位错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-004",
+      "mode": "V0",
+      "category": "单位错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-005",
+      "mode": "V0",
+      "category": "单位错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-006",
+      "mode": "V1",
+      "category": "年份错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-006",
+      "mode": "V0",
+      "category": "年份错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-007",
+      "mode": "V0",
+      "category": "年份错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-007",
+      "mode": "V1",
+      "category": "年份错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-008",
+      "mode": "V0",
+      "category": "年份错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-008",
+      "mode": "V1",
+      "category": "年份错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-009",
+      "mode": "V0",
+      "category": "年份错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-009",
+      "mode": "V1",
+      "category": "年份错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-010",
+      "mode": "V1",
+      "category": "年份错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-010",
+      "mode": "V0",
+      "category": "年份错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-011",
+      "mode": "V0",
+      "category": "公司错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-011",
+      "mode": "V1",
+      "category": "公司错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-012",
+      "mode": "V0",
+      "category": "公司错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-012",
+      "mode": "V1",
+      "category": "公司错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-013",
+      "mode": "V0",
+      "category": "公司错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-013",
+      "mode": "V1",
+      "category": "公司错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-014",
+      "mode": "V1",
+      "category": "公司错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-014",
+      "mode": "V0",
+      "category": "公司错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-015",
+      "mode": "V0",
+      "category": "公司错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-015",
+      "mode": "V1",
+      "category": "公司错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-016",
+      "mode": "V0",
+      "category": "页码错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-016",
+      "mode": "V1",
+      "category": "页码错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-016",
+      "mode": "V2",
+      "category": "页码错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-017",
+      "mode": "V0",
+      "category": "页码错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-017",
+      "mode": "V1",
+      "category": "页码错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-017",
+      "mode": "V2",
+      "category": "页码错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-018",
+      "mode": "V1",
+      "category": "页码错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-018",
+      "mode": "V2",
+      "category": "页码错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-018",
+      "mode": "V0",
+      "category": "页码错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-019",
+      "mode": "V2",
+      "category": "页码错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-019",
+      "mode": "V0",
+      "category": "页码错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-019",
+      "mode": "V1",
+      "category": "页码错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-020",
+      "mode": "V0",
+      "category": "页码错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-020",
+      "mode": "V1",
+      "category": "页码错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-020",
+      "mode": "V2",
+      "category": "页码错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-021",
+      "mode": "V0",
+      "category": "无依据原因",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-021",
+      "mode": "V1",
+      "category": "无依据原因",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-021",
+      "mode": "V2",
+      "category": "无依据原因",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-022",
+      "mode": "V1",
+      "category": "无依据原因",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-022",
+      "mode": "V2",
+      "category": "无依据原因",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-022",
+      "mode": "V0",
+      "category": "无依据原因",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-023",
+      "mode": "V2",
+      "category": "无依据原因",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-023",
+      "mode": "V0",
+      "category": "无依据原因",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-023",
+      "mode": "V1",
+      "category": "无依据原因",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-024",
+      "mode": "V0",
+      "category": "无依据原因",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-024",
+      "mode": "V1",
+      "category": "无依据原因",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-024",
+      "mode": "V2",
+      "category": "无依据原因",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-025",
+      "mode": "V0",
+      "category": "无依据原因",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-025",
+      "mode": "V1",
+      "category": "无依据原因",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-v31",
+      "id": "fault-025",
+      "mode": "V2",
+      "category": "无依据原因",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-001",
+      "mode": "V0",
+      "category": "单位错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-002",
+      "mode": "V1",
+      "category": "年份错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-002",
+      "mode": "V0",
+      "category": "年份错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-003",
+      "mode": "V0",
+      "category": "公司错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-003",
+      "mode": "V1",
+      "category": "公司错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-004",
+      "mode": "V0",
+      "category": "页码错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-004",
+      "mode": "V1",
+      "category": "页码错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-004",
+      "mode": "V2",
+      "category": "页码错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-005",
+      "mode": "V0",
+      "category": "无依据原因",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-005",
+      "mode": "V1",
+      "category": "无依据原因",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-005",
+      "mode": "V2",
+      "category": "无依据原因",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-006",
+      "mode": "V1",
+      "category": "指标错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-006",
+      "mode": "V0",
+      "category": "指标错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-008",
+      "mode": "V0",
+      "category": "单位错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-009",
+      "mode": "V0",
+      "category": "年份错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-009",
+      "mode": "V1",
+      "category": "年份错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-010",
+      "mode": "V1",
+      "category": "公司错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-010",
+      "mode": "V0",
+      "category": "公司错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-011",
+      "mode": "V2",
+      "category": "页码错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-011",
+      "mode": "V0",
+      "category": "页码错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-011",
+      "mode": "V1",
+      "category": "页码错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-012",
+      "mode": "V0",
+      "category": "无依据原因",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-012",
+      "mode": "V1",
+      "category": "无依据原因",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-012",
+      "mode": "V2",
+      "category": "无依据原因",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-013",
+      "mode": "V0",
+      "category": "指标错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-013",
+      "mode": "V1",
+      "category": "指标错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-015",
+      "mode": "V0",
+      "category": "单位错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-016",
+      "mode": "V0",
+      "category": "年份错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-016",
+      "mode": "V1",
+      "category": "年份错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-017",
+      "mode": "V0",
+      "category": "公司错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-017",
+      "mode": "V1",
+      "category": "公司错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-018",
+      "mode": "V1",
+      "category": "页码错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-018",
+      "mode": "V2",
+      "category": "页码错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-018",
+      "mode": "V0",
+      "category": "页码错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-019",
+      "mode": "V2",
+      "category": "无依据原因",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-019",
+      "mode": "V0",
+      "category": "无依据原因",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-019",
+      "mode": "V1",
+      "category": "无依据原因",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-020",
+      "mode": "V0",
+      "category": "指标错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-020",
+      "mode": "V1",
+      "category": "指标错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-022",
+      "mode": "V0",
+      "category": "单位错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-023",
+      "mode": "V0",
+      "category": "年份错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-023",
+      "mode": "V1",
+      "category": "年份错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-024",
+      "mode": "V0",
+      "category": "公司错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-024",
+      "mode": "V1",
+      "category": "公司错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-025",
+      "mode": "V0",
+      "category": "页码错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-025",
+      "mode": "V1",
+      "category": "页码错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-025",
+      "mode": "V2",
+      "category": "页码错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-026",
+      "mode": "V1",
+      "category": "无依据原因",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-026",
+      "mode": "V2",
+      "category": "无依据原因",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-026",
+      "mode": "V0",
+      "category": "无依据原因",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-027",
+      "mode": "V0",
+      "category": "指标错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-027",
+      "mode": "V1",
+      "category": "指标错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-029",
+      "mode": "V0",
+      "category": "单位错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-030",
+      "mode": "V1",
+      "category": "年份错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-030",
+      "mode": "V0",
+      "category": "年份错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-031",
+      "mode": "V0",
+      "category": "公司错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-031",
+      "mode": "V1",
+      "category": "公司错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-032",
+      "mode": "V0",
+      "category": "页码错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-032",
+      "mode": "V1",
+      "category": "页码错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-032",
+      "mode": "V2",
+      "category": "页码错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-033",
+      "mode": "V0",
+      "category": "无依据原因",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-033",
+      "mode": "V1",
+      "category": "无依据原因",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-033",
+      "mode": "V2",
+      "category": "无依据原因",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-034",
+      "mode": "V1",
+      "category": "指标错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "ablation-independent-v31",
+      "id": "heldout-034",
+      "mode": "V0",
+      "category": "指标错误",
+      "pending": false,
+      "reason": [
+        "unmet"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-003",
+      "mode": "single",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-003",
+      "mode": "team",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-005",
+      "mode": "single",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-005",
+      "mode": "team",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-006",
+      "mode": "team",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-006",
+      "mode": "single",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-007",
+      "mode": "single",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-007",
+      "mode": "team",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-008",
+      "mode": "team",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-008",
+      "mode": "single",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-009",
+      "mode": "single",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-009",
+      "mode": "team",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-011",
+      "mode": "single",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-011",
+      "mode": "team",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-012",
+      "mode": "team",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-012",
+      "mode": "single",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-014",
+      "mode": "team",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-014",
+      "mode": "single",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-015",
+      "mode": "single",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-015",
+      "mode": "team",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-017",
+      "mode": "single",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-017",
+      "mode": "team",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-018",
+      "mode": "team",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-018",
+      "mode": "single",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-019",
+      "mode": "single",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-019",
+      "mode": "team",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-020",
+      "mode": "team",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-020",
+      "mode": "single",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-021",
+      "mode": "single",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-021",
+      "mode": "team",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-022",
+      "mode": "team",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-022",
+      "mode": "single",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-023",
+      "mode": "single",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-023",
+      "mode": "team",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-024",
+      "mode": "team",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-024",
+      "mode": "single",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-025",
+      "mode": "single",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-025",
+      "mode": "team",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-026",
+      "mode": "team",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-026",
+      "mode": "single",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-027",
+      "mode": "single",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-027",
+      "mode": "team",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-028",
+      "mode": "team",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-028",
+      "mode": "single",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-029",
+      "mode": "single",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-029",
+      "mode": "team",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-030",
+      "mode": "team",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-030",
+      "mode": "single",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-031",
+      "mode": "single",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-031",
+      "mode": "team",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-032",
+      "mode": "team",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-032",
+      "mode": "single",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-034",
+      "mode": "team",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-034",
+      "mode": "single",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-035",
+      "mode": "single",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-035",
+      "mode": "team",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-037",
+      "mode": "single",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-037",
+      "mode": "team",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-038",
+      "mode": "team",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-038",
+      "mode": "single",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-039",
+      "mode": "single",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-039",
+      "mode": "team",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-040",
+      "mode": "team",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    },
+    {
+      "run": "multi-v31",
+      "id": "multi-040",
+      "mode": "single",
+      "category": "复杂任务",
+      "pending": true,
+      "reason": [
+        "cause",
+        "delivery"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,576 @@
+[
+  {
+    "matched": true,
+    "charts": [],
+    "content_length": 41,
+    "scenario": "query",
+    "ms": 2735.0,
+    "cache": {
+      "hits": 1,
+      "verify_ms": 51.93,
+      "identity_ms": 38.758
+    },
+    "events": 12,
+    "cancelled": false,
+    "version": "cc120d8808da5b83ed345db6714a53f0a6534631545b63429a35f4d7721c41e3",
+    "response": "顺丰控股 2023 年报的营业收入为 **2,584.09 亿元**（合并口径）。",
+    "outcome": "answered",
+    "trace": [
+      [
+        "understand",
+        "done",
+        6040,
+        137
+      ],
+      [
+        "audit_request",
+        "done",
+        null,
+        null
+      ],
+      [
+        "execute",
+        "done",
+        null,
+        null
+      ],
+      [
+        "evidence",
+        "skipped",
+        null,
+        null
+      ],
+      [
+        "verify",
+        "done",
+        null,
+        null
+      ],
+      [
+        "publish",
+        "done",
+        null,
+        null
+      ]
+    ],
+    "restored": true,
+    "diagnostics": false
+  },
+  {
+    "matched": true,
+    "charts": [],
+    "content_length": 41,
+    "scenario": "followup",
+    "ms": 2219.0,
+    "cache": {
+      "hits": 1,
+      "verify_ms": 8.25,
+      "identity_ms": 6.04
+    },
+    "events": 12,
+    "cancelled": false,
+    "version": "cc120d8808da5b83ed345db6714a53f0a6534631545b63429a35f4d7721c41e3",
+    "response": "美的集团 2023 年报的营业收入为 **3,720.37 亿元**（合并口径）。",
+    "outcome": "answered",
+    "trace": [
+      [
+        "understand",
+        "done",
+        8315,
+        53
+      ],
+      [
+        "audit_request",
+        "done",
+        null,
+        null
+      ],
+      [
+        "execute",
+        "done",
+        null,
+        null
+      ],
+      [
+        "evidence",
+        "skipped",
+        null,
+        null
+      ],
+      [
+        "verify",
+        "done",
+        null,
+        null
+      ],
+      [
+        "publish",
+        "done",
+        null,
+        null
+      ]
+    ],
+    "restored": true,
+    "diagnostics": false
+  },
+  {
+    "matched": true,
+    "charts": [],
+    "content_length": 54,
+    "scenario": "calculate",
+    "ms": 3031.0,
+    "cache": {
+      "hits": 2,
+      "verify_ms": 14.36,
+      "identity_ms": 10.504
+    },
+    "events": 12,
+    "cancelled": false,
+    "version": "cc120d8808da5b83ed345db6714a53f0a6534631545b63429a35f4d7721c41e3",
+    "response": "美的集团的合并营业收入 差额为 **493.02 亿元**；比较2025 年报与2024 年报，本期减基期。",
+    "outcome": "answered",
+    "trace": [
+      [
+        "understand",
+        "done",
+        6045,
+        205
+      ],
+      [
+        "audit_request",
+        "done",
+        null,
+        null
+      ],
+      [
+        "execute",
+        "done",
+        null,
+        null
+      ],
+      [
+        "evidence",
+        "skipped",
+        null,
+        null
+      ],
+      [
+        "verify",
+        "done",
+        null,
+        null
+      ],
+      [
+        "publish",
+        "done",
+        null,
+        null
+      ]
+    ],
+    "restored": true,
+    "diagnostics": false
+  },
+  {
+    "matched": true,
+    "charts": [],
+    "content_length": 77,
+    "scenario": "quote",
+    "ms": 3906.0,
+    "cache": {
+      "hits": 1,
+      "verify_ms": 3.71,
+      "identity_ms": 1.076
+    },
+    "events": 12,
+    "cancelled": false,
+    "version": "cc120d8808da5b83ed345db6714a53f0a6534631545b63429a35f4d7721c41e3",
+    "response": "顺丰控股 2024 年报的营业收入为 **2,844.20 亿元**（合并口径）。\n\n原件 PDF 第 15 页，主要会计数据和财务指标的“营业收入”行。",
+    "outcome": "answered",
+    "trace": [
+      [
+        "understand",
+        "done",
+        6044,
+        276
+      ],
+      [
+        "audit_request",
+        "done",
+        null,
+        null
+      ],
+      [
+        "execute",
+        "done",
+        null,
+        null
+      ],
+      [
+        "evidence",
+        "done",
+        null,
+        null
+      ],
+      [
+        "verify",
+        "done",
+        null,
+        null
+      ],
+      [
+        "publish",
+        "done",
+        null,
+        null
+      ]
+    ],
+    "restored": true,
+    "diagnostics": false
+  },
+  {
+    "matched": true,
+    "charts": [],
+    "content_length": 48,
+    "scenario": "missing",
+    "ms": 1969.0,
+    "cache": {
+      "verify_ms": 1.11
+    },
+    "events": 12,
+    "cancelled": false,
+    "version": "cc120d8808da5b83ed345db6714a53f0a6534631545b63429a35f4d7721c41e3",
+    "response": "以下请求项没有可发布的核实数据：000333 2030 FY 营业收入（当前库没有该报告原件）。",
+    "outcome": "no_data",
+    "trace": [
+      [
+        "understand",
+        "done",
+        6034,
+        122
+      ],
+      [
+        "audit_request",
+        "done",
+        null,
+        null
+      ],
+      [
+        "execute",
+        "done",
+        null,
+        null
+      ],
+      [
+        "evidence",
+        "skipped",
+        null,
+        null
+      ],
+      [
+        "verify",
+        "warning",
+        null,
+        null
+      ],
+      [
+        "publish",
+        "done",
+        null,
+        null
+      ]
+    ],
+    "restored": true,
+    "diagnostics": false
+  },
+  {
+    "matched": true,
+    "charts": [],
+    "content_length": 134,
+    "scenario": "cause",
+    "ms": 9953.0,
+    "cache": {
+      "hits": 1,
+      "verify_ms": 4.84,
+      "identity_ms": 1.024
+    },
+    "events": 12,
+    "cancelled": false,
+    "version": "cc120d8808da5b83ed345db6714a53f0a6534631545b63429a35f4d7721c41e3",
+    "response": "顺丰控股 2025 年报的营业收入为 **3,082.27 亿元**（合并口径）。\n\n相关原文（仅供定位）见《顺丰控股2025年年度报告》物理第 64 页，摘录可在证据面板查看。\n\n经营原因尚未找到足够原文依据。\n\n分析限制：现有原文不足以确认营业收入变动的具体原因。",
+    "outcome": "partial",
+    "trace": [
+      [
+        "understand",
+        "done",
+        6086,
+        267
+      ],
+      [
+        "audit_request",
+        "done",
+        null,
+        null
+      ],
+      [
+        "execute",
+        "done",
+        null,
+        null
+      ],
+      [
+        "evidence",
+        "done",
+        10948,
+        22
+      ],
+      [
+        "verify",
+        "warning",
+        null,
+        null
+      ],
+      [
+        "publish",
+        "done",
+        null,
+        null
+      ]
+    ],
+    "restored": true,
+    "diagnostics": false
+  },
+  {
+    "matched": true,
+    "charts": [],
+    "content_length": 177,
+    "scenario": "compare",
+    "ms": 2516.0,
+    "cache": {
+      "hits": 2,
+      "verify_ms": 11.74,
+      "identity_ms": 8.657
+    },
+    "events": 12,
+    "cancelled": false,
+    "version": "cc120d8808da5b83ed345db6714a53f0a6534631545b63429a35f4d7721c41e3",
+    "response": "2024 年报，美的集团的营业收入低于比亚迪。\n\n| 公司 | 报告期 | 指标 | 口径 | 数值 | 单位 |\n|---|---|---|---|---:|---|\n| 美的集团 | 2024 年报 | 营业收入 | 合并 | 4,071.50 | 亿元 |\n| 比亚迪 | 2024 年报 | 营业收入 | 合并 | 7,771.02 | 亿元 |",
+    "outcome": "answered",
+    "trace": [
+      [
+        "understand",
+        "done",
+        6051,
+        143
+      ],
+      [
+        "audit_request",
+        "done",
+        null,
+        null
+      ],
+      [
+        "execute",
+        "done",
+        null,
+        null
+      ],
+      [
+        "evidence",
+        "skipped",
+        null,
+        null
+      ],
+      [
+        "verify",
+        "done",
+        null,
+        null
+      ],
+      [
+        "publish",
+        "done",
+        null,
+        null
+      ]
+    ],
+    "restored": true,
+    "diagnostics": false
+  },
+  {
+    "matched": true,
+    "charts": [
+      {
+        "name": "宝钢股份",
+        "values": [
+          "3,445.00 亿元",
+          "3,221.16 亿元",
+          "3,175.08 亿元"
+        ],
+        "audit": [
+          true,
+          true,
+          true
+        ]
+      }
+    ],
+    "content_length": 75,
+    "scenario": "chart",
+    "ms": 2969.0,
+    "cache": {
+      "hits": 3,
+      "verify_ms": 14.43,
+      "identity_ms": 9.446
+    },
+    "events": 12,
+    "cancelled": false,
+    "version": "cc120d8808da5b83ed345db6714a53f0a6534631545b63429a35f4d7721c41e3",
+    "response": "宝钢股份营业收入（合并口径）为2023 年报 3,445.00 亿元、2024 年报 3,221.16 亿元、2025 年报 3,175.08 亿元。",
+    "outcome": "answered",
+    "trace": [
+      [
+        "understand",
+        "done",
+        6046,
+        143
+      ],
+      [
+        "audit_request",
+        "done",
+        null,
+        null
+      ],
+      [
+        "execute",
+        "done",
+        null,
+        null
+      ],
+      [
+        "evidence",
+        "skipped",
+        null,
+        null
+      ],
+      [
+        "verify",
+        "done",
+        null,
+        null
+      ],
+      [
+        "publish",
+        "done",
+        null,
+        null
+      ]
+    ],
+    "restored": true,
+    "diagnostics": false
+  },
+  {
+    "matched": true,
+    "charts": [],
+    "content_length": 49,
+    "scenario": "clarify",
+    "ms": 2141.0,
+    "cache": null,
+    "events": 10,
+    "cancelled": false,
+    "version": null,
+    "response": "请明确要查询哪家公司（或是否查询库中全部公司）的2024年年报营业收入。\n\n请明确要查询哪家公司。",
+    "outcome": "needs_clarification",
+    "trace": [
+      [
+        "understand",
+        "done",
+        6013,
+        106
+      ],
+      [
+        "audit_request",
+        "clarify",
+        null,
+        null
+      ],
+      [
+        "execute",
+        "skipped",
+        null,
+        null
+      ],
+      [
+        "evidence",
+        "skipped",
+        null,
+        null
+      ],
+      [
+        "verify",
+        "skipped",
+        null,
+        null
+      ],
+      [
+        "publish",
+        "clarify",
+        null,
+        null
+      ]
+    ],
+    "restored": true,
+    "diagnostics": false
+  },
+  {
+    "matched": true,
+    "charts": [],
+    "content_length": 6,
+    "scenario": "cancel",
+    "ms": 110.0,
+    "cache": null,
+    "events": 0,
+    "cancelled": true,
+    "version": null,
+    "response": "本轮已取消。",
+    "outcome": "cancelled",
+    "trace": [
+      [
+        "understand",
+        "skipped",
+        null,
+        null
+      ],
+      [
+        "audit_request",
+        "skipped",
+        null,
+        null
+      ],
+      [
+        "execute",
+        "skipped",
+        null,
+        null
+      ],
+      [
+        "evidence",
+        "skipped",
+        null,
+        null
+      ],
+      [
+        "verify",
+        "skipped",
+        null,
+        null
+      ],
+      [
+        "publish",
+        "skipped",
+        null,
+        null
+      ]
+    ],
+    "restored": true,
+    "diagnostics": false
+  }
+]

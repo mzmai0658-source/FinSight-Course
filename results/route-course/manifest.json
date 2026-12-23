@@ -1,0 +1,15 @@
+{
+  "kind": "route",
+  "run_id": "route-course",
+  "model": "deepseek-flash",
+  "embedding": "text-embedding-v4",
+  "version": "caaa851bfac89f33498e0c8c4569582214a048b45c05dc49a173090889202b6a",
+  "source": "e3e9702059c486262f74c18d658c1c4ae32b9d7f8ecbc21ee5b29c234dd0f5f6",
+  "scorer": "b145280493773fd59441cf282abe72dd5e20ebf453ae1a69897e619d97276446",
+  "dataset": "c014f7ee47f527f2a34947a5a49e01c746e7ac29393b62d6acc00b2fca081bda",
+  "total": 80,
+  "temperature": 0,
+  "max_tokens": 3072,
+  "thinking": false,
+  "started": "2026-12-14T15:10:33+00:00"
+}

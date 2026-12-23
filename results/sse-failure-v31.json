@@ -1,0 +1,33 @@
+{
+  "scenario": "failure",
+  "channel": "python-sse-deadline",
+  "outcome": "failed",
+  "restored": true,
+  "trace": [
+    [
+      "understand",
+      "failed"
+    ],
+    [
+      "audit_request",
+      "skipped"
+    ],
+    [
+      "execute",
+      "skipped"
+    ],
+    [
+      "evidence",
+      "skipped"
+    ],
+    [
+      "verify",
+      "skipped"
+    ],
+    [
+      "publish",
+      "skipped"
+    ]
+  ],
+  "diagnostics": false
+}

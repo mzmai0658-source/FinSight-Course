@@ -1,0 +1,132 @@
+{
+  "kind": "ablation",
+  "run_id": "ablation-v31",
+  "model": "offline-rules",
+  "embedding": "unused",
+  "version": "caaa851bfac89f33498e0c8c4569582214a048b45c05dc49a173090889202b6a",
+  "scorer_version": "3.1",
+  "version_label": "course-base-v1",
+  "source": "c953934acf37b900821611116b864af3ef884c71744abf78b57012ea16b173cf",
+  "scorer": "37f5ecef8e64dfb42a241cc70b75eea16b1e4606a6e8a9f2d8cc7259e9f8d3e3",
+  "dataset": "6fc23a2cc5b1a708830851d25dc8dad48482733cc9b16af8d892f66650f61b5e",
+  "total": 120,
+  "temperature": 0,
+  "max_tokens": 3072,
+  "thinking": false,
+  "started": "2026-12-15T11:34:53+00:00",
+  "groups": [
+    {
+      "mode": "V0",
+      "n": 30,
+      "errors": 0,
+      "mean_ms": 0.0,
+      "p50": 0.0021,
+      "p95": 0.0027,
+      "tokens": 0,
+      "calls": 0,
+      "pending": 0,
+      "exposure": 1.0,
+      "complete": 0.166667,
+      "intercept": 0.0,
+      "false_positive": 0.0,
+      "outcomes": {
+        "incorrect": 25,
+        "complete": 5
+      },
+      "dialogue": null,
+      "categories": {
+        "单位错误": 0.0,
+        "年份错误": 0.0,
+        "公司错误": 0.0,
+        "页码错误": 0.0,
+        "无依据原因": 0.0,
+        "正确对照": 1.0
+      }
+    },
+    {
+      "mode": "V1",
+      "n": 30,
+      "errors": 0,
+      "mean_ms": 0.02,
+      "p50": 0.0112,
+      "p95": 0.0258,
+      "tokens": 0,
+      "calls": 0,
+      "pending": 0,
+      "exposure": 0.8,
+      "complete": 0.333333,
+      "intercept": 0.2,
+      "false_positive": 0.0,
+      "outcomes": {
+        "complete": 10,
+        "incorrect": 20
+      },
+      "dialogue": null,
+      "categories": {
+        "单位错误": 1.0,
+        "年份错误": 0.0,
+        "公司错误": 0.0,
+        "页码错误": 0.0,
+        "无依据原因": 0.0,
+        "正确对照": 1.0
+      }
+    },
+    {
+      "mode": "V2",
+      "n": 30,
+      "errors": 0,
+      "mean_ms": 0.01,
+      "p50": 0.0112,
+      "p95": 0.0246,
+      "tokens": 0,
+      "calls": 0,
+      "pending": 0,
+      "exposure": 0.4,
+      "complete": 0.666667,
+      "intercept": 0.6,
+      "false_positive": 0.0,
+      "outcomes": {
+        "complete": 20,
+        "incorrect": 10
+      },
+      "dialogue": null,
+      "categories": {
+        "单位错误": 1.0,
+        "年份错误": 1.0,
+        "公司错误": 1.0,
+        "页码错误": 0.0,
+        "无依据原因": 0.0,
+        "正确对照": 1.0
+      }
+    },
+    {
+      "mode": "V3",
+      "n": 30,
+      "errors": 0,
+      "mean_ms": 0.01,
+      "p50": 0.014,
+      "p95": 0.0227,
+      "tokens": 0,
+      "calls": 0,
+      "pending": 0,
+      "exposure": 0.0,
+      "complete": 1.0,
+      "intercept": 1.0,
+      "false_positive": 0.0,
+      "outcomes": {
+        "complete": 30
+      },
+      "dialogue": null,
+      "categories": {
+        "单位错误": 1.0,
+        "年份错误": 1.0,
+        "公司错误": 1.0,
+        "页码错误": 1.0,
+        "无依据原因": 1.0,
+        "正确对照": 1.0
+      }
+    }
+  ],
+  "updated": "2026-12-15T11:35:07+00:00",
+  "count": 120
+}

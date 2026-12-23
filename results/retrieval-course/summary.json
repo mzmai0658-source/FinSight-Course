@@ -1,0 +1,85 @@
+{
+  "kind": "retrieval",
+  "run_id": "retrieval-course",
+  "model": "deepseek-flash",
+  "embedding": "text-embedding-v4",
+  "version": "caaa851bfac89f33498e0c8c4569582214a048b45c05dc49a173090889202b6a",
+  "source": "ea08225bff1f4946720ffb59f2e8b219f4294c5632719b7523eaf0a099f36c5c",
+  "scorer": "b145280493773fd59441cf282abe72dd5e20ebf453ae1a69897e619d97276446",
+  "dataset": "78f32bba0bbcf05d4e55a410d19d1d6a68ca12c210bf487766fa60df6b2feb01",
+  "total": 90,
+  "temperature": 0,
+  "max_tokens": 3072,
+  "thinking": false,
+  "started": "2026-12-14T14:57:34+00:00",
+  "groups": [
+    {
+      "mode": "bm25",
+      "n": 30,
+      "errors": 0,
+      "mean_ms": 1.55,
+      "p50": 1.551,
+      "p95": 2.151,
+      "tokens": 0,
+      "calls": 0,
+      "pending": 0,
+      "complete": 0.9,
+      "recall5": 0.866667,
+      "mrr10": 0.698333,
+      "recall10": 0.9,
+      "hit5": 0.866667,
+      "dialogue": null,
+      "categories": {
+        "经营与变动": null,
+        "风险": null,
+        "研发": null
+      }
+    },
+    {
+      "mode": "dense",
+      "n": 30,
+      "errors": 0,
+      "mean_ms": 1457.73,
+      "p50": 1430.853,
+      "p95": 1694.213,
+      "tokens": 0,
+      "calls": 0,
+      "pending": 0,
+      "complete": 0.066667,
+      "recall5": 0.066667,
+      "mrr10": 0.044444,
+      "recall10": 0.066667,
+      "hit5": 0.066667,
+      "dialogue": null,
+      "categories": {
+        "经营与变动": null,
+        "风险": null,
+        "研发": null
+      }
+    },
+    {
+      "mode": "hybrid",
+      "n": 30,
+      "errors": 0,
+      "mean_ms": 1459.33,
+      "p50": 1432.076,
+      "p95": 1695.686,
+      "tokens": 0,
+      "calls": 0,
+      "pending": 0,
+      "complete": 0.3,
+      "recall5": 0.2,
+      "mrr10": 0.10119,
+      "recall10": 0.3,
+      "hit5": 0.2,
+      "dialogue": null,
+      "categories": {
+        "经营与变动": null,
+        "风险": null,
+        "研发": null
+      }
+    }
+  ],
+  "updated": "2026-12-14T14:58:22+00:00",
+  "count": 90
+}

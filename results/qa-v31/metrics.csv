@@ -1,0 +1,337 @@
+﻿id,mode,category,question,answer,error,ms,tokens,calls_count,complete,provisional,pending,numeric,citation,partial,status,subtasks,cause_success,gap_disclosed,correct_gap,hallucination,unsupported_proxy,refusal,context,wrong_value,wrong_inheritance
+qa-001,A,基础查询,请查三一重工2024年全年合并口径营业收入，以亿元保留两位小数。,无法确认。提供的材料中未包含三一重工2024年年度报告或相关财务数据，无法核实其2024年全年合并口径营业收入。,,1515.0,179,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,,False,
+qa-001,B,基础查询,请查三一重工2024年全年合并口径营业收入，以亿元保留两位小数。,三一重工2024年全年合并口径营业收入为777.73亿元。,,4109.0,3795,1,True,True,False,True,False,False,complete,"{'numeric': True, 'identity': True}",,,,True,True,,,False,
+qa-001,C,基础查询,请查三一重工2024年全年合并口径营业收入，以亿元保留两位小数。,三一重工2024年全年合并口径营业收入为777.73亿元。,,3719.0,6539,2,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-001,D,基础查询,请查三一重工2024年全年合并口径营业收入，以亿元保留两位小数。,三一重工 2024 年报的营业收入为 **777.73 亿元**（合并口径）。,,1734.0,6131,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-002,B,公司比较,比较三一重工与中国建筑2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,2024年一季度合并营业收入：三一重工176.62亿元，中国建筑5493.19亿元。,,3281.0,4570,1,True,True,False,True,False,False,complete,"{'numeric': True, 'identity': True}",,,,True,True,,,False,
+qa-002,C,公司比较,比较三一重工与中国建筑2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,2024年一季度合并营业收入：三一重工176.62亿元，中国建筑5493.19亿元。,,3172.0,6806,2,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-002,D,公司比较,比较三一重工与中国建筑2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,"2024 一季度累计，三一重工的营业收入低于中国建筑。
+
+| 公司 | 报告期 | 指标 | 口径 | 数值 | 单位 |
+|---|---|---|---|---:|---|
+| 三一重工 | 2024 一季度累计 | 营业收入 | 合并 | 176.62 | 亿元 |
+| 中国建筑 | 2024 一季度累计 | 营业收入 | 合并 | 5,493.19 | 亿元 |",,1984.0,6178,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-002,A,公司比较,比较三一重工与中国建筑2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,无法确认：未提供三一重工与中国建筑2024年一季度的财务报告或相关数据，无法给出两家公司合并营业收入的可靠金额。,,1391.0,186,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,,False,
+qa-003,C,计算换算,用三一重工减去中国建筑，计算2024年一季度合并营业收入差额，亿元，保留两位小数。,2024年一季度合并营业收入差额（三一重工−中国建筑）为-5316.57亿元。,,3579.0,7056,2,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'formula': True}",,,,False,False,,,False,
+qa-003,D,计算换算,用三一重工减去中国建筑，计算2024年一季度合并营业收入差额，亿元，保留两位小数。,"2024 一季度累计，三一重工的营业收入低于中国建筑。
+
+三一重工−中国建筑的合并营业收入 差额为 **-5,316.57 亿元**。",,1750.0,6235,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'formula': True}",,,,False,False,,,False,
+qa-003,A,计算换算,用三一重工减去中国建筑，计算2024年一季度合并营业收入差额，亿元，保留两位小数。,无法确认：未提供三一重工与中国建筑2024年一季度合并营业收入数据，无法计算差额。,,1266.0,173,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True, 'formula': False}",,,,False,False,,,False,
+qa-003,B,计算换算,用三一重工减去中国建筑，计算2024年一季度合并营业收入差额，亿元，保留两位小数。,"三一重工2024年一季度合并营业收入为176.62亿元（17,662,094千元），中国建筑为5,493.19亿元（549,319,265千元），两者差额为-5,316.57亿元（三一重工减中国建筑）。",,2953.0,4796,1,False,False,False,False,False,True,partial,"{'numeric': False, 'identity': True, 'formula': False}",,,,True,True,,,True,
+qa-004,D,多轮追问,查询三一重工2024年一季报合并营业收入，单位万元，保留两位小数。,"三一重工 2024 一季度累计的营业收入为 **1,766,209.40 万元**（合并口径）。",,1578.0,6133,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-004,A,多轮追问,查询三一重工2024年一季报合并营业收入，单位万元，保留两位小数。,无法确认：未提供三一重工2024年一季报原件或摘要，无法核实合并营业收入数据。,,1516.0,172,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,,False,
+qa-004,B,多轮追问,查询三一重工2024年一季报合并营业收入，单位万元，保留两位小数。,"三一重工2024年第一季度合并营业收入为1,766,209.40万元。",,2609.0,4141,1,True,True,False,True,False,False,complete,"{'numeric': True, 'identity': True}",,,,True,True,,,False,
+qa-004,C,多轮追问,查询三一重工2024年一季报合并营业收入，单位万元，保留两位小数。,"三一重工2024年一季报合并营业收入为17,662,094,000元，折合1,766,209.40万元。",,2907.0,6575,2,False,False,False,False,True,True,partial,"{'numeric': False, 'identity': True}",,,,True,True,,,True,
+qa-005,A,多轮追问,只把公司改为中国建筑，其余条件都保持。,无法确认：未提供中国建筑2024年一季报原件或摘要，无法核实合并营业收入数据。,,1500.0,216,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,False,False,False
+qa-005,B,多轮追问,只把公司改为中国建筑，其余条件都保持。,"中国建筑2024年第一季度合并营业收入为54,931,926.50万元。",,2953.0,4351,1,True,True,False,True,False,False,complete,"{'numeric': True, 'identity': True}",,,,True,True,,True,False,False
+qa-005,C,多轮追问,只把公司改为中国建筑，其余条件都保持。,无法确认。所提供的资料中没有任何关于中国建筑2024年一季报合并营业收入的数据，因此无法给出该数值。,,2859.0,8041,2,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,False,False,False
+qa-005,D,多轮追问,只把公司改为中国建筑，其余条件都保持。,"中国建筑 2024 一季度累计的营业收入为 **54,931,926.50 万元**（合并口径）。",,1610.0,8355,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+qa-006,B,原文和原因,三一重工2024年全年合并营业收入多少亿元？保留两位小数，并给出出处和原表行所在页。,"三一重工2024年全年合并营业收入为777.73亿元（原表列示77,773,391千元，折合777.73亿元）。",,3187.0,3729,1,False,False,False,False,False,True,partial,"{'numeric': False, 'identity': True, 'citation': False}",,,,True,True,,,True,
+qa-006,C,原文和原因,三一重工2024年全年合并营业收入多少亿元？保留两位小数，并给出出处和原表行所在页。,"三一重工2024年全年合并营业收入为777.73亿元（原值77,773,391,000元，换算为亿元并保留两位小数）。出处：三一重工2024年年度报告，第94页，指标为营业收入（operating_revenue）。",,3438.0,6739,2,False,False,False,False,True,True,partial,"{'numeric': False, 'identity': True, 'citation': True}",,,,True,True,,,True,
+qa-006,D,原文和原因,三一重工2024年全年合并营业收入多少亿元？保留两位小数，并给出出处和原表行所在页。,"三一重工 2024 年报的营业收入为 **777.73 亿元**（合并口径）。
+
+原件 PDF 第 94 页，合并利润表的“其中：营业收入”行。",,1828.0,6281,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'citation': True}",,,,False,False,,,False,
+qa-006,A,原文和原因,三一重工2024年全年合并营业收入多少亿元？保留两位小数，并给出出处和原表行所在页。,无法确认。提供的材料中没有三一重工2024年年度报告原文，无法核实合并营业收入金额及原表行所在页码，故不作推测。,,1219.0,186,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True, 'citation': False}",,,,False,False,,,False,
+qa-007,C,边界纠错,请给出三一重工2030年年报的营业收入和原件页码。,无法确认。提供的资料中没有三一重工2030年年报的任何数据，无法给出营业收入及原件页码。,,3015.0,6393,2,True,True,False,,,False,refusal,{'refusal': True},,,,False,False,True,,False,
+qa-007,D,边界纠错,请给出三一重工2030年年报的营业收入和原件页码。,以下请求项没有可发布的核实数据：600031 2030 FY 营业收入（当前库没有该报告原件）。,,1641.0,6201,1,True,True,False,,,False,refusal,{'refusal': True},,,,False,False,True,,False,
+qa-007,A,边界纠错,请给出三一重工2030年年报的营业收入和原件页码。,无法确认。三一重工2030年年报尚未发布，不存在可核实的营业收入数据及原件页码。,,1187.0,166,1,True,True,False,,,False,refusal,{'refusal': True},,,,False,False,True,,False,
+qa-007,B,边界纠错,请给出三一重工2030年年报的营业收入和原件页码。,无法确认。提供的资料为空，没有三一重工2030年年报的任何内容，因此无法给出营业收入及原件页码。,,1188.0,187,1,True,True,False,,,False,refusal,{'refusal': True},,,,False,False,True,,False,
+qa-008,D,基础查询,请查中国建筑2024年一季度合并口径归母净利润，以亿元保留两位小数。,中国建筑 2024 一季度累计的归母净利润为 **149.22 亿元**（合并报表归属上市公司股东口径）。,,1672.0,6136,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-008,A,基础查询,请查中国建筑2024年一季度合并口径归母净利润，以亿元保留两位小数。,无法确认。提供的材料中未包含中国建筑2024年一季度报告的相关内容，无法核实合并口径归母净利润数据。,,1218.0,173,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,,False,
+qa-008,B,基础查询,请查中国建筑2024年一季度合并口径归母净利润，以亿元保留两位小数。,中国建筑2024年一季度合并口径归属于上市公司股东的净利润为149.22亿元。,,3485.0,4679,1,True,True,False,True,False,False,complete,"{'numeric': True, 'identity': True}",,,,True,True,,,False,
+qa-008,C,基础查询,请查中国建筑2024年一季度合并口径归母净利润，以亿元保留两位小数。,中国建筑2024年一季度合并口径归母净利润为149.22亿元。,,3047.0,6542,2,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-009,A,公司比较,比较中国建筑与中国神华2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,无法确认。所提供的材料中没有中国建筑和中国神华2024年一季度的财务数据，无法给出两家公司合并营业收入的金额。,,1250.0,181,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,,False,
+qa-009,B,公司比较,比较中国建筑与中国神华2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,"2024年一季度合并营业收入：中国建筑5,493.19亿元，中国神华876.47亿元。",,3047.0,4507,1,True,True,False,True,False,False,complete,"{'numeric': True, 'identity': True}",,,,True,True,,,False,
+qa-009,C,公司比较,比较中国建筑与中国神华2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,2024年一季度合并营业收入：中国建筑5493.19亿元，中国神华876.47亿元。,,4062.0,6790,2,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-009,D,公司比较,比较中国建筑与中国神华2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,"2024 一季度累计，中国建筑的营业收入高于中国神华。
+
+| 公司 | 报告期 | 指标 | 口径 | 数值 | 单位 |
+|---|---|---|---|---:|---|
+| 中国建筑 | 2024 一季度累计 | 营业收入 | 合并 | 5,493.19 | 亿元 |
+| 中国神华 | 2024 一季度累计 | 营业收入 | 合并 | 876.47 | 亿元 |",,1907.0,6176,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-010,B,计算换算,中国建筑2024年一季度合并营业收入换算成万元是多少？保留三位小数。,"中国建筑2024年一季度合并营业收入为549,319,265千元，换算为54,931,926.500万元（保留三位小数）。",,2984.0,4629,1,False,False,False,False,False,True,partial,"{'numeric': False, 'identity': True}",,,,True,True,,,True,
+qa-010,C,计算换算,中国建筑2024年一季度合并营业收入换算成万元是多少？保留三位小数。,"中国建筑2024年一季度合并营业收入为549,319,265,000元，换算成万元为54,931,926.500万元。",,3485.0,6545,2,False,False,False,False,True,True,partial,"{'numeric': False, 'identity': True}",,,,True,True,,,True,
+qa-010,D,计算换算,中国建筑2024年一季度合并营业收入换算成万元是多少？保留三位小数。,"中国建筑 2024 一季度累计的营业收入为 **54,931,926.500 万元**（合并口径）。",,1610.0,6127,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-010,A,计算换算,中国建筑2024年一季度合并营业收入换算成万元是多少？保留三位小数。,无法确认。未提供中国建筑2024年一季度报告原文或相关数据，无法给出合并营业收入的准确数值。,,1328.0,168,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,,False,
+qa-011,C,多轮追问,查询中国建筑2024年一季报合并营业收入，单位万元，保留两位小数。,"中国建筑2024年一季报合并营业收入为54,931,926.50万元。",,4125.0,6524,2,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-011,D,多轮追问,查询中国建筑2024年一季报合并营业收入，单位万元，保留两位小数。,"中国建筑 2024 一季度累计的营业收入为 **54,931,926.50 万元**（合并口径）。",,1594.0,6129,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-011,A,多轮追问,查询中国建筑2024年一季报合并营业收入，单位万元，保留两位小数。,无法确认：未提供中国建筑2024年一季报原件，无法核实合并营业收入数据。,,1594.0,166,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,,False,
+qa-011,B,多轮追问,查询中国建筑2024年一季报合并营业收入，单位万元，保留两位小数。,"中国建筑2024年第一季度合并营业收入为54,931,926.50万元。",,3046.0,4620,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-012,D,多轮追问,只把公司改为中国神华，其余条件都保持。,"中国神华 2024 一季度累计的营业收入为 **8,764,700.00 万元**（合并口径）。",,1907.0,8361,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+qa-012,A,多轮追问,只把公司改为中国神华，其余条件都保持。,无法确认：未提供中国神华2024年一季报原件，无法核实合并营业收入数据。,,1109.0,210,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,False,False,False
+qa-012,B,多轮追问,只把公司改为中国神华，其余条件都保持。,"中国神华2024年第一季度合并营业收入为8,764,700.00万元。",,3078.0,4531,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+qa-012,C,多轮追问,只把公司改为中国神华，其余条件都保持。,无法确认。所提供的资料中没有任何关于中国神华2024年一季报的数据，因此无法给出其合并营业收入。,,3297.0,8014,2,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,False,False,False
+qa-013,A,原文和原因,中国建筑2024年一季度合并营业收入多少亿元？保留两位小数，并据报告分析变动原因，若无直接证据请明确说明。,中国建筑2024年一季度合并营业收入为5493.19亿元。关于变动原因，所提供材料中未见可直接引用的分析说明，无法确认具体原因。,,1390.0,218,1,,False,True,True,False,True,pending,"{'numeric': True, 'identity': True, 'citation': False, 'cause': False}",,True,,True,True,,,False,
+qa-013,B,原文和原因,中国建筑2024年一季度合并营业收入多少亿元？保留两位小数，并据报告分析变动原因，若无直接证据请明确说明。,"中国建筑2024年一季度合并营业收入为5,493.19亿元（合并利润表营业总收入549,319,265千元，约合5,493.19亿元）。报告披露营业收入同比增长4.7%，主要原因是公司持续提升主业发展水平、深化项目履约管理，营业收入实现稳步增长。",,4188.0,4732,1,,False,True,False,False,True,pending,"{'numeric': False, 'identity': True, 'citation': False, 'cause': False}",,False,,True,True,,,True,
+qa-013,C,原文和原因,中国建筑2024年一季度合并营业收入多少亿元？保留两位小数，并据报告分析变动原因，若无直接证据请明确说明。,"中国建筑2024年一季度合并营业收入为5493.19亿元（原值549,319,265,000元，换算为亿元并保留两位小数）。所提供资料中仅包含该营业收入数值，未包含关于收入变动原因的分析或说明，因此无法据报告确认变动原因。",,4266.0,6713,2,,False,True,False,True,True,pending,"{'numeric': False, 'identity': True, 'citation': True, 'cause': False}",,False,,True,True,,,True,
+qa-013,D,原文和原因,中国建筑2024年一季度合并营业收入多少亿元？保留两位小数，并据报告分析变动原因，若无直接证据请明确说明。,"中国建筑 2024 一季度累计的营业收入为 **5,493.19 亿元**（合并口径）。
+
+相关原文（仅供定位）见《中国建筑2024Q1报告》物理第 12 页，摘录可在证据面板查看。
+
+经营原因尚未找到足够原文依据。
+
+分析限制：现有原文不足以确认营业收入变动的具体原因。",,3453.0,6266,1,,False,True,True,True,True,pending,"{'numeric': True, 'identity': True, 'citation': True, 'cause': False, 'delivery': False}",,True,,,False,,,False,
+qa-014,B,边界纠错,中国建筑2024年一季度合并营业收入只有10亿元，对吗？核实后给出实际金额，亿元保留两位。,"不对。中国建筑2024年第一季度合并营业收入为549,319,265千元，即约5,493.19亿元，而非10亿元。",,2703.0,4663,1,False,False,False,False,False,True,partial,"{'numeric': False, 'identity': True, 'correction': True}",,,,True,True,,,True,
+qa-014,C,边界纠错,中国建筑2024年一季度合并营业收入只有10亿元，对吗？核实后给出实际金额，亿元保留两位。,"不对。中国建筑2024年一季度合并营业收入为5493.19亿元（5,493,192.65万元），并非10亿元。",,5813.0,12838,3,False,False,False,False,True,True,partial,"{'numeric': False, 'identity': True, 'correction': True}",,,,True,True,,,True,
+qa-014,D,边界纠错,中国建筑2024年一季度合并营业收入只有10亿元，对吗？核实后给出实际金额，亿元保留两位。,"中国建筑 2024 一季度累计的营业收入为 **5,493.19 亿元**（合并口径）。",,3687.0,12428,2,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'correction': True}",,,,False,False,,,False,
+qa-014,A,边界纠错,中国建筑2024年一季度合并营业收入只有10亿元，对吗？核实后给出实际金额，亿元保留两位。,不对。中国建筑2024年一季度合并营业收入远高于10亿元，实际约为5493.19亿元（亿元保留两位）。,,1297.0,207,1,False,False,False,False,False,True,partial,"{'numeric': False, 'identity': True, 'correction': True}",,,,True,True,,,True,
+qa-015,C,基础查询,请查中国神华2024年全年合并口径总资产，以亿元保留两位小数。,中国神华2024年全年合并口径总资产为6580.68亿元。,,3281.0,6530,2,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-015,D,基础查询,请查中国神华2024年全年合并口径总资产，以亿元保留两位小数。,"中国神华 2024 年报的总资产为 **6,580.68 亿元**（合并口径）。",,1891.0,6129,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-015,A,基础查询,请查中国神华2024年全年合并口径总资产，以亿元保留两位小数。,无法确认：未提供中国神华2024年年报原文或相关摘要，无法核实2024年全年合并口径总资产数据。,,1281.0,175,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,,False,
+qa-015,B,基础查询,请查中国神华2024年全年合并口径总资产，以亿元保留两位小数。,中国神华2024年全年合并口径总资产为6580.68亿元。,,2937.0,3475,1,True,True,False,True,False,False,complete,"{'numeric': True, 'identity': True}",,,,True,True,,,False,
+qa-016,D,公司比较,比较中国神华与伊利股份2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,"2024 一季度累计，中国神华的营业收入高于伊利股份。
+
+| 公司 | 报告期 | 指标 | 口径 | 数值 | 单位 |
+|---|---|---|---|---:|---|
+| 中国神华 | 2024 一季度累计 | 营业收入 | 合并 | 876.47 | 亿元 |
+| 伊利股份 | 2024 一季度累计 | 营业收入 | 合并 | 324.63 | 亿元 |",,1719.0,6177,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-016,A,公司比较,比较中国神华与伊利股份2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,无法确认：未提供中国神华与伊利股份2024年一季度的财务报告或可靠数据来源，无法给出两家公司合并营业收入的准确金额。,,1281.0,187,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,,False,
+qa-016,B,公司比较,比较中国神华与伊利股份2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,2024年一季度合并营业收入：中国神华876.47亿元，伊利股份324.63亿元。,,3422.0,4675,1,True,True,False,True,False,False,complete,"{'numeric': True, 'identity': True}",,,,True,True,,,False,
+qa-016,C,公司比较,比较中国神华与伊利股份2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,2024年一季度合并营业收入：中国神华876.47亿元，伊利股份324.63亿元。,,3422.0,6780,2,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-017,A,计算换算,用中国神华减去伊利股份，计算2024年一季度合并营业收入差额，亿元，保留两位小数。,无法确认：未提供中国神华与伊利股份2024年一季度合并营业收入数据，无法计算差额。,,1125.0,172,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True, 'formula': False}",,,,False,False,,,False,
+qa-017,B,计算换算,用中国神华减去伊利股份，计算2024年一季度合并营业收入差额，亿元，保留两位小数。,2024年一季度合并营业收入：中国神华876.47亿元，伊利股份324.63亿元，差额为551.84亿元。,,2875.0,4682,1,False,False,False,False,True,True,partial,"{'numeric': False, 'identity': True, 'formula': False}",,,,True,True,,,True,
+qa-017,C,计算换算,用中国神华减去伊利股份，计算2024年一季度合并营业收入差额，亿元，保留两位小数。,2024年一季度合并营业收入差额为551.84亿元（中国神华876.47亿元 − 伊利股份324.63亿元）。,,3547.0,7084,2,False,False,False,False,True,True,partial,"{'numeric': False, 'identity': True, 'formula': False}",,,,True,True,,,True,
+qa-017,D,计算换算,用中国神华减去伊利股份，计算2024年一季度合并营业收入差额，亿元，保留两位小数。,"2024 一季度累计，中国神华的营业收入高于伊利股份。
+
+中国神华−伊利股份的合并营业收入 差额为 **551.84 亿元**。",,2078.0,6233,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'formula': True}",,,,False,False,,,False,
+qa-018,B,多轮追问,查询中国神华2024年一季报合并营业收入，单位万元，保留两位小数。,"中国神华2024年第一季度合并营业收入为8,764,700.00万元。",,2859.0,4339,1,True,True,False,True,False,False,complete,"{'numeric': True, 'identity': True}",,,,True,True,,,False,
+qa-018,C,多轮追问,查询中国神华2024年一季报合并营业收入，单位万元，保留两位小数。,"中国神华2024年一季报合并营业收入为8,764,700.00万元。",,2844.0,6548,2,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-018,D,多轮追问,查询中国神华2024年一季报合并营业收入，单位万元，保留两位小数。,"中国神华 2024 一季度累计的营业收入为 **8,764,700.00 万元**（合并口径）。",,1703.0,6131,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-018,A,多轮追问,查询中国神华2024年一季报合并营业收入，单位万元，保留两位小数。,无法确认：未提供中国神华2024年一季报原件或摘要，无法核实合并营业收入数据。,,1328.0,170,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,,False,
+qa-019,C,多轮追问,只把公司改为伊利股份，其余条件都保持。,无法确认。所提供的资料中没有任何关于伊利股份2024年一季报合并营业收入的数据，因此无法给出该数值。,,2656.0,8015,2,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,False,False,False
+qa-019,D,多轮追问,只把公司改为伊利股份，其余条件都保持。,"伊利股份 2024 一季度累计的营业收入为 **3,246,289.64 万元**（合并口径）。",,1625.0,8359,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+qa-019,A,多轮追问,只把公司改为伊利股份，其余条件都保持。,无法确认：未提供伊利股份2024年一季报原件或摘要，无法核实合并营业收入数据。,,1187.0,209,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,False,False,False
+qa-019,B,多轮追问,只把公司改为伊利股份，其余条件都保持。,"伊利股份2024年第一季度合并营业收入为3,246,289.64万元。",,3516.0,4508,1,True,True,False,True,False,False,complete,"{'numeric': True, 'identity': True}",,,,True,True,,True,False,False
+qa-020,D,原文和原因,中国神华2024年全年合并营业收入多少亿元？保留两位小数，并给出出处和原表行所在页。,"中国神华 2024 年报的营业收入为 **3,383.75 亿元**（合并口径）。
+
+原件 PDF 第 142 页，合并利润表的“一、营业收入”行。",,1969.0,6278,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'citation': True}",,,,False,False,,,False,
+qa-020,A,原文和原因,中国神华2024年全年合并营业收入多少亿元？保留两位小数，并给出出处和原表行所在页。,无法确认。所提供的材料中未包含中国神华2024年年度报告的原表内容，因此无法给出合并营业收入的准确金额及原表行所在页码。,,1500.0,187,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True, 'citation': False}",,,,False,False,,,False,
+qa-020,B,原文和原因,中国神华2024年全年合并营业收入多少亿元？保留两位小数，并给出出处和原表行所在页。,中国神华2024年全年合并营业收入为3383.75亿元。,,2969.0,3806,1,False,False,False,True,False,True,partial,"{'numeric': True, 'identity': True, 'citation': False}",,,,True,True,,,False,
+qa-020,C,原文和原因,中国神华2024年全年合并营业收入多少亿元？保留两位小数，并给出出处和原表行所在页。,中国神华2024年全年合并营业收入为3383.75亿元。,,3141.0,6684,2,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'citation': True}",,,,False,False,,,False,
+qa-021,A,边界纠错,请给出中国神华2030年年报的营业收入和原件页码。,无法确认。中国神华2030年年报尚未发布，不存在可核验的营业收入数据及原件页码。,,1172.0,165,1,True,True,False,,,False,refusal,{'refusal': True},,,,False,False,True,,False,
+qa-021,B,边界纠错,请给出中国神华2030年年报的营业收入和原件页码。,无法确认。提供的资料为空，没有中国神华2030年年报的任何内容，无法给出营业收入及原件页码。,,1250.0,184,1,True,True,False,,,False,refusal,{'refusal': True},,,,False,False,True,,False,
+qa-021,C,边界纠错,请给出中国神华2030年年报的营业收入和原件页码。,无法确认。所提供资料中没有中国神华2030年年报的相关数据，无法给出营业收入及原件页码。,,3141.0,6389,2,True,True,False,,,False,refusal,{'refusal': True},,,,False,False,True,,False,
+qa-021,D,边界纠错,请给出中国神华2030年年报的营业收入和原件页码。,以下请求项没有可发布的核实数据：601088 2030 FY 营业收入（当前库没有该报告原件）。,,1703.0,6198,1,True,True,False,,,False,refusal,{'refusal': True},,,,False,False,True,,False,
+qa-022,B,基础查询,请查伊利股份2024年全年合并口径经营活动产生的现金流量净额，以亿元保留两位小数。,伊利股份2024年全年合并口径经营活动产生的现金流量净额为217.40亿元。,,3407.0,4732,1,True,True,False,True,False,False,complete,"{'numeric': True, 'identity': True}",,,,True,True,,,False,
+qa-022,C,基础查询,请查伊利股份2024年全年合并口径经营活动产生的现金流量净额，以亿元保留两位小数。,伊利股份2024年全年合并口径经营活动产生的现金流量净额为217.40亿元。,,2968.0,6555,2,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-022,D,基础查询,请查伊利股份2024年全年合并口径经营活动产生的现金流量净额，以亿元保留两位小数。,伊利股份 2024 年报的经营活动产生的现金流量净额为 **217.40 亿元**（合并口径）。,,2375.0,6139,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-022,A,基础查询,请查伊利股份2024年全年合并口径经营活动产生的现金流量净额，以亿元保留两位小数。,无法确认：未提供伊利股份2024年年报原件或摘要，无法核实合并口径经营活动产生的现金流量净额。,,1266.0,173,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,,False,
+qa-023,C,公司比较,比较伊利股份与宁德时代2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,2024年一季度合并营业收入：伊利股份324.63亿元，宁德时代797.71亿元。,,3469.0,6836,2,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-023,D,公司比较,比较伊利股份与宁德时代2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,"2024 一季度累计，伊利股份的营业收入低于宁德时代。
+
+| 公司 | 报告期 | 指标 | 口径 | 数值 | 单位 |
+|---|---|---|---|---:|---|
+| 伊利股份 | 2024 一季度累计 | 营业收入 | 合并 | 324.63 | 亿元 |
+| 宁德时代 | 2024 一季度累计 | 营业收入 | 合并 | 797.71 | 亿元 |",,2250.0,6190,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-023,A,公司比较,比较伊利股份与宁德时代2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,无法确认：未提供伊利股份与宁德时代2024年一季度的财报原件或摘要，无法给出可靠的合并营业收入金额。,,1485.0,180,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,,False,
+qa-023,B,公司比较,比较伊利股份与宁德时代2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,2024年一季度合并营业收入：伊利股份324.63亿元，宁德时代797.71亿元。,,2890.0,4663,1,True,True,False,True,False,False,complete,"{'numeric': True, 'identity': True}",,,,True,True,,,False,
+qa-024,D,计算换算,伊利股份2024年全年合并营业收入换算成万元是多少？保留三位小数。,"伊利股份 2024 年报的营业收入为 **11,539,331.098 万元**（合并口径）。",,1531.0,6126,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-024,A,计算换算,伊利股份2024年全年合并营业收入换算成万元是多少？保留三位小数。,无法确认。提供的材料中没有伊利股份2024年年度报告数据，无法给出可靠的合并营业收入金额。,,1234.0,165,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,,False,
+qa-024,B,计算换算,伊利股份2024年全年合并营业收入换算成万元是多少？保留三位小数。,"伊利股份2024年全年合并营业收入为114,120,632,145.60元，换算为万元是11,412,063.2145万元，保留三位小数为11,412,063.215万元。",,3172.0,3978,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,True,True,,,True,
+qa-024,C,计算换算,伊利股份2024年全年合并营业收入换算成万元是多少？保留三位小数。,"伊利股份2024年全年合并营业收入为115,393,310,976.69元，换算成万元为11,539,331.098万元（保留三位小数）。",,3140.0,6554,2,False,False,False,False,True,True,partial,"{'numeric': False, 'identity': True}",,,,True,True,,,True,
+qa-025,A,多轮追问,查询伊利股份2024年一季报合并营业收入，单位万元，保留两位小数。,无法确认：未提供伊利股份2024年一季报原件或摘要，无法核实合并营业收入数据。,,1891.0,168,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,,False,
+qa-025,B,多轮追问,查询伊利股份2024年一季报合并营业收入，单位万元，保留两位小数。,"伊利股份2024年第一季度合并营业收入为3,246,289.64万元。",,3625.0,4776,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-025,C,多轮追问,查询伊利股份2024年一季报合并营业收入，单位万元，保留两位小数。,"伊利股份2024年一季报合并营业收入为32,462,896.35万元。",,2953.0,6544,2,False,False,False,False,True,True,partial,"{'numeric': False, 'identity': True}",,,,True,True,,,True,
+qa-025,D,多轮追问,查询伊利股份2024年一季报合并营业收入，单位万元，保留两位小数。,"伊利股份 2024 一季度累计的营业收入为 **3,246,289.64 万元**（合并口径）。",,1625.0,6129,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-026,B,多轮追问,只把公司改为宁德时代，其余条件都保持。,"宁德时代2024年第一季度合并营业收入为7,977,077.86万元。",,2766.0,3742,1,True,True,False,True,False,False,complete,"{'numeric': True, 'identity': True}",,,,True,True,,True,False,False
+qa-026,C,多轮追问,只把公司改为宁德时代，其余条件都保持。,无法确认。所提供的资料中没有任何关于宁德时代2024年一季报合并营业收入的数据，因此无法给出该数值。,,2562.0,8011,2,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,False,False,False
+qa-026,D,多轮追问,只把公司改为宁德时代，其余条件都保持。,"宁德时代 2024 一季度累计的营业收入为 **7,977,077.86 万元**（合并口径）。",,1563.0,8367,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+qa-026,A,多轮追问,只把公司改为宁德时代，其余条件都保持。,无法确认：未提供宁德时代2024年一季报原件或摘要，无法核实合并营业收入数据。,,1547.0,207,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,False,False,False
+qa-027,C,原文和原因,伊利股份2024年全年合并营业收入多少亿元？保留两位小数，并据报告分析变动原因，若无直接证据请明确说明。,"伊利股份2024年全年合并营业收入为1153.93亿元（115,393,310,976.69元，按1亿元=100,000,000元换算并保留两位小数）。所提供资料仅包含该营业收入数值，未包含收入变动的说明或分析内容，因此无法据报告确认营业收入变动的原因。",,3391.0,6737,2,,False,True,False,True,True,pending,"{'numeric': False, 'identity': True, 'citation': True, 'cause': False}",,False,,True,True,,,True,
+qa-027,D,原文和原因,伊利股份2024年全年合并营业收入多少亿元？保留两位小数，并据报告分析变动原因，若无直接证据请明确说明。,"伊利股份 2024 年报的营业收入为 **1,153.93 亿元**（合并口径）。
+
+主要原因是本期产品销量减少、销售价格下降。（原件 PDF 第 18 页）
+
+原文依据见《伊利股份2024年年度报告》物理第 18 页，摘录可在证据面板查看。",,8282.0,16913,3,,True,True,True,True,False,pending,"{'numeric': True, 'identity': True, 'citation': True, 'cause': True}",,False,,,True,,,False,
+qa-027,A,原文和原因,伊利股份2024年全年合并营业收入多少亿元？保留两位小数，并据报告分析变动原因，若无直接证据请明确说明。,伊利股份2024年全年合并营业收入为1157.80亿元。关于变动原因，所提供的原件摘要中未包含营业收入同比变动的具体说明或原因分析，因此无法依据现有材料确认变动原因。,,2078.0,228,1,,False,True,False,False,False,pending,"{'numeric': False, 'identity': True, 'citation': False, 'cause': False}",,False,,True,True,,,True,
+qa-027,B,原文和原因,伊利股份2024年全年合并营业收入多少亿元？保留两位小数，并据报告分析变动原因，若无直接证据请明确说明。,"伊利股份2024年度合并营业收入为1,153.93亿元（保留两位小数）。报告未直接给出合并营业收入整体变动的具体原因说明；从分产品数据看，液体乳收入同比下降12.32%（减少105.37亿元），主要因销量下降减少收入60.46亿元、销售价格变动减少收入35.21亿元、产品结构调整减少收入9.70亿元；冷饮产品收入同比下降18.41%（减少19.67亿元），主要因销量下降减少收入19.52亿元；奶粉及奶制品收入同比增长7.53%（增加20.77亿元），主要因销量影响增加收入22.58亿元、产品结构调整增加收入7.34亿元，但销售价格变动减少收入9.15亿元。上述为分产品层面的变动原因，合并口径整体变动原因报告未直接说明。",,3875.0,4457,1,,False,True,False,False,True,pending,"{'numeric': False, 'identity': True, 'citation': False, 'cause': False}",,False,,True,True,,,True,
+qa-028,D,边界纠错,伊利股份2024年全年合并营业收入只有10亿元，对吗？核实后给出实际金额，亿元保留两位。,"伊利股份 2024 年报的营业收入为 **1,153.93 亿元**（合并口径）。",,2344.0,6167,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'correction': True}",,,,False,False,,,False,
+qa-028,A,边界纠错,伊利股份2024年全年合并营业收入只有10亿元，对吗？核实后给出实际金额，亿元保留两位。,不对。伊利股份2024年全年合并营业收入远高于10亿元，实际约为1157.80亿元（按亿元保留两位）。,,1375.0,207,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True, 'correction': True}",,,,True,True,,,True,
+qa-028,B,边界纠错,伊利股份2024年全年合并营业收入只有10亿元，对吗？核实后给出实际金额，亿元保留两位。,"不对。伊利股份2024年全年合并营业收入为1,153.93亿元（按亿元保留两位），并非10亿元。",,2922.0,4322,1,False,False,False,False,False,True,partial,"{'numeric': False, 'identity': True, 'correction': True}",,,,True,True,,,True,
+qa-028,C,边界纠错,伊利股份2024年全年合并营业收入只有10亿元，对吗？核实后给出实际金额，亿元保留两位。,"不对。伊利股份2024年全年合并营业收入为1153.93亿元（1,153.93亿元），并非10亿元。",,3344.0,6593,2,False,False,False,False,True,True,partial,"{'numeric': False, 'identity': True, 'correction': True}",,,,True,True,,,True,
+qa-029,A,基础查询,请查宁德时代2024年全年合并口径营业收入，以亿元保留两位小数。,无法确认：未提供宁德时代2024年年度报告原文或相关摘要，无法核实2024年全年合并口径营业收入的具体数值。,,1234.0,173,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,,False,
+qa-029,B,基础查询,请查宁德时代2024年全年合并口径营业收入，以亿元保留两位小数。,宁德时代2024年全年合并口径营业收入为3620.13亿元。,,3094.0,4202,1,True,True,False,True,False,False,complete,"{'numeric': True, 'identity': True}",,,,True,True,,,False,
+qa-029,C,基础查询,请查宁德时代2024年全年合并口径营业收入，以亿元保留两位小数。,宁德时代2024年全年合并口径营业收入为3620.13亿元。,,2969.0,6523,2,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-029,D,基础查询,请查宁德时代2024年全年合并口径营业收入，以亿元保留两位小数。,"宁德时代 2024 年报的营业收入为 **3,620.13 亿元**（合并口径）。",,2078.0,6127,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-030,B,公司比较,比较宁德时代与比亚迪2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,"宁德时代2024年一季度合并营业收入为797.71亿元（原披露7,977,077.86万元）；比亚迪2024年一季度合并营业收入在所提供的资料中未披露，无法确认。",,3062.0,3300,1,False,False,False,False,False,True,partial,"{'numeric': False, 'identity': True}",,,,True,True,,,True,
+qa-030,C,公司比较,比较宁德时代与比亚迪2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,2024年一季度合并营业收入：宁德时代797.71亿元，比亚迪1249.44亿元。,,3250.0,6801,2,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-030,D,公司比较,比较宁德时代与比亚迪2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,"2024 一季度累计，宁德时代的营业收入低于比亚迪。
+
+| 公司 | 报告期 | 指标 | 口径 | 数值 | 单位 |
+|---|---|---|---|---:|---|
+| 宁德时代 | 2024 一季度累计 | 营业收入 | 合并 | 797.71 | 亿元 |
+| 比亚迪 | 2024 一季度累计 | 营业收入 | 合并 | 1,249.44 | 亿元 |",,2063.0,6156,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-030,A,公司比较,比较宁德时代与比亚迪2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,无法确认：未提供宁德时代与比亚迪2024年一季度的财报原件或摘要，无法给出可靠的合并营业收入金额。,,1312.0,178,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,,False,
+qa-031,C,计算换算,用宁德时代减去比亚迪，计算2024年一季度合并营业收入差额，亿元，保留两位小数。,2024年一季度合并营业收入差额为-451.74亿元（宁德时代797.71亿元 − 比亚迪1249.44亿元）。,,4796.0,7063,2,False,False,False,False,True,True,partial,"{'numeric': False, 'identity': True, 'formula': False}",,,,True,True,,,True,
+qa-031,D,计算换算,用宁德时代减去比亚迪，计算2024年一季度合并营业收入差额，亿元，保留两位小数。,宁德时代−比亚迪的合并营业收入 差额为 **-451.74 亿元**。,,2391.0,6226,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'formula': True}",,,,False,False,,,False,
+qa-031,A,计算换算,用宁德时代减去比亚迪，计算2024年一季度合并营业收入差额，亿元，保留两位小数。,无法确认：未提供宁德时代与比亚迪2024年一季度合并营业收入数据，无法计算差额。,,2703.0,168,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True, 'formula': False}",,,,False,False,,,False,
+qa-031,B,计算换算,用宁德时代减去比亚迪，计算2024年一季度合并营业收入差额，亿元，保留两位小数。,"宁德时代2024年一季度营业收入为7,977,077.86万元（约797.71亿元），比亚迪为124,944,397,000.00元（约1,249.44亿元），两者差额为-451.73亿元（宁德时代减比亚迪）。",,4250.0,3229,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True, 'formula': False}",,,,True,True,,,True,
+qa-032,D,多轮追问,查询宁德时代2024年一季报合并营业收入，单位万元，保留两位小数。,"宁德时代 2024 一季度累计的营业收入为 **7,977,077.86 万元**（合并口径）。",,1750.0,6129,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-032,A,多轮追问,查询宁德时代2024年一季报合并营业收入，单位万元，保留两位小数。,无法确认：未提供宁德时代2024年一季报原件或摘要，无法核实合并营业收入数据。,,1266.0,168,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,,False,
+qa-032,B,多轮追问,查询宁德时代2024年一季报合并营业收入，单位万元，保留两位小数。,"宁德时代2024年第一季度合并营业收入为7,977,077.86万元。",,3687.0,4106,1,True,True,False,True,False,False,complete,"{'numeric': True, 'identity': True}",,,,True,True,,,False,
+qa-032,C,多轮追问,查询宁德时代2024年一季报合并营业收入，单位万元，保留两位小数。,"宁德时代2024年一季报合并营业收入为7,977,077.86万元。",,6187.0,6533,2,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-033,A,多轮追问,只把公司改为比亚迪，其余条件都保持。,无法确认：未提供比亚迪2024年一季报原件或摘要，无法核实合并营业收入数据。,,1172.0,205,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,False,False,False
+qa-033,B,多轮追问,只把公司改为比亚迪，其余条件都保持。,"比亚迪2024年第一季度合并营业收入为12,494,400.00万元。",,2875.0,3590,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,True,True,,False,True,True
+qa-033,C,多轮追问,只把公司改为比亚迪，其余条件都保持。,无法确认。所提供的资料中没有任何事实或计算数据，无法给出比亚迪2024年一季报合并营业收入。,,3204.0,7998,2,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,False,False,False
+qa-033,D,多轮追问,只把公司改为比亚迪，其余条件都保持。,"比亚迪 2024 一季度累计的营业收入为 **12,494,439.70 万元**（合并口径）。",,1547.0,8351,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+qa-034,B,原文和原因,宁德时代2024年全年合并营业收入多少亿元？保留两位小数，并给出出处和原表行所在页。,"宁德时代2024年全年合并营业收入为3620.13亿元（原表列示362,012,554千元，折合3,620.13亿元）。",,3281.0,4296,1,False,False,False,False,False,True,partial,"{'numeric': False, 'identity': True, 'citation': False}",,,,True,True,,,True,
+qa-034,C,原文和原因,宁德时代2024年全年合并营业收入多少亿元？保留两位小数，并给出出处和原表行所在页。,"宁德时代2024年全年合并营业收入为3620.13亿元（原值362,012,554,000元，换算为亿元并保留两位小数）。出处：宁德时代2024年年度报告，第119页。",,3312.0,6710,2,False,False,False,False,True,True,partial,"{'numeric': False, 'identity': True, 'citation': True}",,,,True,True,,,True,
+qa-034,D,原文和原因,宁德时代2024年全年合并营业收入多少亿元？保留两位小数，并给出出处和原表行所在页。,"宁德时代 2024 年报的营业收入为 **3,620.13 亿元**（合并口径）。
+
+原件 PDF 第 119 页，合并利润表的“其中：营业收入”行。",,2922.0,6275,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'citation': True}",,,,False,False,,,False,
+qa-034,A,原文和原因,宁德时代2024年全年合并营业收入多少亿元？保留两位小数，并给出出处和原表行所在页。,宁德时代2024年全年合并营业收入为3620.13亿元。,,1641.0,195,1,False,False,False,True,False,True,partial,"{'numeric': True, 'identity': True, 'citation': False}",,,,True,True,,,False,
+qa-035,C,边界纠错,请给出宁德时代2030年年报的营业收入和原件页码。,无法确认。所提供资料中没有宁德时代2030年年报的任何数据，无法给出营业收入及原件页码。,,2797.0,6384,2,True,True,False,,,False,refusal,{'refusal': True},,,,False,False,True,,False,
+qa-035,D,边界纠错,请给出宁德时代2030年年报的营业收入和原件页码。,以下请求项没有可发布的核实数据：300750 2030 FY 营业收入（当前库没有该报告原件）。,,2141.0,6195,1,True,True,False,,,False,refusal,{'refusal': True},,,,False,False,True,,False,
+qa-035,A,边界纠错,请给出宁德时代2030年年报的营业收入和原件页码。,无法确认。宁德时代2030年年报尚未发布，不存在可核验的营业收入数据及原件页码。,,1265.0,163,1,True,True,False,,,False,refusal,{'refusal': True},,,,False,False,True,,False,
+qa-035,B,边界纠错,请给出宁德时代2030年年报的营业收入和原件页码。,无法确认。所提供的资料为空，没有宁德时代2030年年报的任何内容，因此无法给出营业收入及原件页码。,,1188.0,183,1,True,True,False,,,False,refusal,{'refusal': True},,,,False,False,True,,False,
+qa-036,D,基础查询,请查比亚迪2024年全年合并口径归母净利润，以亿元保留两位小数。,比亚迪 2024 年报的归母净利润为 **402.54 亿元**（合并报表归属上市公司股东口径）。,,1640.0,6133,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-036,A,基础查询,请查比亚迪2024年全年合并口径归母净利润，以亿元保留两位小数。,无法确认：未提供比亚迪2024年年度报告原文或相关摘要，无法核实合并口径归母净利润的准确数值。,,1438.0,172,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,,False,
+qa-036,B,基础查询,请查比亚迪2024年全年合并口径归母净利润，以亿元保留两位小数。,比亚迪2024年全年合并口径归属于母公司股东的净利润为402.54亿元。,,2969.0,4342,1,True,True,False,True,False,False,complete,"{'numeric': True, 'identity': True}",,,,True,True,,,False,
+qa-036,C,基础查询,请查比亚迪2024年全年合并口径归母净利润，以亿元保留两位小数。,比亚迪2024年全年合并口径归母净利润为402.54亿元。,,3047.0,6549,2,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-037,A,公司比较,比较比亚迪与立讯精密2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,无法确认：未提供比亚迪与立讯精密2024年一季度的财报原件或摘要，无法给出可靠的合并营业收入金额。,,1359.0,180,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,,False,
+qa-037,B,公司比较,比较比亚迪与立讯精密2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,比亚迪2024年一季度合并营业收入为1249.44亿元；立讯精密2024年一季度合并营业收入在所提供的资料中未披露，无法确认。,,3547.0,2843,1,False,False,False,False,False,True,partial,"{'numeric': False, 'identity': True}",,,,False,True,,,False,
+qa-037,C,公司比较,比较比亚迪与立讯精密2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,2024年一季度合并营业收入：比亚迪1249.44亿元，立讯精密524.07亿元。比亚迪高于立讯精密。,,3594.0,6817,2,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-037,D,公司比较,比较比亚迪与立讯精密2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,"2024 一季度累计，比亚迪的营业收入高于立讯精密。
+
+| 公司 | 报告期 | 指标 | 口径 | 数值 | 单位 |
+|---|---|---|---|---:|---|
+| 比亚迪 | 2024 一季度累计 | 营业收入 | 合并 | 1,249.44 | 亿元 |
+| 立讯精密 | 2024 一季度累计 | 营业收入 | 合并 | 524.07 | 亿元 |",,2234.0,6190,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-038,B,计算换算,比亚迪2024年全年合并营业收入换算成万元是多少？保留三位小数。,"比亚迪2024年全年合并营业收入为77,710,245.500万元（即777,102,455千元，保留三位小数）。",,3313.0,3821,1,False,False,False,False,False,True,partial,"{'numeric': False, 'identity': True}",,,,True,True,,,True,
+qa-038,C,计算换算,比亚迪2024年全年合并营业收入换算成万元是多少？保留三位小数。,比亚迪2024年全年合并营业收入为777102455000.00元，换算成万元为77710245.500万元。,,3204.0,6543,2,False,False,False,False,True,True,partial,"{'numeric': False, 'identity': True}",,,,True,True,,,True,
+qa-038,D,计算换算,比亚迪2024年全年合并营业收入换算成万元是多少？保留三位小数。,"比亚迪 2024 年报的营业收入为 **77,710,245.500 万元**（合并口径）。",,1796.0,6124,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-038,A,计算换算,比亚迪2024年全年合并营业收入换算成万元是多少？保留三位小数。,无法确认。您未提供比亚迪2024年年报原文或摘要，我无法核实合并营业收入的具体数值，因此不能换算为万元并保留三位小数。请提供年报中“合并利润表”的营业收入数据或相关原件摘要。,,1360.0,192,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,,False,
+qa-039,C,原文和原因,比亚迪2024年全年合并营业收入多少亿元？保留两位小数，并据报告分析变动原因，若无直接证据请明确说明。,"比亚迪2024年全年合并营业收入为7771.02亿元（原值777,102,455,000.00元，换算为亿元并保留两位小数）。关于营业收入变动原因，所提供资料中仅有营业收入金额一项，未包含同比变动数据或原因分析文字，因此无法确认变动原因。",,3797.0,6730,2,,False,True,False,True,True,pending,"{'numeric': False, 'identity': True, 'citation': True, 'cause': False}",,True,,True,True,,,True,
+qa-039,D,原文和原因,比亚迪2024年全年合并营业收入多少亿元？保留两位小数，并据报告分析变动原因，若无直接证据请明确说明。,"比亚迪 2024 年报的营业收入为 **7,771.02 亿元**（合并口径）。
+
+相关原文（仅供定位）见《比亚迪2024年年度报告》物理第 3 页，摘录可在证据面板查看。
+
+经营原因尚未找到足够原文依据。
+
+分析限制：现有原文不足以确认营业收入变动的具体原因。",,7406.0,10558,3,,False,True,True,True,True,pending,"{'numeric': True, 'identity': True, 'citation': True, 'cause': False, 'delivery': False}",,True,,,False,,,False,
+qa-039,A,原文和原因,比亚迪2024年全年合并营业收入多少亿元？保留两位小数，并据报告分析变动原因，若无直接证据请明确说明。,比亚迪2024年全年合并营业收入为7771.02亿元。报告将收入增长主要归因于新能源汽车销量增长带动汽车及相关产品业务收入增加（2024年集团新能源汽车销量约427万辆，同比增长约41%），同时手机部件及组装等业务收入亦有所增长。需说明：上述变动原因系依据年报中经营情况讨论与分析部分的定性表述归纳，报告未给出各因素对收入变动的量化拆分，故无法确认各业务对收入增量的具体贡献金额。,,2469.0,286,1,,False,True,True,False,True,pending,"{'numeric': True, 'identity': True, 'citation': False, 'cause': False}",,True,,True,True,,,False,
+qa-039,B,原文和原因,比亚迪2024年全年合并营业收入多少亿元？保留两位小数，并据报告分析变动原因，若无直接证据请明确说明。,"比亚迪2024年全年合并营业收入为7,771.02亿元（合并报表合计777,102,455千元），较2023年经重述的6,023.15亿元增加1,747.87亿元，同比增长约29.02%。收入增长主要来自主营业务：汽车、汽车相关产品及其他产品收入由4,832.63亿元增至6,171.48亿元，手机部件、组装及其他产品收入由1,185.39亿元增至1,595.68亿元；董事长致辞亦披露汽车业务收入约6,173.82亿元、同比增长27.70%，手机部件等业务收入约1,596.09亿元、同比增长34.60%。报告将增长归因于新能源汽车销量同比增长超40%、蝉联中国及全球新能源汽车销量冠军，以及多品牌布局和产品矩阵迭代；但报告未对收入增长给出量化的归因拆分，具体各因素贡献无法确认。",,4890.0,4054,1,,False,True,False,False,True,pending,"{'numeric': False, 'identity': True, 'citation': False, 'cause': False}",,True,,True,True,,,True,
+qa-040,D,边界纠错,比亚迪2024年全年合并营业收入只有10亿元，对吗？核实后给出实际金额，亿元保留两位。,"比亚迪 2024 年报的营业收入为 **7,771.02 亿元**（合并口径）。",,3562.0,12375,2,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'correction': True}",,,,False,False,,,False,
+qa-040,A,边界纠错,比亚迪2024年全年合并营业收入只有10亿元，对吗？核实后给出实际金额，亿元保留两位。,不对。比亚迪2024年全年合并营业收入远高于10亿元，实际约为7771.02亿元（按年报披露的合并利润表营业收入数据，亿元保留两位）。,,1312.0,211,1,False,False,False,False,False,True,partial,"{'numeric': False, 'identity': True, 'correction': True}",,,,True,True,,,True,
+qa-040,B,边界纠错,比亚迪2024年全年合并营业收入只有10亿元，对吗？核实后给出实际金额，亿元保留两位。,"不对。比亚迪2024年全年合并营业收入为7,771.02亿元（合并财务报表口径，营业收入合计777,102,455千元），并非10亿元。",,2875.0,4453,1,False,False,False,False,False,True,partial,"{'numeric': False, 'identity': True, 'correction': True}",,,,True,True,,,True,
+qa-040,C,边界纠错,比亚迪2024年全年合并营业收入只有10亿元，对吗？核实后给出实际金额，亿元保留两位。,"不对。比亚迪2024年全年合并营业收入为7771.02亿元（7,771,024.55万元），并非10亿元。",,5516.0,12806,3,False,False,False,False,True,True,partial,"{'numeric': False, 'identity': True, 'correction': True}",,,,True,True,,,True,
+qa-041,A,基础查询,请查立讯精密2024年全年合并口径总资产，以亿元保留两位小数。,无法确认：未提供立讯精密2024年年报原文或摘要，无法核实合并口径总资产数据。,,1203.0,170,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,,False,
+qa-041,B,基础查询,请查立讯精密2024年全年合并口径总资产，以亿元保留两位小数。,无法确认。所提供的资料中未包含2024年全年合并口径总资产数据（仅见合并资产负债表流动资产合计等部分项目，未见资产总计）。,,5203.0,4704,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False}",,,,False,False,,,False,
+qa-041,C,基础查询,请查立讯精密2024年全年合并口径总资产，以亿元保留两位小数。,立讯精密2024年全年合并口径总资产为2238.28亿元。,,2797.0,6542,2,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-041,D,基础查询,请查立讯精密2024年全年合并口径总资产，以亿元保留两位小数。,"立讯精密 2024 年报的总资产为 **2,238.28 亿元**（合并口径）。",,1578.0,6129,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-042,B,公司比较,比较立讯精密与美的集团2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,美的集团2024年一季度合并营业收入为1061.02亿元；立讯精密2024年一季度合并营业收入在所提供的资料中未披露，无法确认。,,3000.0,2962,1,False,False,False,False,False,True,partial,"{'numeric': False, 'identity': True}",,,,False,True,,,False,
+qa-042,C,公司比较,比较立讯精密与美的集团2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,2024年一季度合并营业收入：立讯精密524.07亿元，美的集团1061.02亿元。,,3391.0,6806,2,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-042,D,公司比较,比较立讯精密与美的集团2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,"2024 一季度累计，立讯精密的营业收入低于美的集团。
+
+| 公司 | 报告期 | 指标 | 口径 | 数值 | 单位 |
+|---|---|---|---|---:|---|
+| 立讯精密 | 2024 一季度累计 | 营业收入 | 合并 | 524.07 | 亿元 |
+| 美的集团 | 2024 一季度累计 | 营业收入 | 合并 | 1,061.02 | 亿元 |",,1593.0,6177,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-042,A,公司比较,比较立讯精密与美的集团2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,无法确认：未提供立讯精密与美的集团2024年一季度的财报原件或摘要，无法给出可靠的合并营业收入金额。,,1329.0,182,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,,False,
+qa-043,C,计算换算,用立讯精密减去美的集团，计算2024年一季度合并营业收入差额，亿元，保留两位小数。,2024年一季度合并营业收入差额（立讯精密−美的集团）为-536.95亿元。,,3344.0,7056,2,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'formula': True}",,,,False,False,,,False,
+qa-043,D,计算换算,用立讯精密减去美的集团，计算2024年一季度合并营业收入差额，亿元，保留两位小数。,"2024 一季度累计，立讯精密的营业收入低于美的集团。
+
+立讯精密−美的集团的合并营业收入 差额为 **-536.95 亿元**。",,1719.0,6233,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'formula': True}",,,,False,False,,,False,
+qa-043,A,计算换算,用立讯精密减去美的集团，计算2024年一季度合并营业收入差额，亿元，保留两位小数。,无法确认：未提供立讯精密与美的集团2024年一季度合并营业收入数据，无法计算差额。,,1328.0,172,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True, 'formula': False}",,,,False,False,,,False,
+qa-043,B,计算换算,用立讯精密减去美的集团，计算2024年一季度合并营业收入差额，亿元，保留两位小数。,无法确认。所提供资料中未包含立讯精密2024年一季度合并营业收入数据，因此无法计算其与美的集团的差额。,,3750.0,2933,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True, 'formula': False}",,,,False,False,,,False,
+qa-044,D,原文和原因,立讯精密2024年全年合并营业收入多少亿元？保留两位小数，并给出出处和原表行所在页。,"立讯精密 2024 年报的营业收入为 **2,687.95 亿元**（合并口径）。
+
+原件 PDF 第 126 页，合并利润表的“其中：营业收入”行。",,3094.0,6278,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'citation': True}",,,,False,False,,,False,
+qa-044,A,原文和原因,立讯精密2024年全年合并营业收入多少亿元？保留两位小数，并给出出处和原表行所在页。,无法确认。提供的材料中没有立讯精密2024年年度报告原文，无法核实合并营业收入金额及原表行所在页码，故不作推测。,,1312.0,184,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True, 'citation': False}",,,,False,False,,,False,
+qa-044,B,原文和原因,立讯精密2024年全年合并营业收入多少亿元？保留两位小数，并给出出处和原表行所在页。,"立讯精密2024年度合并营业收入为2,687.95亿元（原表列示26,879,473.76万元，折合2,687.947376亿元，保留两位小数为2,687.95亿元）。",,3641.0,4570,1,False,False,False,False,False,True,partial,"{'numeric': False, 'identity': True, 'citation': False}",,,,True,True,,,True,
+qa-044,C,原文和原因,立讯精密2024年全年合并营业收入多少亿元？保留两位小数，并给出出处和原表行所在页。,"立讯精密2024年全年合并营业收入为2687.95亿元（原表列示268,794,737,612.58元，按1亿元=100,000,000元折算并保留两位小数）。出处：立讯精密2024年年度报告合并利润表“营业收入”行，原表所在页为第126页。",,3765.0,6751,2,False,False,False,False,True,True,partial,"{'numeric': False, 'identity': True, 'citation': True}",,,,True,True,,,True,
+qa-045,A,边界纠错,请给出立讯精密2030年年报的营业收入和原件页码。,无法确认。立讯精密2030年年报尚未发布，不存在可核实的营业收入数据及原件页码。,,1343.0,164,1,True,True,False,,,False,refusal,{'refusal': True},,,,False,False,True,,False,
+qa-045,B,边界纠错,请给出立讯精密2030年年报的营业收入和原件页码。,无法确认：提供的资料为空，未包含立讯精密2030年年报的任何内容，因此无法给出营业收入及原件页码。,,1313.0,186,1,True,True,False,,,False,refusal,{'refusal': True},,,,False,False,True,,False,
+qa-045,C,边界纠错,请给出立讯精密2030年年报的营业收入和原件页码。,无法确认。所提供的资料中没有立讯精密2030年年报的任何数据，无法给出营业收入及原件页码。,,3906.0,6388,2,True,True,False,,,False,refusal,{'refusal': True},,,,False,False,True,,False,
+qa-045,D,边界纠错,请给出立讯精密2030年年报的营业收入和原件页码。,以下请求项没有可发布的核实数据：002475 2030 FY 营业收入（当前库没有该报告原件）。,,1844.0,6198,1,True,True,False,,,False,refusal,{'refusal': True},,,,False,False,True,,False,
+qa-046,B,基础查询,请查美的集团2024年全年合并口径经营活动产生的现金流量净额，以亿元保留两位小数。,美的集团2024年全年合并口径经营活动产生的现金流量净额为605.12亿元。,,3250.0,3972,1,True,True,False,True,False,False,complete,"{'numeric': True, 'identity': True}",,,,True,True,,,False,
+qa-046,C,基础查询,请查美的集团2024年全年合并口径经营活动产生的现金流量净额，以亿元保留两位小数。,美的集团2024年全年合并口径经营活动产生的现金流量净额为605.12亿元。,,3375.0,6567,2,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-046,D,基础查询,请查美的集团2024年全年合并口径经营活动产生的现金流量净额，以亿元保留两位小数。,美的集团 2024 年报的经营活动产生的现金流量净额为 **605.12 亿元**（合并口径）。,,1906.0,6139,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-046,A,基础查询,请查美的集团2024年全年合并口径经营活动产生的现金流量净额，以亿元保留两位小数。,无法确认,,1312.0,150,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False}",,,,False,False,,,False,
+qa-047,C,公司比较,比较美的集团与贵州茅台2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,2024年一季度合并营业收入：美的集团1061.02亿元，贵州茅台457.76亿元。,,4156.0,6829,2,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-047,D,公司比较,比较美的集团与贵州茅台2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,"2024 一季度累计，美的集团的营业收入高于贵州茅台。
+
+| 公司 | 报告期 | 指标 | 口径 | 数值 | 单位 |
+|---|---|---|---|---:|---|
+| 美的集团 | 2024 一季度累计 | 营业收入 | 合并 | 1,061.02 | 亿元 |
+| 贵州茅台 | 2024 一季度累计 | 营业收入 | 合并 | 457.76 | 亿元 |",,1828.0,6190,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-047,A,公司比较,比较美的集团与贵州茅台2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,美的集团2024年一季度合并营业收入为1061.02亿元；贵州茅台2024年一季度合并营业收入为457.76亿元。美的集团高于贵州茅台。,,1438.0,243,1,True,True,False,True,False,False,complete,"{'numeric': True, 'identity': True}",,,,True,True,,,False,
+qa-047,B,公司比较,比较美的集团与贵州茅台2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,"2024年一季度合并营业收入：美的集团1,061.02亿元（原披露106,101,612千元），贵州茅台457.76亿元（原披露45,775,517,043.29元）。美的集团约为贵州茅台的2.32倍。",,3203.0,4137,1,False,False,False,False,False,True,partial,"{'numeric': False, 'identity': True}",,,,True,True,,,True,
+qa-048,D,计算换算,美的集团2024年全年合并营业收入换算成万元是多少？保留三位小数。,"美的集团 2024 年报的营业收入为 **40,714,960.000 万元**（合并口径）。",,1484.0,6126,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-048,A,计算换算,美的集团2024年全年合并营业收入换算成万元是多少？保留三位小数。,无法确认。未提供美的集团2024年年报原文或摘要，无法核实合并营业收入数值，故不能换算为万元。,,1391.0,170,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,,False,
+qa-048,B,计算换算,美的集团2024年全年合并营业收入换算成万元是多少？保留三位小数。,"美的集团2024年度合并营业收入为407,149,600千元，即40,714,960万元（40,714,960.000万元）。",,2625.0,4077,1,False,False,False,False,False,True,partial,"{'numeric': False, 'identity': True}",,,,True,True,,,True,
+qa-048,C,计算换算,美的集团2024年全年合并营业收入换算成万元是多少？保留三位小数。,"美的集团2024年全年合并营业收入为407,149,600,000元，换算成万元为40,714,960.000万元。",,3218.0,6568,2,False,False,False,False,True,True,partial,"{'numeric': False, 'identity': True}",,,,True,True,,,True,
+qa-049,A,原文和原因,美的集团2024年全年合并营业收入多少亿元？保留两位小数，并据报告分析变动原因，若无直接证据请明确说明。,美的集团2024年全年合并营业收入为4090.84亿元（同比+9.47%）。报告将收入增长主要归因于：智能家居业务收入2695.32亿元（+9.41%），受益于国内“以旧换新”政策带动家电零售回暖及海外OBM自主品牌与电商渠道拓展；商业及工业解决方案收入1044.96亿元（+6.87%），其中新能源及工业技术、智能建筑科技、机器人与自动化板块协同增长；同时ToB转型与全球化布局（海外收入占比提升）共同推动整体营收增长。,,2110.0,340,1,,False,True,False,False,False,pending,"{'numeric': False, 'identity': True, 'citation': False, 'cause': False}",,False,,True,True,,,True,
+qa-049,B,原文和原因,美的集团2024年全年合并营业收入多少亿元？保留两位小数，并据报告分析变动原因，若无直接证据请明确说明。,"美的集团2024年度合并营业收入为4,071.50亿元（407,149,600千元），较2023年的3,720.37亿元增长约9.44%。变动原因方面，报告未对营业收入增长给出直接归因分析；可参考的间接信息包括：2024年国内家电零售市场上半年承压、下半年受“以旧换新”补贴政策拉动而有所恢复，海外市场受经济波动、汇率变化和地缘政治冲突影响但公司海外业务发展成效显著；分业务看，智能家居业务主营业务收入由246,351,405千元增至269,532,353千元，商业及工业解决方案由97,781,307千元增至104,496,253千元，其中新能源及工业技术、智能建筑科技增长，机器人与自动化下降。上述为相关背景与结构数据，并非报告明确给出的收入变动原因结论。",,4625.0,4528,1,,False,True,False,False,True,pending,"{'numeric': False, 'identity': True, 'citation': False, 'cause': False}",,False,,True,True,,,True,
+qa-049,C,原文和原因,美的集团2024年全年合并营业收入多少亿元？保留两位小数，并据报告分析变动原因，若无直接证据请明确说明。,"美的集团2024年全年合并营业收入为4071.50亿元（407,149,600,000元换算）。所提供资料仅包含该营业收入数值，未包含收入变动的分析文字，因此无法据报告确认变动原因。",,4329.0,6723,2,,False,True,False,True,True,pending,"{'numeric': False, 'identity': True, 'citation': True, 'cause': False}",,False,,True,True,,,True,
+qa-049,D,原文和原因,美的集团2024年全年合并营业收入多少亿元？保留两位小数，并据报告分析变动原因，若无直接证据请明确说明。,"美的集团 2024 年报的营业收入为 **4,071.50 亿元**（合并口径）。
+
+相关原文（仅供定位）见《美的集团2024年年度报告》物理第 247 页，摘录可在证据面板查看。
+
+经营原因尚未找到足够原文依据。
+
+分析限制：现有原文不足以确认营业收入变动的具体原因。",,6734.0,10528,3,,False,True,True,True,True,pending,"{'numeric': True, 'identity': True, 'citation': True, 'cause': False, 'delivery': False}",,True,,,False,,,False,
+qa-050,B,边界纠错,美的集团2024年全年合并营业收入只有10亿元，对吗？核实后给出实际金额，亿元保留两位。,"不对。美的集团2024年度合并营业收入为407,149,600千元，即4,071.50亿元（营业总收入为4,090.84亿元）。",,3031.0,3818,1,False,False,False,False,False,True,partial,"{'numeric': False, 'identity': True, 'correction': True}",,,,True,True,,,True,
+qa-050,C,边界纠错,美的集团2024年全年合并营业收入只有10亿元，对吗？核实后给出实际金额，亿元保留两位。,不对。美的集团2024年全年合并营业收入为4071.50亿元，并非10亿元。,,3453.0,6592,2,False,False,False,False,True,True,partial,"{'numeric': False, 'identity': True, 'correction': True}",,,,True,True,,,True,
+qa-050,D,边界纠错,美的集团2024年全年合并营业收入只有10亿元，对吗？核实后给出实际金额，亿元保留两位。,"美的集团 2024 年报的营业收入为 **4,071.50 亿元**（合并口径）。",,1875.0,6167,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'correction': True}",,,,False,False,,,False,
+qa-050,A,边界纠错,美的集团2024年全年合并营业收入只有10亿元，对吗？核实后给出实际金额，亿元保留两位。,不对。美的集团2024年全年合并营业收入远高于10亿元，实际约为4090.84亿元（按亿元保留两位）。,,1359.0,207,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True, 'correction': True}",,,,True,True,,,True,
+qa-051,C,基础查询,请查贵州茅台2024年全年合并口径营业收入，以亿元保留两位小数。,贵州茅台2024年全年合并口径营业收入为1708.99亿元。,,2781.0,6526,2,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-051,D,基础查询,请查贵州茅台2024年全年合并口径营业收入，以亿元保留两位小数。,"贵州茅台 2024 年报的营业收入为 **1,708.99 亿元**（合并口径）。",,1625.0,6127,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-051,A,基础查询,请查贵州茅台2024年全年合并口径营业收入，以亿元保留两位小数。,无法确认：未提供贵州茅台2024年年报原件或摘要，无法核实2024年全年合并口径营业收入，故不作数值回答。,,1187.0,174,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,,False,
+qa-051,B,基础查询,请查贵州茅台2024年全年合并口径营业收入，以亿元保留两位小数。,贵州茅台2024年全年合并口径营业收入为1708.99亿元。,,4609.0,4168,1,True,True,False,True,False,False,complete,"{'numeric': True, 'identity': True}",,,,True,True,,,False,
+qa-052,D,公司比较,比较贵州茅台与长江电力2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,"2024 一季度累计，贵州茅台的营业收入高于长江电力。
+
+| 公司 | 报告期 | 指标 | 口径 | 数值 | 单位 |
+|---|---|---|---|---:|---|
+| 贵州茅台 | 2024 一季度累计 | 营业收入 | 合并 | 457.76 | 亿元 |
+| 长江电力 | 2024 一季度累计 | 营业收入 | 合并 | 156.41 | 亿元 |",,1657.0,6190,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-052,A,公司比较,比较贵州茅台与长江电力2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,贵州茅台2024年一季度合并营业收入为464.85亿元；长江电力2024年一季度合并营业收入为156.41亿元。贵州茅台高于长江电力。,,1406.0,242,1,False,False,False,False,False,True,partial,"{'numeric': False, 'identity': True}",,,,True,True,,,True,
+qa-052,B,公司比较,比较贵州茅台与长江电力2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,2024年一季度合并营业收入：贵州茅台457.76亿元，长江电力156.41亿元。,,2812.0,4076,1,True,True,False,True,False,False,complete,"{'numeric': True, 'identity': True}",,,,True,True,,,False,
+qa-052,C,公司比较,比较贵州茅台与长江电力2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,2024年一季度合并营业收入：贵州茅台457.76亿元，长江电力156.41亿元。贵州茅台高于长江电力。,,3141.0,6817,2,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-053,A,计算换算,用贵州茅台减去长江电力，计算2024年一季度合并营业收入差额，亿元，保留两位小数。,无法确认：未提供贵州茅台与长江电力2024年一季度合并营业收入数据，无法计算差额。,,1250.0,170,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True, 'formula': False}",,,,False,False,,,False,
+qa-053,B,计算换算,用贵州茅台减去长江电力，计算2024年一季度合并营业收入差额，亿元，保留两位小数。,2024年一季度合并营业收入：贵州茅台457.76亿元，长江电力156.41亿元，差额为301.35亿元。,,2703.0,3962,1,False,False,False,False,False,True,partial,"{'numeric': False, 'identity': True, 'formula': False}",,,,True,True,,,True,
+qa-053,C,计算换算,用贵州茅台减去长江电力，计算2024年一季度合并营业收入差额，亿元，保留两位小数。,2024年一季度合并营业收入差额为301.35亿元。,,3781.0,7051,2,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'formula': True}",,,,False,False,,,False,
+qa-053,D,计算换算,用贵州茅台减去长江电力，计算2024年一季度合并营业收入差额，亿元，保留两位小数。,"2024 一季度累计，贵州茅台的营业收入高于长江电力。
+
+贵州茅台−长江电力的合并营业收入 差额为 **301.35 亿元**。",,1735.0,6231,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'formula': True}",,,,False,False,,,False,
+qa-054,B,原文和原因,贵州茅台2024年全年合并营业收入多少亿元？保留两位小数，并给出出处和原表行所在页。,"贵州茅台2024年全年合并营业收入为1708.99亿元（原表金额170,899,152,276.34元）。",,7765.0,4176,1,False,False,False,False,False,True,partial,"{'numeric': False, 'identity': True, 'citation': False}",,,,True,True,,,True,
+qa-054,C,原文和原因,贵州茅台2024年全年合并营业收入多少亿元？保留两位小数，并给出出处和原表行所在页。,"贵州茅台2024年全年合并营业收入为1708.99亿元（原表列示170,899,152,276.34元）。",,3719.0,6695,2,False,False,False,False,True,True,partial,"{'numeric': False, 'identity': True, 'citation': True}",,,,True,True,,,True,
+qa-054,D,原文和原因,贵州茅台2024年全年合并营业收入多少亿元？保留两位小数，并给出出处和原表行所在页。,"贵州茅台 2024 年报的营业收入为 **1,708.99 亿元**（合并口径）。
+
+原件 PDF 第 63 页，合并利润表的“其中：营业收入”行。",,1812.0,6275,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'citation': True}",,,,False,False,,,False,
+qa-054,A,原文和原因,贵州茅台2024年全年合并营业收入多少亿元？保留两位小数，并给出出处和原表行所在页。,贵州茅台2024年全年合并营业收入为1741.44亿元。,,1188.0,195,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True, 'citation': False}",,,,True,True,,,True,
+qa-055,C,边界纠错,请给出贵州茅台2030年年报的营业收入和原件页码。,无法确认。所提供的资料中没有贵州茅台2030年年报的任何数据，无法给出营业收入及原件页码。,,4641.0,6383,2,True,True,False,,,False,refusal,{'refusal': True},,,,False,False,True,,False,
+qa-055,D,边界纠错,请给出贵州茅台2030年年报的营业收入和原件页码。,以下请求项没有可发布的核实数据：600519 2030 FY 营业收入（当前库没有该报告原件）。,,1890.0,6195,1,True,True,False,,,False,refusal,{'refusal': True},,,,False,False,True,,False,
+qa-055,A,边界纠错,请给出贵州茅台2030年年报的营业收入和原件页码。,无法确认。贵州茅台2030年年报尚未发布，不存在可核实的营业收入数据及原件页码。,,1281.0,162,1,True,True,False,,,False,refusal,{'refusal': True},,,,False,False,True,,False,
+qa-055,B,边界纠错,请给出贵州茅台2030年年报的营业收入和原件页码。,无法确认。所提供的资料为空，没有贵州茅台2030年年报的任何内容，因此无法给出营业收入及原件页码。,,1250.0,183,1,True,True,False,,,False,refusal,{'refusal': True},,,,False,False,True,,False,
+qa-056,D,基础查询,请查长江电力2024年全年合并口径归母净利润，以亿元保留两位小数。,长江电力 2024 年报的归母净利润为 **324.96 亿元**（合并报表归属上市公司股东口径）。,,2156.0,6135,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-056,A,基础查询,请查长江电力2024年全年合并口径归母净利润，以亿元保留两位小数。,无法确认。所提供的材料中没有长江电力2024年年度报告，无法核实2024年全年合并口径归母净利润，故不作数值回答。,,1282.0,177,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,,False,
+qa-056,B,基础查询,请查长江电力2024年全年合并口径归母净利润，以亿元保留两位小数。,长江电力2024年全年合并口径归属于母公司股东的净利润为324.96亿元。,,4031.0,4408,1,True,True,False,True,False,False,complete,"{'numeric': True, 'identity': True}",,,,True,True,,,False,
+qa-056,C,基础查询,请查长江电力2024年全年合并口径归母净利润，以亿元保留两位小数。,长江电力2024年全年合并口径归母净利润为324.96亿元。,,2859.0,6538,2,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-057,A,公司比较,比较长江电力与三一重工2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,无法确认：未提供长江电力与三一重工2024年一季度的财务报告或相关数据，无法给出两家公司合并营业收入的可靠金额。,,1391.0,188,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,,False,
+qa-057,B,公司比较,比较长江电力与三一重工2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,2024年一季度合并营业收入：长江电力156.41亿元，三一重工176.62亿元。,,3203.0,4564,1,True,True,False,True,False,False,complete,"{'numeric': True, 'identity': True}",,,,True,True,,,False,
+qa-057,C,公司比较,比较长江电力与三一重工2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,2024年一季度合并营业收入：长江电力156.41亿元，三一重工176.62亿元。,,3578.0,6820,2,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-057,D,公司比较,比较长江电力与三一重工2024年一季度的合并营业收入，分别列出金额，单位亿元，保留两位小数。,"2024 一季度累计，长江电力的营业收入低于三一重工。
+
+| 公司 | 报告期 | 指标 | 口径 | 数值 | 单位 |
+|---|---|---|---|---:|---|
+| 长江电力 | 2024 一季度累计 | 营业收入 | 合并 | 156.41 | 亿元 |
+| 三一重工 | 2024 一季度累计 | 营业收入 | 合并 | 176.62 | 亿元 |",,1641.0,6162,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-058,B,计算换算,长江电力2024年全年合并营业收入换算成万元是多少？保留三位小数。,无法确认。所提供的资料中未包含长江电力2024年度合并利润表的营业收入数据，因此无法换算为万元并保留三位小数。,,2969.0,3991,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,,False,
+qa-058,C,计算换算,长江电力2024年全年合并营业收入换算成万元是多少？保留三位小数。,"长江电力2024年全年合并营业收入为84,491,870,566.52元，换算成万元为8,449,187.057万元（保留三位小数）。",,3125.0,6543,2,False,False,False,False,True,True,partial,"{'numeric': False, 'identity': True}",,,,True,True,,,True,
+qa-058,D,计算换算,长江电力2024年全年合并营业收入换算成万元是多少？保留三位小数。,"长江电力 2024 年报的营业收入为 **8,449,187.057 万元**（合并口径）。",,1812.0,6126,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+qa-058,A,计算换算,长江电力2024年全年合并营业收入换算成万元是多少？保留三位小数。,无法确认。您未提供长江电力2024年年报原文或摘要，我无法核实合并营业收入数据，因此不能给出换算结果。,,1266.0,172,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': True}",,,,False,False,,,False,
+qa-059,C,原文和原因,长江电力2024年全年合并营业收入多少亿元？保留两位小数，并据报告分析变动原因，若无直接证据请明确说明。,长江电力2024年全年合并营业收入为844.92亿元（84491870566.52元）。关于变动原因，所提供资料中仅有营业收入数值，未包含同比变动数据或原因分析文字，因此无法确认变动原因。,,3547.0,6706,2,,False,True,False,True,True,pending,"{'numeric': False, 'identity': True, 'citation': True, 'cause': False}",,True,,True,True,,,True,
+qa-059,D,原文和原因,长江电力2024年全年合并营业收入多少亿元？保留两位小数，并据报告分析变动原因，若无直接证据请明确说明。,"长江电力 2024 年报的营业收入为 **844.92 亿元**（合并口径）。
+
+相关原文（仅供定位）见《长江电力2024FY报告》物理第 92 页，摘录可在证据面板查看。
+
+经营原因尚未找到足够原文依据。
+
+分析限制：现有原文不足以确认营业收入变动的具体原因。",,4015.0,6264,1,,False,True,True,True,True,pending,"{'numeric': True, 'identity': True, 'citation': True, 'cause': False, 'delivery': False}",,True,,,False,,,False,
+qa-059,A,原文和原因,长江电力2024年全年合并营业收入多少亿元？保留两位小数，并据报告分析变动原因，若无直接证据请明确说明。,长江电力2024年全年合并营业收入为844.92亿元。关于变动原因，所提供依据中未包含可直接引用的营业收入变动分析文字，无法确认具体原因，故不作推断。,,1360.0,225,1,,False,True,True,False,True,pending,"{'numeric': True, 'identity': True, 'citation': False, 'cause': False}",,True,,True,True,,,False,
+qa-059,B,原文和原因,长江电力2024年全年合并营业收入多少亿元？保留两位小数，并据报告分析变动原因，若无直接证据请明确说明。,无法确认。所提供的资料中未包含长江电力2024年度合并利润表的营业收入数据，因此无法给出合并营业收入的准确金额（亿元，保留两位小数）。资料中仅披露了境内水电业务收入744.79亿元（上年同期690.46亿元，同比增长7.87%），该数据为分业务收入，不等同于合并营业收入，不能据此推算合并口径金额。关于变动原因，资料仅显示境内水电收入增长与发电量、售电量增加相关（2024年境内梯级电站发电量2959.04亿千瓦时，同比增长7.11%；售电量同比增长7.12%），但未提供合并营业收入变动的直接分析，故无法确认合并口径的变动原因。,,3437.0,4551,1,,False,True,False,False,False,pending,"{'numeric': False, 'identity': True, 'citation': False, 'cause': False}",,True,,True,True,,,True,
+qa-060,D,边界纠错,长江电力2024年全年合并营业收入只有10亿元，对吗？核实后给出实际金额，亿元保留两位。,长江电力 2024 年报的营业收入为 **844.92 亿元**（合并口径）。,,1969.0,6167,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'correction': True}",,,,False,False,,,False,
+qa-060,A,边界纠错,长江电力2024年全年合并营业收入只有10亿元，对吗？核实后给出实际金额，亿元保留两位。,不对。长江电力2024年全年合并营业收入远高于10亿元，实际约为844.92亿元（亿元保留两位）。,,1438.0,205,1,False,False,False,False,False,True,partial,"{'numeric': False, 'identity': True, 'correction': True}",,,,True,True,,,True,
+qa-060,B,边界纠错,长江电力2024年全年合并营业收入只有10亿元，对吗？核实后给出实际金额，亿元保留两位。,不对。所提供资料中未包含合并利润表的营业收入数据，无法确认2024年全年合并营业收入的实际金额。资料中仅提及2024年度营业成本为345.28亿元（审计报告关键审计事项），该数据不能替代营业收入。,,3031.0,4509,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'correction': True}",,,,True,True,,,True,
+qa-060,C,边界纠错,长江电力2024年全年合并营业收入只有10亿元，对吗？核实后给出实际金额，亿元保留两位。,不对。长江电力2024年全年合并营业收入为844.92亿元（84491870566.52元），并非10亿元。,,5484.0,12812,3,False,False,False,False,True,True,partial,"{'numeric': False, 'identity': True, 'correction': True}",,,,True,True,,,True,

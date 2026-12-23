@@ -1,0 +1,21 @@
+{
+  "version": "cc120d8808da5b83ed345db6714a53f0a6534631545b63429a35f4d7721c41e3",
+  "questions": 60,
+  "normalized_duplicates": 0,
+  "checked": {
+    "ablation-independent.json": "20088ee00acd7f108b86df0bdfa0132c72b93a0eadd638748e1ad6c9c8c509d7",
+    "ablation.json": "6fc23a2cc5b1a708830851d25dc8dad48482733cc9b16af8d892f66650f61b5e",
+    "chartcheck.json": "7cfc108587b8c2041b650f7f3dbfa9d0199efb6c064f50e720facd26eb215b41",
+    "generalization.json": "0e098cab91eaaf747ea2c9e923d5bd12c9516e13ebb8e4274081177603daf16e",
+    "intent-all.json": "29373f0c15e1e78ea17691f1b7890fe984fdb7a0042029a048821ebd9668d314",
+    "intent.json": "8adc68f188a782682ab2643ad4b7ddc2f9f3b067ff8015ebedce03d4fe1c7bcc",
+    "joint.json": "6b370354311956f3d5e31928da7bc2748e8ab1271685c44cced0c2a92561b167",
+    "memory.json": "b4fba93d9d4bd1cd33aac167cd2edc1c48ae1293cd539d55770ee33f46fdd27d",
+    "multi.json": "bfddb651302fd522a2b11e39cb455f581b4cf5f07c97b0592bd76c1240b1dc7c",
+    "qa.json": "74b57e0d665019d1e966a0617af1df4659c189aed50d19158c5fb4833c5ff881",
+    "retrieval-dev.json": "136ee4b2efa4ecdeea0639071989df34514d7a0a65fa6740cd53b1e266d87aea",
+    "retrieval.json": "78f32bba0bbcf05d4e55a410d19d1d6a68ca12c210bf487766fa60df6b2feb01",
+    "route.json": "c014f7ee47f527f2a34947a5a49e01c746e7ac29393b62d6acc00b2fca081bda"
+  },
+  "sha256": "0e6ea4deaea7944f4e5db65a705613a248311903d15deb03f8648a2d5b40f169"
+}

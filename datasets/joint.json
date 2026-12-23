@@ -1,0 +1,1482 @@
+[
+  {
+    "category": "独立查数",
+    "question": "三一重工2024年一季度合并营业收入折合多少万元？保留两位。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "三一重工",
+          "code": "600031",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "17662094000",
+          "page": 8,
+          "sha": "c04555ceecc2ff50433124225a6be6e42e24528a97531c6f2024df1b9f859a3c",
+          "raw": "17,662,094",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "1766209.40"
+      ],
+      "unit": "万元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "joint-001"
+  },
+  {
+    "category": "独立比较",
+    "question": "三一重工、中国神华2024年一季报合并营业收入分别为多少亿元？请保留三位。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "三一重工",
+          "code": "600031",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "17662094000",
+          "page": 8,
+          "sha": "c04555ceecc2ff50433124225a6be6e42e24528a97531c6f2024df1b9f859a3c",
+          "raw": "17,662,094",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        },
+        {
+          "company": "中国神华",
+          "code": "601088",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "87647000000",
+          "page": 14,
+          "sha": "b407f2bd7beeec4859a0306da00bd92729bc08d29de1377303357da0d3cf2bcb",
+          "raw": "87,647",
+          "raw_unit": "百万元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "176.621",
+        "876.470"
+      ],
+      "unit": "亿元",
+      "digits": 3,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "joint-002"
+  },
+  {
+    "category": "独立归因",
+    "question": "三一重工2024年一季度合并营业收入是多少亿元？保留两位，引用财报说明变动原因。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "三一重工",
+          "code": "600031",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "17662094000",
+          "page": 8,
+          "sha": "c04555ceecc2ff50433124225a6be6e42e24528a97531c6f2024df1b9f859a3c",
+          "raw": "17,662,094",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "176.62"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": true,
+      "citation": true
+    },
+    "id": "joint-003"
+  },
+  {
+    "category": "独立路由",
+    "question": "查询三一重工2024年报合并营业收入是多少万元？保留三位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "三一重工",
+          "code": "600031",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "77773391000",
+          "page": 94,
+          "sha": "09b21df2cef24fd85b4efa625579138241ae1de4fa7ad4f2c9fcef0c694a0d1a",
+          "raw": "77, 773, 391",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024 年度"
+        }
+      ],
+      "values": [
+        "7777339.100"
+      ],
+      "unit": "万元",
+      "digits": 3,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "joint-004"
+  },
+  {
+    "category": "独立查数",
+    "question": "中国建筑2024年一季度合并营业收入折合多少万元？保留两位。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国建筑",
+          "code": "601668",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "549319265000",
+          "page": 12,
+          "sha": "c3aee378bb149b35cfe52e485f4c43f88c594d432a9ab355267374589575c423",
+          "raw": "549,319,265",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "54931926.50"
+      ],
+      "unit": "万元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "joint-005"
+  },
+  {
+    "category": "独立比较",
+    "question": "中国建筑、伊利股份2024年一季报合并营业收入分别为多少亿元？请保留三位。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国建筑",
+          "code": "601668",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "549319265000",
+          "page": 12,
+          "sha": "c3aee378bb149b35cfe52e485f4c43f88c594d432a9ab355267374589575c423",
+          "raw": "549,319,265",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        },
+        {
+          "company": "伊利股份",
+          "code": "600887",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "32462896350.54",
+          "page": 7,
+          "sha": "218d1bec92109d71164e3161f53a42dc4471959c358386d61a393cc26d0ac919",
+          "raw": "32, 462, 896, 350. 54",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "5493.193",
+        "324.629"
+      ],
+      "unit": "亿元",
+      "digits": 3,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "joint-006"
+  },
+  {
+    "category": "独立归因",
+    "question": "中国建筑2024年一季度合并营业收入是多少亿元？保留两位，引用财报说明变动原因。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国建筑",
+          "code": "601668",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "549319265000",
+          "page": 12,
+          "sha": "c3aee378bb149b35cfe52e485f4c43f88c594d432a9ab355267374589575c423",
+          "raw": "549,319,265",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "5493.19"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": true,
+      "citation": true
+    },
+    "id": "joint-007"
+  },
+  {
+    "category": "独立路由",
+    "question": "查询中国建筑2024年一季报合并营业收入是多少万元？保留三位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国建筑",
+          "code": "601668",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "549319265000",
+          "page": 12,
+          "sha": "c3aee378bb149b35cfe52e485f4c43f88c594d432a9ab355267374589575c423",
+          "raw": "549,319,265",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "54931926.500"
+      ],
+      "unit": "万元",
+      "digits": 3,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "joint-008"
+  },
+  {
+    "category": "独立查数",
+    "question": "中国神华2024年一季度合并营业收入折合多少万元？保留两位。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国神华",
+          "code": "601088",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "87647000000",
+          "page": 14,
+          "sha": "b407f2bd7beeec4859a0306da00bd92729bc08d29de1377303357da0d3cf2bcb",
+          "raw": "87,647",
+          "raw_unit": "百万元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "8764700.00"
+      ],
+      "unit": "万元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "joint-009"
+  },
+  {
+    "category": "独立比较",
+    "question": "中国神华、宁德时代2024年一季报合并营业收入分别为多少亿元？请保留三位。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国神华",
+          "code": "601088",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "87647000000",
+          "page": 14,
+          "sha": "b407f2bd7beeec4859a0306da00bd92729bc08d29de1377303357da0d3cf2bcb",
+          "raw": "87,647",
+          "raw_unit": "百万元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        },
+        {
+          "company": "宁德时代",
+          "code": "300750",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "79770778600.00",
+          "page": 8,
+          "sha": "7be8765c33298b96a1010e61a7bcac3212db7f58dc3d360888548cfd11424265",
+          "raw": "7,977,077.86",
+          "raw_unit": "万元",
+          "row": "其中：营业收入",
+          "column": "本期发生额"
+        }
+      ],
+      "values": [
+        "876.470",
+        "797.708"
+      ],
+      "unit": "亿元",
+      "digits": 3,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "joint-010"
+  },
+  {
+    "category": "独立归因",
+    "question": "中国神华2024年一季度合并营业收入是多少亿元？保留两位，引用财报说明变动原因。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国神华",
+          "code": "601088",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "87647000000",
+          "page": 14,
+          "sha": "b407f2bd7beeec4859a0306da00bd92729bc08d29de1377303357da0d3cf2bcb",
+          "raw": "87,647",
+          "raw_unit": "百万元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "876.47"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": true,
+      "citation": true
+    },
+    "id": "joint-011"
+  },
+  {
+    "category": "独立路由",
+    "question": "查询中国神华2024年报合并营业收入是多少万元？保留三位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国神华",
+          "code": "601088",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "338375000000",
+          "page": 142,
+          "sha": "4b3a8db26ae2fb07083966fadea0f92535cfbe6d0791c3318c6511113b138e8f",
+          "raw": "338,375",
+          "raw_unit": "百万元",
+          "row": "一、营业收入",
+          "column": "2024年度"
+        }
+      ],
+      "values": [
+        "33837500.000"
+      ],
+      "unit": "万元",
+      "digits": 3,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "joint-012"
+  },
+  {
+    "category": "独立查数",
+    "question": "伊利股份2024年一季度合并营业收入折合多少万元？保留两位。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "伊利股份",
+          "code": "600887",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "32462896350.54",
+          "page": 7,
+          "sha": "218d1bec92109d71164e3161f53a42dc4471959c358386d61a393cc26d0ac919",
+          "raw": "32, 462, 896, 350. 54",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "3246289.64"
+      ],
+      "unit": "万元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "joint-013"
+  },
+  {
+    "category": "独立比较",
+    "question": "伊利股份、比亚迪2024年一季报合并营业收入分别为多少亿元？请保留三位。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "伊利股份",
+          "code": "600887",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "32462896350.54",
+          "page": 7,
+          "sha": "218d1bec92109d71164e3161f53a42dc4471959c358386d61a393cc26d0ac919",
+          "raw": "32, 462, 896, 350. 54",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        },
+        {
+          "company": "比亚迪",
+          "code": "002594",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "124944397000.00",
+          "page": 7,
+          "sha": "1dc4c027549816ddf5d932599bc1b97bd4d35bb022a98c1cf98cdc9528fd1f16",
+          "raw": "124,944,397,000.00",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "本期发生额"
+        }
+      ],
+      "values": [
+        "324.629",
+        "1249.444"
+      ],
+      "unit": "亿元",
+      "digits": 3,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "joint-014"
+  },
+  {
+    "category": "独立归因",
+    "question": "伊利股份2024年一季度合并营业收入是多少亿元？保留两位，引用财报说明变动原因。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "伊利股份",
+          "code": "600887",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "32462896350.54",
+          "page": 7,
+          "sha": "218d1bec92109d71164e3161f53a42dc4471959c358386d61a393cc26d0ac919",
+          "raw": "32, 462, 896, 350. 54",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "324.63"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": true,
+      "citation": true
+    },
+    "id": "joint-015"
+  },
+  {
+    "category": "独立路由",
+    "question": "查询伊利股份2024年报合并营业收入是多少万元？保留三位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "伊利股份",
+          "code": "600887",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "115393310976.69",
+          "page": 91,
+          "sha": "a82a81e52f52da3cd1b7f38ded08625dc18e3d4522b15d3ef76bf921e54c1f43",
+          "raw": "115, 393, 310, 976. 69",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024 年度"
+        }
+      ],
+      "values": [
+        "11539331.098"
+      ],
+      "unit": "万元",
+      "digits": 3,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "joint-016"
+  },
+  {
+    "category": "独立查数",
+    "question": "宁德时代2024年一季度合并营业收入折合多少万元？保留两位。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "宁德时代",
+          "code": "300750",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "79770778600.00",
+          "page": 8,
+          "sha": "7be8765c33298b96a1010e61a7bcac3212db7f58dc3d360888548cfd11424265",
+          "raw": "7,977,077.86",
+          "raw_unit": "万元",
+          "row": "其中：营业收入",
+          "column": "本期发生额"
+        }
+      ],
+      "values": [
+        "7977077.86"
+      ],
+      "unit": "万元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "joint-017"
+  },
+  {
+    "category": "独立比较",
+    "question": "宁德时代、立讯精密2024年一季报合并营业收入分别为多少亿元？请保留三位。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "宁德时代",
+          "code": "300750",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "79770778600.00",
+          "page": 8,
+          "sha": "7be8765c33298b96a1010e61a7bcac3212db7f58dc3d360888548cfd11424265",
+          "raw": "7,977,077.86",
+          "raw_unit": "万元",
+          "row": "其中：营业收入",
+          "column": "本期发生额"
+        },
+        {
+          "company": "立讯精密",
+          "code": "002475",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "52406775584.57",
+          "page": 8,
+          "sha": "4f398f064179ccdd4323a22aa70f90d5c75f4e1946fec52fd80858be6a9549a7",
+          "raw": "52,406,775,584.57",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "本期发生额"
+        }
+      ],
+      "values": [
+        "797.708",
+        "524.068"
+      ],
+      "unit": "亿元",
+      "digits": 3,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "joint-018"
+  },
+  {
+    "category": "独立归因",
+    "question": "宁德时代2024年一季度合并营业收入是多少亿元？保留两位，引用财报说明变动原因。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "宁德时代",
+          "code": "300750",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "79770778600.00",
+          "page": 8,
+          "sha": "7be8765c33298b96a1010e61a7bcac3212db7f58dc3d360888548cfd11424265",
+          "raw": "7,977,077.86",
+          "raw_unit": "万元",
+          "row": "其中：营业收入",
+          "column": "本期发生额"
+        }
+      ],
+      "values": [
+        "797.71"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": true,
+      "citation": true
+    },
+    "id": "joint-019"
+  },
+  {
+    "category": "独立路由",
+    "question": "查询宁德时代2024年报合并营业收入是多少万元？保留三位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "宁德时代",
+          "code": "300750",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "362012554000",
+          "page": 119,
+          "sha": "b4f1713d7b821eb076c102711d177fe942ccc2bc8dd171ae5d7a95799a65b0ad",
+          "raw": "362,012,554",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024 年度"
+        }
+      ],
+      "values": [
+        "36201255.400"
+      ],
+      "unit": "万元",
+      "digits": 3,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "joint-020"
+  },
+  {
+    "category": "独立查数",
+    "question": "比亚迪2024年一季度合并营业收入折合多少万元？保留两位。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "比亚迪",
+          "code": "002594",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "124944397000.00",
+          "page": 7,
+          "sha": "1dc4c027549816ddf5d932599bc1b97bd4d35bb022a98c1cf98cdc9528fd1f16",
+          "raw": "124,944,397,000.00",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "本期发生额"
+        }
+      ],
+      "values": [
+        "12494439.70"
+      ],
+      "unit": "万元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "joint-021"
+  },
+  {
+    "category": "独立比较",
+    "question": "比亚迪、美的集团2024年一季报合并营业收入分别为多少亿元？请保留三位。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "比亚迪",
+          "code": "002594",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "124944397000.00",
+          "page": 7,
+          "sha": "1dc4c027549816ddf5d932599bc1b97bd4d35bb022a98c1cf98cdc9528fd1f16",
+          "raw": "124,944,397,000.00",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "本期发生额"
+        },
+        {
+          "company": "美的集团",
+          "code": "000333",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "106101612000",
+          "page": 9,
+          "sha": "6dd7c1759a73b2209bdf189266eb2761010c927423318e7a5250e5bd83de81e1",
+          "raw": "106,101,612",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024年1-3月 合并"
+        }
+      ],
+      "values": [
+        "1249.444",
+        "1061.016"
+      ],
+      "unit": "亿元",
+      "digits": 3,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "joint-022"
+  },
+  {
+    "category": "独立归因",
+    "question": "比亚迪2024年一季度合并营业收入是多少亿元？保留两位，引用财报说明变动原因。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "比亚迪",
+          "code": "002594",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "124944397000.00",
+          "page": 7,
+          "sha": "1dc4c027549816ddf5d932599bc1b97bd4d35bb022a98c1cf98cdc9528fd1f16",
+          "raw": "124,944,397,000.00",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "本期发生额"
+        }
+      ],
+      "values": [
+        "1249.44"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": true,
+      "citation": true
+    },
+    "id": "joint-023"
+  },
+  {
+    "category": "独立路由",
+    "question": "查询比亚迪2024年报合并营业收入是多少万元？保留三位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "比亚迪",
+          "code": "002594",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "777102455000.00",
+          "page": 10,
+          "sha": "e9c2d7fdd088e151ccb6c8ad3d95587b2b014b10f2c9731508d23ce07fde4de3",
+          "raw": "777,102,455,000.00",
+          "raw_unit": "元",
+          "row": "营业收入（元）",
+          "column": "2024年"
+        }
+      ],
+      "values": [
+        "77710245.500"
+      ],
+      "unit": "万元",
+      "digits": 3,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "joint-024"
+  },
+  {
+    "category": "独立查数",
+    "question": "立讯精密2024年一季度合并营业收入折合多少万元？保留两位。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "立讯精密",
+          "code": "002475",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "52406775584.57",
+          "page": 8,
+          "sha": "4f398f064179ccdd4323a22aa70f90d5c75f4e1946fec52fd80858be6a9549a7",
+          "raw": "52,406,775,584.57",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "本期发生额"
+        }
+      ],
+      "values": [
+        "5240677.56"
+      ],
+      "unit": "万元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "joint-025"
+  },
+  {
+    "category": "独立比较",
+    "question": "立讯精密、贵州茅台2024年一季报合并营业收入分别为多少亿元？请保留三位。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "立讯精密",
+          "code": "002475",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "52406775584.57",
+          "page": 8,
+          "sha": "4f398f064179ccdd4323a22aa70f90d5c75f4e1946fec52fd80858be6a9549a7",
+          "raw": "52,406,775,584.57",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "本期发生额"
+        },
+        {
+          "company": "贵州茅台",
+          "code": "600519",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "45775517043.29",
+          "page": 8,
+          "sha": "b706e237e25ff54a0bde7070a13b019a5e1eec7f412eb9d0baf33e750a7c32e2",
+          "raw": "45, 775, 517, 043. 29",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "524.068",
+        "457.755"
+      ],
+      "unit": "亿元",
+      "digits": 3,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "joint-026"
+  },
+  {
+    "category": "独立归因",
+    "question": "立讯精密2024年一季度合并营业收入是多少亿元？保留两位，引用财报说明变动原因。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "立讯精密",
+          "code": "002475",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "52406775584.57",
+          "page": 8,
+          "sha": "4f398f064179ccdd4323a22aa70f90d5c75f4e1946fec52fd80858be6a9549a7",
+          "raw": "52,406,775,584.57",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "本期发生额"
+        }
+      ],
+      "values": [
+        "524.07"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": true,
+      "citation": true
+    },
+    "id": "joint-027"
+  },
+  {
+    "category": "独立路由",
+    "question": "查询立讯精密2024年报合并营业收入是多少万元？保留三位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "立讯精密",
+          "code": "002475",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "268794737612.58",
+          "page": 126,
+          "sha": "e436b5ab1775cfa05aacb4a16dd8e5c6b89e926ed18a7a55a86728bab6fcb1da",
+          "raw": "268, 794, 737, 612. 58",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024 年度"
+        }
+      ],
+      "values": [
+        "26879473.761"
+      ],
+      "unit": "万元",
+      "digits": 3,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "joint-028"
+  },
+  {
+    "category": "独立查数",
+    "question": "美的集团2024年一季度合并营业收入折合多少万元？保留两位。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "美的集团",
+          "code": "000333",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "106101612000",
+          "page": 9,
+          "sha": "6dd7c1759a73b2209bdf189266eb2761010c927423318e7a5250e5bd83de81e1",
+          "raw": "106,101,612",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024年1-3月 合并"
+        }
+      ],
+      "values": [
+        "10610161.20"
+      ],
+      "unit": "万元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "joint-029"
+  },
+  {
+    "category": "独立比较",
+    "question": "美的集团、长江电力2024年一季报合并营业收入分别为多少亿元？请保留三位。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "美的集团",
+          "code": "000333",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "106101612000",
+          "page": 9,
+          "sha": "6dd7c1759a73b2209bdf189266eb2761010c927423318e7a5250e5bd83de81e1",
+          "raw": "106,101,612",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024年1-3月 合并"
+        },
+        {
+          "company": "长江电力",
+          "code": "600900",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "15640900490.43",
+          "page": 8,
+          "sha": "34ea6669bf5500e91ab45a3a49b5be474ef1c3bd155849d2e344aabd958114d0",
+          "raw": "15, 640, 900, 490. 43",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "1061.016",
+        "156.409"
+      ],
+      "unit": "亿元",
+      "digits": 3,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "joint-030"
+  },
+  {
+    "category": "独立归因",
+    "question": "美的集团2024年一季度合并营业收入是多少亿元？保留两位，引用财报说明变动原因。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "美的集团",
+          "code": "000333",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "106101612000",
+          "page": 9,
+          "sha": "6dd7c1759a73b2209bdf189266eb2761010c927423318e7a5250e5bd83de81e1",
+          "raw": "106,101,612",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024年1-3月 合并"
+        }
+      ],
+      "values": [
+        "1061.02"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": true,
+      "citation": true
+    },
+    "id": "joint-031"
+  },
+  {
+    "category": "独立路由",
+    "question": "查询美的集团2024年报合并营业收入是多少万元？保留三位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "美的集团",
+          "code": "000333",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "407149600000",
+          "page": 158,
+          "sha": "b17a9b9b84bca1d2a4e4a3cadc5dd5ba5c85e3f1fd2d758acd3315b5b040ecd9",
+          "raw": "407,149,600",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024年度\n合并"
+        }
+      ],
+      "values": [
+        "40714960.000"
+      ],
+      "unit": "万元",
+      "digits": 3,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "joint-032"
+  },
+  {
+    "category": "独立查数",
+    "question": "贵州茅台2024年一季度合并营业收入折合多少万元？保留两位。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "贵州茅台",
+          "code": "600519",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "45775517043.29",
+          "page": 8,
+          "sha": "b706e237e25ff54a0bde7070a13b019a5e1eec7f412eb9d0baf33e750a7c32e2",
+          "raw": "45, 775, 517, 043. 29",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "4577551.70"
+      ],
+      "unit": "万元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "joint-033"
+  },
+  {
+    "category": "独立比较",
+    "question": "贵州茅台、三一重工2024年一季报合并营业收入分别为多少亿元？请保留三位。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "贵州茅台",
+          "code": "600519",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "45775517043.29",
+          "page": 8,
+          "sha": "b706e237e25ff54a0bde7070a13b019a5e1eec7f412eb9d0baf33e750a7c32e2",
+          "raw": "45, 775, 517, 043. 29",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        },
+        {
+          "company": "三一重工",
+          "code": "600031",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "17662094000",
+          "page": 8,
+          "sha": "c04555ceecc2ff50433124225a6be6e42e24528a97531c6f2024df1b9f859a3c",
+          "raw": "17,662,094",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "457.755",
+        "176.621"
+      ],
+      "unit": "亿元",
+      "digits": 3,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "joint-034"
+  },
+  {
+    "category": "独立归因",
+    "question": "贵州茅台2024年一季度合并营业收入是多少亿元？保留两位，引用财报说明变动原因。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "贵州茅台",
+          "code": "600519",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "45775517043.29",
+          "page": 8,
+          "sha": "b706e237e25ff54a0bde7070a13b019a5e1eec7f412eb9d0baf33e750a7c32e2",
+          "raw": "45, 775, 517, 043. 29",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "457.76"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": true,
+      "citation": true
+    },
+    "id": "joint-035"
+  },
+  {
+    "category": "独立路由",
+    "question": "查询贵州茅台2024年报合并营业收入是多少万元？保留三位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "贵州茅台",
+          "code": "600519",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "170899152276.34",
+          "page": 63,
+          "sha": "5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30",
+          "raw": "170, 899, 152, 276. 34",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024 年度"
+        }
+      ],
+      "values": [
+        "17089915.228"
+      ],
+      "unit": "万元",
+      "digits": 3,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "joint-036"
+  },
+  {
+    "category": "独立查数",
+    "question": "长江电力2024年一季度合并营业收入折合多少万元？保留两位。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "长江电力",
+          "code": "600900",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "15640900490.43",
+          "page": 8,
+          "sha": "34ea6669bf5500e91ab45a3a49b5be474ef1c3bd155849d2e344aabd958114d0",
+          "raw": "15, 640, 900, 490. 43",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "1564090.05"
+      ],
+      "unit": "万元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "joint-037"
+  },
+  {
+    "category": "独立比较",
+    "question": "长江电力、中国建筑2024年一季报合并营业收入分别为多少亿元？请保留三位。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "长江电力",
+          "code": "600900",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "15640900490.43",
+          "page": 8,
+          "sha": "34ea6669bf5500e91ab45a3a49b5be474ef1c3bd155849d2e344aabd958114d0",
+          "raw": "15, 640, 900, 490. 43",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        },
+        {
+          "company": "中国建筑",
+          "code": "601668",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "549319265000",
+          "page": 12,
+          "sha": "c3aee378bb149b35cfe52e485f4c43f88c594d432a9ab355267374589575c423",
+          "raw": "549,319,265",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "156.409",
+        "5493.193"
+      ],
+      "unit": "亿元",
+      "digits": 3,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "joint-038"
+  },
+  {
+    "category": "独立归因",
+    "question": "长江电力2024年一季度合并营业收入是多少亿元？保留两位，引用财报说明变动原因。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "长江电力",
+          "code": "600900",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "15640900490.43",
+          "page": 8,
+          "sha": "34ea6669bf5500e91ab45a3a49b5be474ef1c3bd155849d2e344aabd958114d0",
+          "raw": "15, 640, 900, 490. 43",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "156.41"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": true,
+      "citation": true
+    },
+    "id": "joint-039"
+  },
+  {
+    "category": "独立路由",
+    "question": "查询长江电力2024年报合并营业收入是多少万元？保留三位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "长江电力",
+          "code": "600900",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "84491870566.52",
+          "page": 92,
+          "sha": "556767ca1f7c06bb679c827aa6522ff9927d2a63dc2ab64b57194fdc57192048",
+          "raw": "84, 491, 870, 566. 52",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024 年度"
+        }
+      ],
+      "values": [
+        "8449187.057"
+      ],
+      "unit": "万元",
+      "digits": 3,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "joint-040"
+  }
+]

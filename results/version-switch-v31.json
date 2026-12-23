@@ -1,0 +1,26 @@
+[
+  {
+    "dataset": "course-base-v1",
+    "version": "caaa851bfac89f33498e0c8c4569582214a048b45c05dc49a173090889202b6a",
+    "companies": 10,
+    "reports": 119,
+    "chat_reports": 119,
+    "match": true
+  },
+  {
+    "dataset": "course-expanded-v1",
+    "version": "eba58e986717dd21887a5a759c4fc633bfed16bb84bb8f7189b5fd11f33c1d18",
+    "companies": 15,
+    "reports": 134,
+    "chat_reports": 134,
+    "match": true
+  },
+  {
+    "dataset": "course-expanded-v2",
+    "version": "cc120d8808da5b83ed345db6714a53f0a6534631545b63429a35f4d7721c41e3",
+    "companies": 15,
+    "reports": 134,
+    "chat_reports": 134,
+    "match": true
+  }
+]

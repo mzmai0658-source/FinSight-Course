@@ -1,0 +1,242 @@
+[
+  {
+    "scenario": "query",
+    "events": 12,
+    "cancelled": false,
+    "version": "eba58e986717dd21887a5a759c4fc633bfed16bb84bb8f7189b5fd11f33c1d18",
+    "response": "顺丰控股 2023 年报的营业收入为 **2,584.09 亿元**（合并口径）。",
+    "outcome": "answered",
+    "trace": [
+      [
+        "understand",
+        "done",
+        14210,
+        137
+      ],
+      [
+        "audit_request",
+        "done",
+        null,
+        null
+      ],
+      [
+        "execute",
+        "done",
+        null,
+        null
+      ],
+      [
+        "evidence",
+        "skipped",
+        null,
+        null
+      ],
+      [
+        "verify",
+        "done",
+        null,
+        null
+      ],
+      [
+        "publish",
+        "done",
+        null,
+        null
+      ]
+    ],
+    "restored": true,
+    "diagnostics": false
+  },
+  {
+    "scenario": "compare",
+    "events": 12,
+    "cancelled": false,
+    "version": "eba58e986717dd21887a5a759c4fc633bfed16bb84bb8f7189b5fd11f33c1d18",
+    "response": "2024 年报，美的集团的营业收入低于比亚迪。\n\n| 公司 | 报告期 | 指标 | 口径 | 数值 | 单位 |\n|---|---|---|---|---:|---|\n| 美的集团 | 2024 年",
+    "outcome": "answered",
+    "trace": [
+      [
+        "understand",
+        "done",
+        14221,
+        128
+      ],
+      [
+        "audit_request",
+        "done",
+        null,
+        null
+      ],
+      [
+        "execute",
+        "done",
+        null,
+        null
+      ],
+      [
+        "evidence",
+        "skipped",
+        null,
+        null
+      ],
+      [
+        "verify",
+        "done",
+        null,
+        null
+      ],
+      [
+        "publish",
+        "done",
+        null,
+        null
+      ]
+    ],
+    "restored": true,
+    "diagnostics": false
+  },
+  {
+    "scenario": "chart",
+    "events": 12,
+    "cancelled": false,
+    "version": "eba58e986717dd21887a5a759c4fc633bfed16bb84bb8f7189b5fd11f33c1d18",
+    "response": "",
+    "outcome": "answered",
+    "trace": [
+      [
+        "understand",
+        "done",
+        14216,
+        143
+      ],
+      [
+        "audit_request",
+        "done",
+        null,
+        null
+      ],
+      [
+        "execute",
+        "done",
+        null,
+        null
+      ],
+      [
+        "evidence",
+        "skipped",
+        null,
+        null
+      ],
+      [
+        "verify",
+        "done",
+        null,
+        null
+      ],
+      [
+        "publish",
+        "done",
+        null,
+        null
+      ]
+    ],
+    "restored": true,
+    "diagnostics": false
+  },
+  {
+    "scenario": "clarify",
+    "events": 10,
+    "cancelled": false,
+    "version": null,
+    "response": "请明确要查询哪家公司（或是否查询库中全部公司）的2024年年报营业收入。\n\n请明确要查询哪家公司。",
+    "outcome": "needs_clarification",
+    "trace": [
+      [
+        "understand",
+        "done",
+        14183,
+        105
+      ],
+      [
+        "audit_request",
+        "clarify",
+        null,
+        null
+      ],
+      [
+        "execute",
+        "skipped",
+        null,
+        null
+      ],
+      [
+        "evidence",
+        "skipped",
+        null,
+        null
+      ],
+      [
+        "verify",
+        "skipped",
+        null,
+        null
+      ],
+      [
+        "publish",
+        "clarify",
+        null,
+        null
+      ]
+    ],
+    "restored": true,
+    "diagnostics": false
+  },
+  {
+    "scenario": "cancel",
+    "events": 0,
+    "cancelled": true,
+    "version": null,
+    "response": "本轮已取消。",
+    "outcome": "cancelled",
+    "trace": [
+      [
+        "understand",
+        "skipped",
+        null,
+        null
+      ],
+      [
+        "audit_request",
+        "skipped",
+        null,
+        null
+      ],
+      [
+        "execute",
+        "skipped",
+        null,
+        null
+      ],
+      [
+        "evidence",
+        "skipped",
+        null,
+        null
+      ],
+      [
+        "verify",
+        "skipped",
+        null,
+        null
+      ],
+      [
+        "publish",
+        "skipped",
+        null,
+        null
+      ]
+    ],
+    "restored": true,
+    "diagnostics": false
+  }
+]

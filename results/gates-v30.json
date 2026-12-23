@@ -1,0 +1,24 @@
+{
+  "multi": {
+    "passed": false,
+    "n": 40,
+    "pending": true,
+    "rate_change": 0.0,
+    "p95_change": 0.304599,
+    "new_errors": [],
+    "reason": "待人工复核、效果与耗时未达标"
+  },
+  "route": {
+    "passed": false,
+    "n": 40,
+    "pending": false,
+    "rate_change": 0.0,
+    "p95_change": -0.008445,
+    "new_errors": [],
+    "reason": "没有样本通过 BERT 快速路由门槛、意图标签尚未全部复核、效果与耗时未达标"
+  },
+  "joint": {
+    "passed": false,
+    "reason": "两项独立验收通过后再进行联合回归"
+  }
+}

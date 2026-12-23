@@ -1,0 +1,6 @@
+﻿id,mode,category,question,answer,error,ms,tokens,calls_count,complete,provisional,pending,numeric,citation,unsupported_proxy,refusal,context,wrong_value,wrong_inheritance
+generalization-005,D,跨年趋势,画出恒瑞医药2023年至2025年各年合并营业收入折线图，亿元，保留两位小数。,,,5265.0,14394,1,True,True,False,True,True,False,,,False,
+generalization-010,D,跨年趋势,画出顺丰控股2023年至2025年各年合并营业收入折线图，亿元，保留两位小数。,,,52406.0,14394,1,True,True,False,True,True,False,,,False,
+generalization-015,D,跨年趋势,画出中国联通2023年至2025年各年合并营业收入折线图，亿元，保留两位小数。,,,5985.0,14392,1,True,True,False,True,True,False,,,False,
+generalization-020,D,跨年趋势,画出金山办公2023年至2025年各年合并营业收入折线图，亿元，保留两位小数。,,,4969.0,14392,1,True,True,False,True,True,False,,,False,
+generalization-025,D,跨年趋势,画出宝钢股份2023年至2025年各年合并营业收入折线图，亿元，保留两位小数。,,,4343.0,14394,1,True,True,False,True,True,False,,,False,

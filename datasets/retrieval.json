@@ -1,0 +1,662 @@
+[
+  {
+    "id": "retrieval-001",
+    "category": "经营与变动",
+    "question": "三一重工2024年报中，哪里披露了营业收入增长的原因？",
+    "selection": [
+      [
+        "600031",
+        2024,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "ids": [
+        "d9191e40920966325da4a8ffde5fbc418c49c23c2d78307f96183a723ce97d1f"
+      ],
+      "page": 16,
+      "anchor": "国际销售收入增长",
+      "source": "09b21df2cef24fd85b4efa625579138241ae1de4fa7ad4f2c9fcef0c694a0d1a",
+      "pdf_match": true,
+      "review": "pending"
+    }
+  },
+  {
+    "id": "retrieval-002",
+    "category": "风险",
+    "question": "三一重工2024年报中，哪里披露了风险管理及其管理措施？",
+    "selection": [
+      [
+        "600031",
+        2024,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "ids": [
+        "96c51e9a3c581d5e29ac3a9cc0cd3bea64eb3ad3e840f6a1dded59e246ef1b4c"
+      ],
+      "page": 202,
+      "anchor": "风险管理政策以辨别",
+      "source": "09b21df2cef24fd85b4efa625579138241ae1de4fa7ad4f2c9fcef0c694a0d1a",
+      "pdf_match": true,
+      "review": "pending"
+    }
+  },
+  {
+    "id": "retrieval-003",
+    "category": "研发",
+    "question": "三一重工2024年报中，哪里披露了研发投入合计与上年对比？",
+    "selection": [
+      [
+        "600031",
+        2024,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "ids": [
+        "1e9d78b8b3f930b1b2ca40aaff00d310cf775a4cebfb5173590cd18233361b56"
+      ],
+      "page": 18,
+      "anchor": "研发投入合计",
+      "source": "09b21df2cef24fd85b4efa625579138241ae1de4fa7ad4f2c9fcef0c694a0d1a",
+      "pdf_match": true,
+      "review": "pending"
+    }
+  },
+  {
+    "id": "retrieval-004",
+    "category": "经营与变动",
+    "question": "中国建筑2024年报中，哪里披露了营收下降的行业背景？",
+    "selection": [
+      [
+        "601668",
+        2024,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "ids": [
+        "f12df751ec6953e70b3e8a9d480a3b03cfd882ee259c5474241e8abd43a66ce6"
+      ],
+      "page": 30,
+      "anchor": "房地产行业深度调整",
+      "source": "fb6f713453da7dc53c12cb53653ceef590e5cf503d721faf16d9d9b3cdaf090d",
+      "pdf_match": true,
+      "review": "pending"
+    }
+  },
+  {
+    "id": "retrieval-005",
+    "category": "风险",
+    "question": "中国建筑2024年报中，哪里披露了风险管理及其管理措施？",
+    "selection": [
+      [
+        "601668",
+        2024,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "ids": [
+        "f33c75da931bf39760d0418569e5518e1fdb80c7df025d22c293866c089ad8ac"
+      ],
+      "page": 318,
+      "anchor": "风险管理政策概述",
+      "source": "fb6f713453da7dc53c12cb53653ceef590e5cf503d721faf16d9d9b3cdaf090d",
+      "pdf_match": true,
+      "review": "pending"
+    }
+  },
+  {
+    "id": "retrieval-006",
+    "category": "研发",
+    "question": "中国建筑2024年报中，哪里披露了研发投入合计与上年对比？",
+    "selection": [
+      [
+        "601668",
+        2024,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "ids": [
+        "fc2f24b76de79617481314b564c3ad1a4d6ee2c79d44150d442289ec1e03c5e6"
+      ],
+      "page": 42,
+      "anchor": "研发投入合计",
+      "source": "fb6f713453da7dc53c12cb53653ceef590e5cf503d721faf16d9d9b3cdaf090d",
+      "pdf_match": true,
+      "review": "pending"
+    }
+  },
+  {
+    "id": "retrieval-007",
+    "category": "经营与变动",
+    "question": "中国神华2024年报中，哪里披露了煤炭销售收入变动的原因？",
+    "selection": [
+      [
+        "601088",
+        2024,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "ids": [
+        "8a51b803c7cbab8972e3bf1cd0cd1e17662c16b2d63808d0bed181ae3d5ba136"
+      ],
+      "page": 18,
+      "anchor": "平均煤炭销售价格同比下降",
+      "source": "4b3a8db26ae2fb07083966fadea0f92535cfbe6d0791c3318c6511113b138e8f",
+      "pdf_match": true,
+      "review": "pending"
+    }
+  },
+  {
+    "id": "retrieval-008",
+    "category": "风险",
+    "question": "中国神华2024年报中，哪里披露了汇率风险及其管理措施？",
+    "selection": [
+      [
+        "601088",
+        2024,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "ids": [
+        "7f1eb1fb14381dda58a8a24d36bb658c3d87020d86f4c8025d228a20ec1dbf3f"
+      ],
+      "page": 48,
+      "anchor": "汇率风险主要来自",
+      "source": "4b3a8db26ae2fb07083966fadea0f92535cfbe6d0791c3318c6511113b138e8f",
+      "pdf_match": true,
+      "review": "pending"
+    }
+  },
+  {
+    "id": "retrieval-009",
+    "category": "研发",
+    "question": "中国神华2024年报中，哪里披露了研发投入合计与上年对比？",
+    "selection": [
+      [
+        "601088",
+        2024,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "ids": [
+        "bf077a4826dad666dc7c5e3e644724693ad5d7a7764072ae86c064350a8320d1"
+      ],
+      "page": 22,
+      "anchor": "研发投入合计",
+      "source": "4b3a8db26ae2fb07083966fadea0f92535cfbe6d0791c3318c6511113b138e8f",
+      "pdf_match": true,
+      "review": "pending"
+    }
+  },
+  {
+    "id": "retrieval-010",
+    "category": "经营与变动",
+    "question": "伊利股份2024年报中，哪里披露了产品销售收入变动的原因？",
+    "selection": [
+      [
+        "600887",
+        2024,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "ids": [
+        "076e9e0114a8660b8f415fb58d09e5d3d85f6e7f892303ad88e9de647e164581"
+      ],
+      "page": 18,
+      "anchor": "产品销量减少、销售价格下降",
+      "source": "a82a81e52f52da3cd1b7f38ded08625dc18e3d4522b15d3ef76bf921e54c1f43",
+      "pdf_match": true,
+      "review": "pending"
+    }
+  },
+  {
+    "id": "retrieval-011",
+    "category": "风险",
+    "question": "伊利股份2024年报中，哪里披露了信用风险及其管理措施？",
+    "selection": [
+      [
+        "600887",
+        2024,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "ids": [
+        "aff711be9eb8ff98fd99184b1d44f89bf794147eef6b5ade9a93a8e1fcff5a84"
+      ],
+      "page": 235,
+      "anchor": "信用风险是指",
+      "source": "a82a81e52f52da3cd1b7f38ded08625dc18e3d4522b15d3ef76bf921e54c1f43",
+      "pdf_match": true,
+      "review": "pending"
+    }
+  },
+  {
+    "id": "retrieval-012",
+    "category": "研发",
+    "question": "伊利股份2024年报中，哪里披露了研发投入合计与上年对比？",
+    "selection": [
+      [
+        "600887",
+        2024,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "ids": [
+        "49dc719e09d3348f8a3a0f596735a1aa3665ec831542a64e0811016aa1f3446b"
+      ],
+      "page": 22,
+      "anchor": "研发投入合计",
+      "source": "a82a81e52f52da3cd1b7f38ded08625dc18e3d4522b15d3ef76bf921e54c1f43",
+      "pdf_match": true,
+      "review": "pending"
+    }
+  },
+  {
+    "id": "retrieval-013",
+    "category": "经营与变动",
+    "question": "宁德时代2024年报中，哪里披露了锂电业务的主要内容？",
+    "selection": [
+      [
+        "300750",
+        2024,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "ids": [
+        "a00dd665480cab8460f4eb0565cf57ec345b3038be4e3805583bd9492efa64f5"
+      ],
+      "page": 13,
+      "anchor": "报告期内公司从事的主要业务",
+      "source": "b4f1713d7b821eb076c102711d177fe942ccc2bc8dd171ae5d7a95799a65b0ad",
+      "pdf_match": true,
+      "review": "pending"
+    }
+  },
+  {
+    "id": "retrieval-014",
+    "category": "风险",
+    "question": "宁德时代2024年报中，哪里披露了风险管理及其管理措施？",
+    "selection": [
+      [
+        "300750",
+        2024,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "ids": [
+        "486145b51f1382c3171066deb1e9906fdb43d013a000ddd574603289a6c13ddd"
+      ],
+      "page": 209,
+      "anchor": "风险管理政策如下",
+      "source": "b4f1713d7b821eb076c102711d177fe942ccc2bc8dd171ae5d7a95799a65b0ad",
+      "pdf_match": true,
+      "review": "pending"
+    }
+  },
+  {
+    "id": "retrieval-015",
+    "category": "研发",
+    "question": "宁德时代2024年报中，哪里披露了研发人员数量与上年对比？",
+    "selection": [
+      [
+        "300750",
+        2024,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "ids": [
+        "57812680ff072809a8c51ef1f7d2552bba85afa554ee4419c2d4ef906aeee4f9"
+      ],
+      "page": 24,
+      "anchor": "研发人员数量",
+      "source": "b4f1713d7b821eb076c102711d177fe942ccc2bc8dd171ae5d7a95799a65b0ad",
+      "pdf_match": true,
+      "review": "pending"
+    }
+  },
+  {
+    "id": "retrieval-016",
+    "category": "经营与变动",
+    "question": "比亚迪2024年报中，哪里披露了合同资产转为应收款的披露？",
+    "selection": [
+      [
+        "002594",
+        2024,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "ids": [
+        "0b5fc2003cc945d97e8b306f1f6b68e87677786e1311eb61b327441c28e466b3"
+      ],
+      "page": 197,
+      "anchor": "合同资产重分类为应收款项",
+      "source": "e9c2d7fdd088e151ccb6c8ad3d95587b2b014b10f2c9731508d23ce07fde4de3",
+      "pdf_match": true,
+      "review": "pending"
+    }
+  },
+  {
+    "id": "retrieval-017",
+    "category": "风险",
+    "question": "比亚迪2024年报中，哪里披露了信用风险及其管理措施？",
+    "selection": [
+      [
+        "002594",
+        2024,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "ids": [
+        "2cdf8dd56f7e5dc38e6aa886f45f77424eea762c4e18004c2fef83b61aece84d"
+      ],
+      "page": 252,
+      "anchor": "信用风险敞口",
+      "source": "e9c2d7fdd088e151ccb6c8ad3d95587b2b014b10f2c9731508d23ce07fde4de3",
+      "pdf_match": true,
+      "review": "pending"
+    }
+  },
+  {
+    "id": "retrieval-018",
+    "category": "研发",
+    "question": "比亚迪2024年报中，哪里披露了研发人员数量与上年对比？",
+    "selection": [
+      [
+        "002594",
+        2024,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "ids": [
+        "8284295666fce333a367404d25e2f5faa5a9c04752d1a2fe8923b7b1e5162516"
+      ],
+      "page": 33,
+      "anchor": "研发人员数量",
+      "source": "e9c2d7fdd088e151ccb6c8ad3d95587b2b014b10f2c9731508d23ce07fde4de3",
+      "pdf_match": true,
+      "review": "pending"
+    }
+  },
+  {
+    "id": "retrieval-019",
+    "category": "经营与变动",
+    "question": "立讯精密2024年报中，哪里披露了管理费用增长的原因？",
+    "selection": [
+      [
+        "002475",
+        2024,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "ids": [
+        "fc7e4a9bd52ee99f5fc1ac51dcbb18388314b7e01649934ab54901aacf1481dd"
+      ],
+      "page": 19,
+      "anchor": "人员、薪资福利增加",
+      "source": "e436b5ab1775cfa05aacb4a16dd8e5c6b89e926ed18a7a55a86728bab6fcb1da",
+      "pdf_match": true,
+      "review": "pending"
+    }
+  },
+  {
+    "id": "retrieval-020",
+    "category": "风险",
+    "question": "立讯精密2024年报中，哪里披露了信用风险及其管理措施？",
+    "selection": [
+      [
+        "002475",
+        2024,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "ids": [
+        "5d82e184309ce719fcc7587a57dc352a4a522cc49e19cab5b89cc170a8036fab"
+      ],
+      "page": 239,
+      "anchor": "信用风险是指",
+      "source": "e436b5ab1775cfa05aacb4a16dd8e5c6b89e926ed18a7a55a86728bab6fcb1da",
+      "pdf_match": true,
+      "review": "pending"
+    }
+  },
+  {
+    "id": "retrieval-021",
+    "category": "研发",
+    "question": "立讯精密2024年报中，哪里披露了研发人员数量与上年对比？",
+    "selection": [
+      [
+        "002475",
+        2024,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "ids": [
+        "6becc2d63491dfd7d5cb1973f4ad05182496fdd67e3fead3b8f63cc5d9692941"
+      ],
+      "page": 37,
+      "anchor": "研发人员数量",
+      "source": "e436b5ab1775cfa05aacb4a16dd8e5c6b89e926ed18a7a55a86728bab6fcb1da",
+      "pdf_match": true,
+      "review": "pending"
+    }
+  },
+  {
+    "id": "retrieval-022",
+    "category": "经营与变动",
+    "question": "美的集团2024年报中，哪里披露了家电库存量变动的原因？",
+    "selection": [
+      [
+        "000333",
+        2024,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "ids": [
+        "45b947c193dce83625f3444bf7f2b5ec4da3659173f6db8b9f45fa5c223d6d88"
+      ],
+      "page": 50,
+      "anchor": "临近春节假期提前备货",
+      "source": "b17a9b9b84bca1d2a4e4a3cadc5dd5ba5c85e3f1fd2d758acd3315b5b040ecd9",
+      "pdf_match": true,
+      "review": "pending"
+    }
+  },
+  {
+    "id": "retrieval-023",
+    "category": "风险",
+    "question": "美的集团2024年报中，哪里披露了风险管理及其管理措施？",
+    "selection": [
+      [
+        "000333",
+        2024,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "ids": [
+        "e3fd704e9c31f14f298a7d22538eff2d7a5d7f59171abd4ce0b2cdcb27a2d37a"
+      ],
+      "page": 278,
+      "anchor": "风险管理政策以辨别",
+      "source": "b17a9b9b84bca1d2a4e4a3cadc5dd5ba5c85e3f1fd2d758acd3315b5b040ecd9",
+      "pdf_match": true,
+      "review": "pending"
+    }
+  },
+  {
+    "id": "retrieval-024",
+    "category": "研发",
+    "question": "美的集团2024年报中，哪里披露了研发投入合计与上年对比？",
+    "selection": [
+      [
+        "000333",
+        2024,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "ids": [
+        "29c70cd051daf5c794ab28d0dcb8f525c49f71ae5f1e3793619995f4c1de0fb3"
+      ],
+      "page": 45,
+      "anchor": "研发投入合计超过",
+      "source": "b17a9b9b84bca1d2a4e4a3cadc5dd5ba5c85e3f1fd2d758acd3315b5b040ecd9",
+      "pdf_match": true,
+      "review": "pending"
+    }
+  },
+  {
+    "id": "retrieval-025",
+    "category": "经营与变动",
+    "question": "贵州茅台2024年报中，哪里披露了营业收入增长的原因？",
+    "selection": [
+      [
+        "600519",
+        2024,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "ids": [
+        "dd127bc9a336f620e9d52826c85aeb807027247cff7d667f51421baa169108b4"
+      ],
+      "page": 8,
+      "anchor": "本期销量增加",
+      "source": "5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30",
+      "pdf_match": true,
+      "review": "pending"
+    }
+  },
+  {
+    "id": "retrieval-026",
+    "category": "风险",
+    "question": "贵州茅台2024年报中，哪里披露了汇率风险及其管理措施？",
+    "selection": [
+      [
+        "600519",
+        2024,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "ids": [
+        "202ff3b787f5f6073dbf4d944c6e0fcd8dc413f47c3cb57de755e9b21f36444b"
+      ],
+      "page": 122,
+      "anchor": "汇率风险主要与",
+      "source": "5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30",
+      "pdf_match": true,
+      "review": "pending"
+    }
+  },
+  {
+    "id": "retrieval-027",
+    "category": "研发",
+    "question": "贵州茅台2024年报中，哪里披露了研发投入合计与上年对比？",
+    "selection": [
+      [
+        "600519",
+        2024,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "ids": [
+        "09a4ef55b364d2c3709ffbe0627bb4c0047c2fa6513a56634122c629c373b1ab"
+      ],
+      "page": 11,
+      "anchor": "研发投入合计",
+      "source": "5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30",
+      "pdf_match": true,
+      "review": "pending"
+    }
+  },
+  {
+    "id": "retrieval-028",
+    "category": "经营与变动",
+    "question": "长江电力2024年报中，哪里披露了其他流动资产变动的原因？",
+    "selection": [
+      [
+        "600900",
+        2024,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "ids": [
+        "a1ace446c4be566c4cc697591b1d01219f3dbc16e24a4b277d62c1c4e3835aec"
+      ],
+      "page": 15,
+      "anchor": "国债逆回购余额规模减少",
+      "source": "556767ca1f7c06bb679c827aa6522ff9927d2a63dc2ab64b57194fdc57192048",
+      "pdf_match": true,
+      "review": "pending"
+    }
+  },
+  {
+    "id": "retrieval-029",
+    "category": "风险",
+    "question": "长江电力2024年报中，哪里披露了风险管理及其管理措施？",
+    "selection": [
+      [
+        "600900",
+        2024,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "ids": [
+        "dcb1687e24185417e7f8109c7adeb4e629ee78ef2c56b6126721c0a662d736a5"
+      ],
+      "page": 222,
+      "anchor": "风险管理政策如下所述",
+      "source": "556767ca1f7c06bb679c827aa6522ff9927d2a63dc2ab64b57194fdc57192048",
+      "pdf_match": true,
+      "review": "pending"
+    }
+  },
+  {
+    "id": "retrieval-030",
+    "category": "研发",
+    "question": "长江电力2024年报中，哪里披露了研发投入合计与上年对比？",
+    "selection": [
+      [
+        "600900",
+        2024,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "ids": [
+        "972c10aba0f3a853182cbd5e1c7a72afb26c6b685a1e11d54054cd70215e3655"
+      ],
+      "page": 14,
+      "anchor": "研发投入合计",
+      "source": "556767ca1f7c06bb679c827aa6522ff9927d2a63dc2ab64b57194fdc57192048",
+      "pdf_match": true,
+      "review": "pending"
+    }
+  }
+]

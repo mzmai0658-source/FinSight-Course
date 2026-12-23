@@ -1,0 +1,53 @@
+{
+  "kind": "chartcheck",
+  "run_id": "chartcheck-v31",
+  "model": "deepseek-flash",
+  "embedding": "text-embedding-v4",
+  "version": "eba58e986717dd21887a5a759c4fc633bfed16bb84bb8f7189b5fd11f33c1d18",
+  "scorer_version": "3.1",
+  "version_label": "course-expanded-v1",
+  "source": "c7282a75a673b72bd02813cf6b5b8c4bd82831c7e1d28c8604bc38a743e6d4c5",
+  "scorer": "37f5ecef8e64dfb42a241cc70b75eea16b1e4606a6e8a9f2d8cc7259e9f8d3e3",
+  "dataset": "7cfc108587b8c2041b650f7f3dbfa9d0199efb6c064f50e720facd26eb215b41",
+  "total": 5,
+  "temperature": 0,
+  "max_tokens": 3072,
+  "thinking": false,
+  "started": "2026-12-15T11:47:28+00:00",
+  "groups": [
+    {
+      "mode": "D",
+      "n": 5,
+      "errors": 0,
+      "mean_ms": 1590.6,
+      "p50": 1625.0,
+      "p95": 1688.0,
+      "tokens": 31086,
+      "calls": 5,
+      "pending": 0,
+      "unsupported_proxy": 0.0,
+      "partial": 0.0,
+      "citation": 1.0,
+      "wrong_inheritance": null,
+      "numeric": 1.0,
+      "complete": 1.0,
+      "cause_success": null,
+      "refusal": null,
+      "provisional": 1.0,
+      "hallucination": 0.0,
+      "wrong_value": 0.0,
+      "context": null,
+      "gap_disclosed": null,
+      "correct_gap": null,
+      "outcomes": {
+        "complete": 5
+      },
+      "dialogue": null,
+      "categories": {
+        "跨年趋势": 1.0
+      }
+    }
+  ],
+  "updated": "2026-12-15T11:47:36+00:00",
+  "count": 5
+}

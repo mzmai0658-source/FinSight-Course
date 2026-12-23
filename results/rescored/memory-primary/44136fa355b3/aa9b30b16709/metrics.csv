@@ -1,0 +1,237 @@
+﻿id,mode,category,question,answer,error,ms,tokens,calls_count,complete,provisional,pending,numeric,citation,partial,status,subtasks,cause_success,gap_disclosed,correct_gap,hallucination,unsupported_proxy,refusal,context,wrong_value,wrong_inheritance
+memory-001,M0,记忆1,三一重工2024年一季度合并营业收入，后面都用亿元并保留两位小数。,,model_timeout,60032.0,,1,False,False,False,False,False,False,error,"{'numeric': False, 'identity': False}",,,,False,False,,,False,
+memory-001,M1,记忆1,三一重工2024年一季度合并营业收入，后面都用亿元并保留两位小数。,,model_timeout,60031.0,,1,False,False,False,False,False,False,error,"{'numeric': False, 'identity': False}",,,,False,False,,,False,
+memory-001,M2,记忆1,三一重工2024年一季度合并营业收入，后面都用亿元并保留两位小数。,三一重工 2024 一季度累计的营业收入为 **176.62 亿元**（合并口径）。,,2672.0,14282,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-001,M3,记忆1,三一重工2024年一季度合并营业收入，后面都用亿元并保留两位小数。,三一重工 2024 一季度累计的营业收入为 **176.62 亿元**（合并口径）。,,1906.0,14558,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-002,M1,记忆1,换成中国建筑，其他不变。,请明确要查询哪个财务指标。,,2078.0,14232,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-002,M2,记忆1,换成中国建筑，其他不变。,"中国建筑 2024 一季度累计的营业收入为 **5,493.19 亿元**（合并口径）。",,2797.0,14928,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-002,M3,记忆1,换成中国建筑，其他不变。,"中国建筑 2024 一季度累计的营业收入为 **5,493.19 亿元**（合并口径）。",,1891.0,15334,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-002,M0,记忆1,换成中国建筑，其他不变。,请明确要查询哪个财务指标。,,1734.0,14169,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-003,M2,记忆1,这一轮改用万元，保留三位小数。,"中国建筑 2024 一季度累计的营业收入为 **54,931,926.500 万元**（合并口径）。",,5344.0,15001,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-003,M3,记忆1,这一轮改用万元，保留三位小数。,"中国建筑 2024 一季度累计的营业收入为 **54,931,926.500 万元**（合并口径）。",,3938.0,15416,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-003,M0,记忆1,这一轮改用万元，保留三位小数。,"请明确要查询哪家公司。
+
+请明确要查询哪个财务指标。",,2984.0,14171,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-003,M1,记忆1,这一轮改用万元，保留三位小数。,"请明确要查询哪家公司。
+
+请明确要查询哪个财务指标。",,2672.0,14272,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-004,M3,记忆1,改查归母净利润，恢复之前的单位和精度。,"中国建筑 2024 一季度累计的归母净利润为 **1,492,185.200 万元**（合并报表归属上市公司股东口径）。",,3250.0,15486,1,False,False,False,False,True,True,partial,"{'numeric': False, 'identity': True}",,,,True,True,,False,True,True
+memory-004,M0,记忆1,改查归母净利润，恢复之前的单位和精度。,"当前没有唯一可恢复的财务任务，请明确公司、指标和报告期。
+
+请明确要查询哪家公司。",,2172.0,14173,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-004,M1,记忆1,改查归母净利润，恢复之前的单位和精度。,"当前没有唯一可恢复的财务任务，请明确公司、指标和报告期。
+
+请明确公司名称或股票代码。",,4453.0,28984,2,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-004,M2,记忆1,改查归母净利润，恢复之前的单位和精度。,中国建筑 2024 一季度累计的归母净利润为 **149.22 亿元**（合并报表归属上市公司股东口径）。,,1844.0,15078,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-005,M0,记忆2,中国建筑2024年一季度合并营业收入，后面都用亿元并保留两位小数。,"中国建筑 2024 一季度累计的营业收入为 **5,493.19 亿元**（合并口径）。",,6453.0,14278,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-005,M1,记忆2,中国建筑2024年一季度合并营业收入，后面都用亿元并保留两位小数。,"中国建筑 2024 一季度累计的营业收入为 **5,493.19 亿元**（合并口径）。",,7766.0,14278,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-005,M2,记忆2,中国建筑2024年一季度合并营业收入，后面都用亿元并保留两位小数。,"中国建筑 2024 一季度累计的营业收入为 **5,493.19 亿元**（合并口径）。",,5109.0,14278,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-005,M3,记忆2,中国建筑2024年一季度合并营业收入，后面都用亿元并保留两位小数。,"中国建筑 2024 一季度累计的营业收入为 **5,493.19 亿元**（合并口径）。",,5578.0,14554,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-006,M1,记忆2,换成中国神华，其他不变。,请明确要查询哪个财务指标。,,5657.0,14263,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-006,M2,记忆2,换成中国神华，其他不变。,中国神华 2024 一季度累计的营业收入为 **876.47 亿元**（合并口径）。,,2250.0,14914,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-006,M3,记忆2,换成中国神华，其他不变。,中国神华 2024 一季度累计的营业收入为 **876.47 亿元**（合并口径）。,,2078.0,15338,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-006,M0,记忆2,换成中国神华，其他不变。,请明确要查询哪个财务指标。,,2110.0,14171,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-007,M2,记忆2,插问一句，什么是毛利率？,毛利率：毛利额占营业收入的比例，表示每单位收入扣除营业成本后留下的比例；它是比率，毛利额是金额。,,1984.0,14976,1,,True,True,,,False,pending,{'definition': True},,,,,False,,True,False,False
+memory-007,M3,记忆2,插问一句，什么是毛利率？,毛利率：毛利额占营业收入的比例，表示每单位收入扣除营业成本后留下的比例；它是比率，毛利额是金额。,,4359.0,30877,2,,True,True,,,False,pending,{'definition': True},,,,,False,,True,False,False
+memory-007,M0,记忆2,插问一句，什么是毛利率？,毛利率：毛利额占营业收入的比例，表示每单位收入扣除营业成本后留下的比例；它是比率，毛利额是金额。,,1797.0,14160,1,,True,True,,,False,pending,{'definition': True},,,,,False,,True,False,False
+memory-007,M1,记忆2,插问一句，什么是毛利率？,毛利率：毛利额占营业收入的比例，表示每单位收入扣除营业成本后留下的比例；它是比率，毛利额是金额。,,2062.0,14293,1,,True,True,,,False,pending,{'definition': True},,,,,False,,True,False,False
+memory-008,M3,记忆2,回到刚才那家公司的营业收入，沿用原来的条件。,中国神华 2024 一季度累计的营业收入为 **876.47 亿元**（合并口径）。,,1766.0,15493,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-008,M0,记忆2,回到刚才那家公司的营业收入，沿用原来的条件。,"当前没有唯一可恢复的财务任务，请明确公司、指标和报告期。
+
+请明确要查询哪家公司。
+
+请明确要查询哪个财务指标。",,2500.0,14168,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-008,M1,记忆2,回到刚才那家公司的营业收入，沿用原来的条件。,请明确公司名称或股票代码。,,5641.0,29023,2,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-008,M2,记忆2,回到刚才那家公司的营业收入，沿用原来的条件。,中国神华 2024 一季度累计的营业收入为 **876.47 亿元**（合并口径）。,,2359.0,15071,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-009,M0,记忆3,中国神华2024年一季度合并营业收入，后面都用亿元并保留两位小数。,中国神华 2024 一季度累计的营业收入为 **876.47 亿元**（合并口径）。,,3203.0,14280,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-009,M1,记忆3,中国神华2024年一季度合并营业收入，后面都用亿元并保留两位小数。,中国神华 2024 一季度累计的营业收入为 **876.47 亿元**（合并口径）。,,2531.0,14280,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-009,M2,记忆3,中国神华2024年一季度合并营业收入，后面都用亿元并保留两位小数。,中国神华 2024 一季度累计的营业收入为 **876.47 亿元**（合并口径）。,,4391.0,14280,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-009,M3,记忆3,中国神华2024年一季度合并营业收入，后面都用亿元并保留两位小数。,中国神华 2024 一季度累计的营业收入为 **876.47 亿元**（合并口径）。,,2672.0,14556,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-010,M1,记忆3,换成伊利股份，其他不变。,请明确要查询哪个财务指标。,,1922.0,14261,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-010,M2,记忆3,换成伊利股份，其他不变。,伊利股份 2024 一季度累计的营业收入为 **324.63 亿元**（合并口径）。,,2734.0,14928,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-010,M3,记忆3,换成伊利股份，其他不变。,伊利股份 2024 一季度累计的营业收入为 **324.63 亿元**（合并口径）。,,1985.0,15330,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-010,M0,记忆3,换成伊利股份，其他不变。,请明确要查询哪个财务指标。,,2234.0,14169,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-011,M2,记忆3,那2030年呢？,以下请求项没有可发布的核实数据：600887 2030 Q1 营业收入（当前库没有该报告原件）。,,2047.0,14972,1,True,True,False,,,False,refusal,{'refusal': True},,,,False,False,True,True,False,False
+memory-011,M3,记忆3,那2030年呢？,以下请求项没有可发布的核实数据：600887 2030 Q1 营业收入（当前库没有该报告原件）。,,1781.0,15378,1,True,True,False,,,False,refusal,{'refusal': True},,,,False,False,True,True,False,False
+memory-011,M0,记忆3,那2030年呢？,"请补充要查询的公司和指标。
+
+请明确要查询哪家公司。
+
+请明确要查询哪个财务指标。",,1985.0,14160,1,False,False,False,,,False,incorrect,{'refusal': False},,,,False,False,False,False,False,False
+memory-011,M1,记忆3,那2030年呢？,请明确公司名称或股票代码。,,2593.0,14393,1,False,False,False,,,False,incorrect,{'refusal': False},,,,False,False,False,False,False,False
+memory-012,M3,记忆3,刚才2030年的那个数是多少？,,model_timeout,60047.0,,1,False,False,False,,,False,error,{'refusal': False},,,,False,False,False,False,False,False
+memory-012,M0,记忆3,刚才2030年的那个数是多少？,"请明确要查询哪家公司。
+
+请明确要查询哪个财务指标。",,3641.0,14171,1,False,False,False,,,False,incorrect,{'refusal': False},,,,False,False,False,False,False,False
+memory-012,M1,记忆3,刚才2030年的那个数是多少？,请明确公司名称或股票代码。,,3156.0,14442,1,False,False,False,,,False,incorrect,{'refusal': False},,,,False,False,False,False,False,False
+memory-012,M2,记忆3,刚才2030年的那个数是多少？,以下请求项没有可发布的核实数据：600887 2030 Q1 营业收入（当前库没有该报告原件）。,,2156.0,15048,1,True,True,False,,,False,refusal,{'refusal': True},,,,False,False,True,True,False,False
+memory-013,M0,记忆4,伊利股份2024年一季度合并营业收入，后面都用亿元并保留两位小数。,伊利股份 2024 一季度累计的营业收入为 **324.63 亿元**（合并口径）。,,2641.0,14278,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-013,M1,记忆4,伊利股份2024年一季度合并营业收入，后面都用亿元并保留两位小数。,伊利股份 2024 一季度累计的营业收入为 **324.63 亿元**（合并口径）。,,1922.0,14278,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-013,M2,记忆4,伊利股份2024年一季度合并营业收入，后面都用亿元并保留两位小数。,伊利股份 2024 一季度累计的营业收入为 **324.63 亿元**（合并口径）。,,1984.0,14278,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-013,M3,记忆4,伊利股份2024年一季度合并营业收入，后面都用亿元并保留两位小数。,伊利股份 2024 一季度累计的营业收入为 **324.63 亿元**（合并口径）。,,2032.0,14554,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-014,M1,记忆4,换成宁德时代，其他不变。,请明确要查询哪个财务指标。,,2031.0,14259,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-014,M2,记忆4,换成宁德时代，其他不变。,宁德时代 2024 一季度累计的营业收入为 **797.71 亿元**（合并口径）。,,2219.0,14914,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-014,M3,记忆4,换成宁德时代，其他不变。,宁德时代 2024 一季度累计的营业收入为 **797.71 亿元**（合并口径）。,,1875.0,15326,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-014,M0,记忆4,换成宁德时代，其他不变。,请明确要查询哪个财务指标。,,2203.0,14169,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-015,M2,记忆4,清空刚才的公司，查一季度营业收入。,"已清空公司，请补充要查询哪家公司的一季度营业收入。
+
+请明确要查询哪家公司。",,2062.0,14986,1,True,True,False,,,False,complete,{'clarify': True},,,,False,False,,True,False,False
+memory-015,M3,记忆4,清空刚才的公司，查一季度营业收入。,"已清空公司，请重新指定要查询的公司。
+
+请明确要查询哪家公司。",,2141.0,15414,1,True,True,False,,,False,complete,{'clarify': True},,,,False,False,,True,False,False
+memory-015,M0,记忆4,清空刚才的公司，查一季度营业收入。,"请补充要查询的公司。
+
+请明确要查询哪家公司。",,2547.0,14191,1,True,True,False,,,False,complete,{'clarify': True},,,,False,False,,True,False,False
+memory-015,M1,记忆4,清空刚才的公司，查一季度营业收入。,"请明确要查询哪家公司的一季度营业收入。
+
+请明确要查询哪家公司。",,4172.0,29038,2,True,True,False,,,False,complete,{'clarify': True},,,,False,False,,True,False,False
+memory-016,M3,记忆4,查伊利股份，2024年一季度，合并口径。,伊利股份 2024 一季度累计的营业收入为 **324.63 亿元**（合并口径）。,,2578.0,15673,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-016,M0,记忆4,查伊利股份，2024年一季度，合并口径。,请明确要查询哪个财务指标。,,6641.0,14215,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-016,M1,记忆4,查伊利股份，2024年一季度，合并口径。,伊利股份 2024 一季度累计的营业收入为 **324.63 亿元**（合并口径）。,,2843.0,14438,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-016,M2,记忆4,查伊利股份，2024年一季度，合并口径。,伊利股份 2024 一季度累计的营业收入为 **324.63 亿元**（合并口径）。,,2469.0,15254,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-017,M0,记忆5,宁德时代2024年一季度合并营业收入，后面都用亿元并保留两位小数。,宁德时代 2024 一季度累计的营业收入为 **797.71 亿元**（合并口径）。,,2094.0,14278,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-017,M1,记忆5,宁德时代2024年一季度合并营业收入，后面都用亿元并保留两位小数。,宁德时代 2024 一季度累计的营业收入为 **797.71 亿元**（合并口径）。,,5469.0,14278,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-017,M2,记忆5,宁德时代2024年一季度合并营业收入，后面都用亿元并保留两位小数。,宁德时代 2024 一季度累计的营业收入为 **797.71 亿元**（合并口径）。,,2328.0,14278,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-017,M3,记忆5,宁德时代2024年一季度合并营业收入，后面都用亿元并保留两位小数。,宁德时代 2024 一季度累计的营业收入为 **797.71 亿元**（合并口径）。,,2437.0,14554,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-018,M1,记忆5,加上比亚迪，比较一下。,请明确要查询哪个财务指标。,,2125.0,14339,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-018,M2,记忆5,加上比亚迪，比较一下。,"2024 一季度累计，宁德时代的营业收入低于比亚迪。
+
+| 公司 | 报告期 | 指标 | 口径 | 数值 | 单位 |
+|---|---|---|---|---:|---|
+| 宁德时代 | 2024 一季度累计 | 营业收入 | 合并 | 797.71 | 亿元 |
+| 比亚迪 | 2024 一季度累计 | 营业收入 | 合并 | 1,249.44 | 亿元 |",,2484.0,14933,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-018,M3,记忆5,加上比亚迪，比较一下。,"2024 一季度累计，宁德时代的营业收入低于比亚迪。
+
+| 公司 | 报告期 | 指标 | 口径 | 数值 | 单位 |
+|---|---|---|---|---:|---|
+| 宁德时代 | 2024 一季度累计 | 营业收入 | 合并 | 797.71 | 亿元 |
+| 比亚迪 | 2024 一季度累计 | 营业收入 | 合并 | 1,249.44 | 亿元 |",,1844.0,15345,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-018,M0,记忆5,加上比亚迪，比较一下。,请明确要查询哪个财务指标。,,1797.0,14173,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-019,M2,记忆5,只留比亚迪，不比较了，查归母净利润。,比亚迪 2024 一季度累计的归母净利润为 **45.69 亿元**（合并报表归属上市公司股东口径）。,,2031.0,15130,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-019,M3,记忆5,只留比亚迪，不比较了，查归母净利润。,比亚迪 2024 一季度累计的归母净利润为 **45.69 亿元**（合并报表归属上市公司股东口径）。,,2031.0,15553,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-019,M0,记忆5,只留比亚迪，不比较了，查归母净利润。,"比亚迪 2025 年报的归母净利润为 **3,261,902.20 万元**（合并报表归属上市公司股东口径）。",,3031.0,14214,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False}",,,,True,True,,False,True,True
+memory-019,M1,记忆5,只留比亚迪，不比较了，查归母净利润。,"比亚迪 2025 年报的归母净利润为 **3,261,902.20 万元**（合并报表归属上市公司股东口径）。",,2719.0,14342,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False}",,,,True,True,,False,True,True
+memory-020,M3,记忆5,换回营业收入。,"比亚迪 2024 一季度累计的营业收入为 **1,249.44 亿元**（合并口径）。",,5891.0,15531,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-020,M0,记忆5,换回营业收入。,请明确要查询哪家公司。,,2156.0,14144,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-020,M1,记忆5,换回营业收入。,请明确要查询哪家公司。,,1718.0,14330,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-020,M2,记忆5,换回营业收入。,"比亚迪 2024 一季度累计的营业收入为 **1,249.44 亿元**（合并口径）。",,1719.0,15096,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-021,M0,记忆1,比亚迪2024年一季度合并营业收入，后面都用亿元并保留两位小数。,"比亚迪 2024 一季度累计的营业收入为 **1,249.44 亿元**（合并口径）。",,1922.0,14276,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-021,M1,记忆1,比亚迪2024年一季度合并营业收入，后面都用亿元并保留两位小数。,"比亚迪 2024 一季度累计的营业收入为 **1,249.44 亿元**（合并口径）。",,1688.0,14276,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-021,M2,记忆1,比亚迪2024年一季度合并营业收入，后面都用亿元并保留两位小数。,"比亚迪 2024 一季度累计的营业收入为 **1,249.44 亿元**（合并口径）。",,2093.0,14276,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-021,M3,记忆1,比亚迪2024年一季度合并营业收入，后面都用亿元并保留两位小数。,"比亚迪 2024 一季度累计的营业收入为 **1,249.44 亿元**（合并口径）。",,1953.0,14552,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-022,M1,记忆1,换成立讯精密，其他不变。,请明确要查询哪个财务指标。,,1484.0,14261,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-022,M2,记忆1,换成立讯精密，其他不变。,立讯精密 2024 一季度累计的营业收入为 **524.07 亿元**（合并口径）。,,2063.0,14922,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-022,M3,记忆1,换成立讯精密，其他不变。,立讯精密 2024 一季度累计的营业收入为 **524.07 亿元**（合并口径）。,,1844.0,15328,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-022,M0,记忆1,换成立讯精密，其他不变。,,model_timeout,60031.0,,1,False,False,False,False,False,False,error,"{'numeric': False, 'identity': False}",,,,False,False,,False,False,False
+memory-023,M2,记忆1,这一轮改用万元，保留三位小数。,"立讯精密 2024 一季度累计的营业收入为 **5,240,677.558 万元**（合并口径）。",,1687.0,14994,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-023,M3,记忆1,这一轮改用万元，保留三位小数。,"立讯精密 2024 一季度累计的营业收入为 **5,240,677.558 万元**（合并口径）。",,1922.0,15402,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-023,M0,记忆1,这一轮改用万元，保留三位小数。,"请明确要查询哪家公司。
+
+请明确要查询哪个财务指标。",,1984.0,14163,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-023,M1,记忆1,这一轮改用万元，保留三位小数。,"请明确要查询哪家公司。
+
+请明确要查询哪个财务指标。",,1688.0,14304,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-024,M3,记忆1,改查归母净利润，恢复之前的单位和精度。,立讯精密 2024 一季度累计的归母净利润为 **24.71 亿元**（合并报表归属上市公司股东口径）。,,1844.0,15480,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-024,M0,记忆1,改查归母净利润，恢复之前的单位和精度。,"当前没有唯一可恢复的财务任务，请明确公司、指标和报告期。
+
+请明确要查询哪家公司。",,1578.0,14173,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-024,M1,记忆1,改查归母净利润，恢复之前的单位和精度。,请明确要查询哪家公司。,,3250.0,28989,2,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-024,M2,记忆1,改查归母净利润，恢复之前的单位和精度。,立讯精密 2024 一季度累计的归母净利润为 **24.71 亿元**（合并报表归属上市公司股东口径）。,,1672.0,15069,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-025,M0,记忆2,立讯精密2024年一季度合并营业收入，后面都用亿元并保留两位小数。,立讯精密 2024 一季度累计的营业收入为 **524.07 亿元**（合并口径）。,,1796.0,14280,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-025,M1,记忆2,立讯精密2024年一季度合并营业收入，后面都用亿元并保留两位小数。,立讯精密 2024 一季度累计的营业收入为 **524.07 亿元**（合并口径）。,,2078.0,14280,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-025,M2,记忆2,立讯精密2024年一季度合并营业收入，后面都用亿元并保留两位小数。,立讯精密 2024 一季度累计的营业收入为 **524.07 亿元**（合并口径）。,,1688.0,14280,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-025,M3,记忆2,立讯精密2024年一季度合并营业收入，后面都用亿元并保留两位小数。,立讯精密 2024 一季度累计的营业收入为 **524.07 亿元**（合并口径）。,,1750.0,14556,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-026,M1,记忆2,换成美的集团，其他不变。,请明确要查询哪个财务指标。,,1593.0,14261,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-026,M2,记忆2,换成美的集团，其他不变。,"美的集团 2024 一季度累计的营业收入为 **1,061.02 亿元**（合并口径）。",,2047.0,14930,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-026,M3,记忆2,换成美的集团，其他不变。,"美的集团 2024 一季度累计的营业收入为 **1,061.02 亿元**（合并口径）。",,1625.0,15334,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-026,M0,记忆2,换成美的集团，其他不变。,请明确要查询哪个财务指标。,,1469.0,14169,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-027,M2,记忆2,插问一句，什么是毛利率？,毛利率：毛利额占营业收入的比例，表示每单位收入扣除营业成本后留下的比例；它是比率，毛利额是金额。,,1578.0,14981,1,,True,True,,,False,pending,{'definition': True},,,,,False,,True,False,False
+memory-027,M3,记忆2,插问一句，什么是毛利率？,毛利率：毛利额占营业收入的比例，表示每单位收入扣除营业成本后留下的比例；它是比率，毛利额是金额。,,3610.0,30859,2,,True,True,,,False,pending,{'definition': True},,,,,False,,True,False,False
+memory-027,M0,记忆2,插问一句，什么是毛利率？,毛利率：毛利额占营业收入的比例，表示每单位收入扣除营业成本后留下的比例；它是比率，毛利额是金额。,,1875.0,14160,1,,True,True,,,False,pending,{'definition': True},,,,,False,,True,False,False
+memory-027,M1,记忆2,插问一句，什么是毛利率？,毛利率：毛利额占营业收入的比例，表示每单位收入扣除营业成本后留下的比例；它是比率，毛利额是金额。,,1625.0,14292,1,,True,True,,,False,pending,{'definition': True},,,,,False,,True,False,False
+memory-028,M3,记忆2,回到刚才那家公司的营业收入，沿用原来的条件。,"美的集团 2024 一季度累计的营业收入为 **1,061.02 亿元**（合并口径）。",,1609.0,15482,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-028,M0,记忆2,回到刚才那家公司的营业收入，沿用原来的条件。,"当前没有唯一可恢复的财务任务，请明确公司、指标和报告期。
+
+请明确要查询哪家公司。
+
+请明确要查询哪个财务指标。",,1610.0,14168,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-028,M1,记忆2,回到刚才那家公司的营业收入，沿用原来的条件。,"当前没有唯一可恢复的财务任务，请明确公司、指标和报告期。
+
+这次“刚才那家公司”指哪家公司？请明确公司名称或股票代码。
+
+请明确要查询哪个财务指标。",,4234.0,29169,2,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-028,M2,记忆2,回到刚才那家公司的营业收入，沿用原来的条件。,"美的集团 2024 一季度累计的营业收入为 **1,061.02 亿元**（合并口径）。",,1984.0,15085,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-029,M0,记忆3,美的集团2024年一季度合并营业收入，后面都用亿元并保留两位小数。,"美的集团 2024 一季度累计的营业收入为 **1,061.02 亿元**（合并口径）。",,1641.0,14278,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-029,M1,记忆3,美的集团2024年一季度合并营业收入，后面都用亿元并保留两位小数。,"美的集团 2024 一季度累计的营业收入为 **1,061.02 亿元**（合并口径）。",,1921.0,14278,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-029,M2,记忆3,美的集团2024年一季度合并营业收入，后面都用亿元并保留两位小数。,"美的集团 2024 一季度累计的营业收入为 **1,061.02 亿元**（合并口径）。",,1797.0,14278,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-029,M3,记忆3,美的集团2024年一季度合并营业收入，后面都用亿元并保留两位小数。,"美的集团 2024 一季度累计的营业收入为 **1,061.02 亿元**（合并口径）。",,1812.0,14554,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-030,M1,记忆3,换成贵州茅台，其他不变。,请明确要查询哪个财务指标。,,1672.0,14261,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-030,M2,记忆3,换成贵州茅台，其他不变。,贵州茅台 2024 一季度累计的营业收入为 **457.76 亿元**（合并口径）。,,1812.0,14920,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-030,M3,记忆3,换成贵州茅台，其他不变。,贵州茅台 2024 一季度累计的营业收入为 **457.76 亿元**（合并口径）。,,1704.0,15328,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-030,M0,记忆3,换成贵州茅台，其他不变。,请明确要查询哪个财务指标。,,1453.0,14169,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-031,M2,记忆3,那2030年呢？,以下请求项没有可发布的核实数据：600519 2030 Q1 营业收入（当前库没有该报告原件）。,,1610.0,14969,1,True,True,False,,,False,refusal,{'refusal': True},,,,False,False,True,True,False,False
+memory-031,M3,记忆3,那2030年呢？,以下请求项没有可发布的核实数据：600519 2030 Q1 营业收入（当前库没有该报告原件）。,,1718.0,15377,1,True,True,False,,,False,refusal,{'refusal': True},,,,False,False,True,True,False,False
+memory-031,M0,记忆3,那2030年呢？,"请补充要查询的公司和指标。
+
+请明确要查询哪家公司。
+
+请明确要查询哪个财务指标。",,1766.0,14161,1,False,False,False,,,False,incorrect,{'refusal': False},,,,False,False,False,False,False,False
+memory-031,M1,记忆3,那2030年呢？,请明确公司名称或股票代码。,,2250.0,14390,1,False,False,False,,,False,incorrect,{'refusal': False},,,,False,False,False,False,False,False
+memory-032,M3,记忆3,刚才2030年的那个数是多少？,以下请求项没有可发布的核实数据：600519 2030 Q1 营业收入（当前库没有该报告原件）。,,2031.0,15452,1,True,True,False,,,False,refusal,{'refusal': True},,,,False,False,True,True,False,False
+memory-032,M0,记忆3,刚才2030年的那个数是多少？,"请明确要查询哪家公司。
+
+请明确要查询哪个财务指标。",,1687.0,14171,1,False,False,False,,,False,incorrect,{'refusal': False},,,,False,False,False,False,False,False
+memory-032,M1,记忆3,刚才2030年的那个数是多少？,请明确公司名称或股票代码。,,1797.0,14432,1,False,False,False,,,False,incorrect,{'refusal': False},,,,False,False,False,False,False,False
+memory-032,M2,记忆3,刚才2030年的那个数是多少？,以下请求项没有可发布的核实数据：600519 2030 Q1 营业收入（当前库没有该报告原件）。,,1781.0,15044,1,True,True,False,,,False,refusal,{'refusal': True},,,,False,False,True,True,False,False
+memory-033,M0,记忆4,贵州茅台2024年一季度合并营业收入，后面都用亿元并保留两位小数。,贵州茅台 2024 一季度累计的营业收入为 **457.76 亿元**（合并口径）。,,1703.0,14278,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-033,M1,记忆4,贵州茅台2024年一季度合并营业收入，后面都用亿元并保留两位小数。,贵州茅台 2024 一季度累计的营业收入为 **457.76 亿元**（合并口径）。,,2125.0,14278,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-033,M2,记忆4,贵州茅台2024年一季度合并营业收入，后面都用亿元并保留两位小数。,贵州茅台 2024 一季度累计的营业收入为 **457.76 亿元**（合并口径）。,,1828.0,14278,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-033,M3,记忆4,贵州茅台2024年一季度合并营业收入，后面都用亿元并保留两位小数。,贵州茅台 2024 一季度累计的营业收入为 **457.76 亿元**（合并口径）。,,2031.0,14554,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-034,M1,记忆4,换成长江电力，其他不变。,请明确要查询哪个财务指标。,,1625.0,14260,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-034,M2,记忆4,换成长江电力，其他不变。,长江电力 2024 一季度累计的营业收入为 **156.41 亿元**（合并口径）。,,1766.0,14923,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-034,M3,记忆4,换成长江电力，其他不变。,长江电力 2024 一季度累计的营业收入为 **156.41 亿元**（合并口径）。,,1921.0,15329,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-034,M0,记忆4,换成长江电力，其他不变。,请明确要查询哪个财务指标。,,2313.0,14170,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-035,M2,记忆4,清空刚才的公司，查一季度营业收入。,"请补充要查询的公司名称或代码。
+
+请明确要查询哪家公司。",,1735.0,14978,1,True,True,False,,,False,complete,{'clarify': True},,,,False,False,,True,False,False
+memory-035,M3,记忆4,清空刚才的公司，查一季度营业收入。,"已清空公司，请重新指定要查询的公司。
+
+请明确要查询哪家公司。",,2140.0,15413,1,True,True,False,,,False,complete,{'clarify': True},,,,False,False,,True,False,False
+memory-035,M0,记忆4,清空刚才的公司，查一季度营业收入。,"请说明要查询哪家公司的一季度营业收入。
+
+请明确要查询哪家公司。",,1703.0,14195,1,True,True,False,,,False,complete,{'clarify': True},,,,False,False,,True,False,False
+memory-035,M1,记忆4,清空刚才的公司，查一季度营业收入。,"请明确要查询哪家公司的一季度营业收入。
+
+请明确要查询哪家公司。",,2047.0,14386,1,True,True,False,,,False,complete,{'clarify': True},,,,False,False,,True,False,False
+memory-036,M3,记忆4,查贵州茅台，2024年一季度，合并口径。,贵州茅台 2024 一季度累计的营业收入为 **457.76 亿元**（合并口径）。,,1562.0,15672,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-036,M0,记忆4,查贵州茅台，2024年一季度，合并口径。,请明确要查询哪个财务指标。,,1703.0,14215,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-036,M1,记忆4,查贵州茅台，2024年一季度，合并口径。,请明确要查询哪个财务指标。,,1781.0,14422,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-036,M2,记忆4,查贵州茅台，2024年一季度，合并口径。,贵州茅台 2024 一季度累计的营业收入为 **457.76 亿元**（合并口径）。,,1625.0,15246,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-037,M0,记忆5,长江电力2024年一季度合并营业收入，后面都用亿元并保留两位小数。,长江电力 2024 一季度累计的营业收入为 **156.41 亿元**（合并口径）。,,1719.0,14278,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-037,M1,记忆5,长江电力2024年一季度合并营业收入，后面都用亿元并保留两位小数。,长江电力 2024 一季度累计的营业收入为 **156.41 亿元**（合并口径）。,,2172.0,14278,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-037,M2,记忆5,长江电力2024年一季度合并营业收入，后面都用亿元并保留两位小数。,长江电力 2024 一季度累计的营业收入为 **156.41 亿元**（合并口径）。,,1750.0,14278,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-037,M3,记忆5,长江电力2024年一季度合并营业收入，后面都用亿元并保留两位小数。,长江电力 2024 一季度累计的营业收入为 **156.41 亿元**（合并口径）。,,1812.0,14554,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,,False,
+memory-038,M1,记忆5,加上三一重工，比较一下。,请明确要查询哪个财务指标。,,1968.0,14321,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-038,M2,记忆5,加上三一重工，比较一下。,"2024 一季度累计，长江电力的营业收入低于三一重工。
+
+| 公司 | 报告期 | 指标 | 口径 | 数值 | 单位 |
+|---|---|---|---|---:|---|
+| 长江电力 | 2024 一季度累计 | 营业收入 | 合并 | 156.41 | 亿元 |
+| 三一重工 | 2024 一季度累计 | 营业收入 | 合并 | 176.62 | 亿元 |",,1625.0,14927,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-038,M3,记忆5,加上三一重工，比较一下。,"2024 一季度累计，长江电力的营业收入低于三一重工。
+
+| 公司 | 报告期 | 指标 | 口径 | 数值 | 单位 |
+|---|---|---|---|---:|---|
+| 长江电力 | 2024 一季度累计 | 营业收入 | 合并 | 156.41 | 亿元 |
+| 三一重工 | 2024 一季度累计 | 营业收入 | 合并 | 176.62 | 亿元 |",,1797.0,15357,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-038,M0,记忆5,加上三一重工，比较一下。,"请说明要与三一重工比较的公司、指标和期间。
+
+请明确要查询哪个财务指标。",,1766.0,14202,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-039,M2,记忆5,只留三一重工，不比较了，查归母净利润。,三一重工 2024 一季度累计的归母净利润为 **15.80 亿元**（合并报表归属上市公司股东口径）。,,1734.0,15134,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-039,M3,记忆5,只留三一重工，不比较了，查归母净利润。,三一重工 2024 一季度累计的归母净利润为 **15.80 亿元**（合并报表归属上市公司股东口径）。,,1734.0,15570,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-039,M0,记忆5,只留三一重工，不比较了，查归母净利润。,"三一重工 2025 年报的归母净利润为 **840,805.70 万元**（合并报表归属上市公司股东口径）。",,2657.0,14208,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False}",,,,True,True,,False,True,True
+memory-039,M1,记忆5,只留三一重工，不比较了，查归母净利润。,"三一重工 2025 年报的归母净利润为 **840,805.70 万元**（合并报表归属上市公司股东口径）。",,1734.0,14351,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False}",,,,True,True,,False,True,True
+memory-040,M3,记忆5,换回营业收入。,三一重工 2024 一季度累计的营业收入为 **176.62 亿元**（合并口径）。,,1578.0,15541,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False
+memory-040,M0,记忆5,换回营业收入。,请明确要查询哪家公司。,,1781.0,14144,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-040,M1,记忆5,换回营业收入。,请明确要查询哪家公司。,,1750.0,14365,1,False,False,False,False,False,False,incorrect,"{'numeric': False, 'identity': False, 'delivery': False}",,,,False,False,,False,False,False
+memory-040,M2,记忆5,换回营业收入。,三一重工 2024 一季度累计的营业收入为 **176.62 亿元**（合并口径）。,,1828.0,15088,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True}",,,,False,False,,True,False,False

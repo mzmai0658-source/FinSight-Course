@@ -1,0 +1,126 @@
+{
+  "kind": "retrieval",
+  "run_id": "retrieval-v31",
+  "model": "deepseek-flash",
+  "embedding": "text-embedding-v4",
+  "version": "caaa851bfac89f33498e0c8c4569582214a048b45c05dc49a173090889202b6a",
+  "scorer_version": "3.1",
+  "version_label": "course-base-v1",
+  "source": "c953934acf37b900821611116b864af3ef884c71744abf78b57012ea16b173cf",
+  "scorer": "37f5ecef8e64dfb42a241cc70b75eea16b1e4606a6e8a9f2d8cc7259e9f8d3e3",
+  "dataset": "78f32bba0bbcf05d4e55a410d19d1d6a68ca12c210bf487766fa60df6b2feb01",
+  "total": 120,
+  "temperature": 0,
+  "max_tokens": 3072,
+  "thinking": false,
+  "tuning": "e59dfd933e540dea49e02718f8a88f446de245b54a5c8b5c62deacb3e416dbcd",
+  "started": "2026-12-15T11:04:07+00:00",
+  "groups": [
+    {
+      "mode": "bm25",
+      "n": 30,
+      "errors": 0,
+      "mean_ms": 1.75,
+      "p50": 1.648,
+      "p95": 2.656,
+      "tokens": 0,
+      "calls": 0,
+      "pending": 0,
+      "recall10": 0.9,
+      "mrr10": 0.698333,
+      "recall5": 0.866667,
+      "hit5": 0.866667,
+      "complete": 0.9,
+      "outcomes": {
+        "complete": 27,
+        "incorrect": 3
+      },
+      "dialogue": null,
+      "categories": {
+        "经营与变动": 0.8,
+        "风险": 0.9,
+        "研发": 1.0
+      }
+    },
+    {
+      "mode": "dense",
+      "n": 30,
+      "errors": 0,
+      "mean_ms": 1632.76,
+      "p50": 1532.462,
+      "p95": 2249.81,
+      "tokens": 0,
+      "calls": 0,
+      "pending": 0,
+      "recall10": 0.066667,
+      "mrr10": 0.044444,
+      "recall5": 0.066667,
+      "hit5": 0.066667,
+      "complete": 0.066667,
+      "outcomes": {
+        "incorrect": 28,
+        "complete": 2
+      },
+      "dialogue": null,
+      "categories": {
+        "经营与变动": 0.1,
+        "风险": 0.1,
+        "研发": 0.0
+      }
+    },
+    {
+      "mode": "hybrid",
+      "n": 30,
+      "errors": 0,
+      "mean_ms": 1634.56,
+      "p50": 1534.422,
+      "p95": 2253.811,
+      "tokens": 0,
+      "calls": 0,
+      "pending": 0,
+      "recall10": 0.3,
+      "mrr10": 0.10119,
+      "recall5": 0.2,
+      "hit5": 0.2,
+      "complete": 0.3,
+      "outcomes": {
+        "incorrect": 21,
+        "complete": 9
+      },
+      "dialogue": null,
+      "categories": {
+        "经营与变动": 0.5,
+        "风险": 0.1,
+        "研发": 0.3
+      }
+    },
+    {
+      "mode": "improved",
+      "n": 30,
+      "errors": 0,
+      "mean_ms": 1636.49,
+      "p50": 1535.498,
+      "p95": 2257.254,
+      "tokens": 0,
+      "calls": 0,
+      "pending": 0,
+      "recall10": 0.966667,
+      "mrr10": 0.726984,
+      "recall5": 0.9,
+      "hit5": 0.9,
+      "complete": 0.966667,
+      "outcomes": {
+        "complete": 29,
+        "incorrect": 1
+      },
+      "dialogue": null,
+      "categories": {
+        "经营与变动": 0.9,
+        "风险": 1.0,
+        "研发": 1.0
+      }
+    }
+  ],
+  "updated": "2026-12-15T11:05:23+00:00",
+  "count": 120
+}

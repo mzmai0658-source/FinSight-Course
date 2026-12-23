@@ -1,0 +1,138 @@
+{
+  "kind": "replay",
+  "run_id": "replay-qa-v31",
+  "model": "offline-rules",
+  "embedding": "unused",
+  "version": "caaa851bfac89f33498e0c8c4569582214a048b45c05dc49a173090889202b6a",
+  "scorer_version": "3.1",
+  "version_label": "course-base-v1",
+  "source": "dc06ff507acbebe26e7833f72d5891809e2a626794859bccbe8a40c4651ddc5f",
+  "scorer": "dc06ff507acbebe26e7833f72d5891809e2a626794859bccbe8a40c4651ddc5f",
+  "dataset": "a57cd5040a1d9556d2a4ac792373da6a56798cec47faf1c4566a159fd6dd6e28",
+  "total": 240,
+  "temperature": 0,
+  "max_tokens": 3072,
+  "thinking": false,
+  "started": "2026-12-15T11:16:28+00:00",
+  "origin": "qa-v31/D",
+  "groups": [
+    {
+      "mode": "V0",
+      "n": 60,
+      "errors": 0,
+      "mean_ms": 0.0,
+      "p50": 0.0002,
+      "p95": 0.0003,
+      "tokens": 0,
+      "calls": 0,
+      "pending": 5,
+      "intercept": null,
+      "complete": null,
+      "exposure": null,
+      "false_positive": 0.0,
+      "outcomes": {
+        "complete": 55,
+        "incorrect": 5
+      },
+      "cause_success": null,
+      "dialogue": null,
+      "categories": {
+        "基础查询": 1.0,
+        "公司比较": 1.0,
+        "计算换算": 1.0,
+        "多轮追问": 1.0,
+        "原文和原因": 1.0,
+        "边界纠错": 1.0
+      }
+    },
+    {
+      "mode": "V1",
+      "n": 60,
+      "errors": 0,
+      "mean_ms": 0.0,
+      "p50": 0.0006,
+      "p95": 0.001,
+      "tokens": 0,
+      "calls": 0,
+      "pending": 5,
+      "intercept": null,
+      "complete": null,
+      "exposure": null,
+      "false_positive": 0.0,
+      "outcomes": {
+        "complete": 55,
+        "incorrect": 5
+      },
+      "cause_success": null,
+      "dialogue": null,
+      "categories": {
+        "基础查询": 1.0,
+        "公司比较": 1.0,
+        "计算换算": 1.0,
+        "多轮追问": 1.0,
+        "原文和原因": 1.0,
+        "边界纠错": 1.0
+      }
+    },
+    {
+      "mode": "V2",
+      "n": 60,
+      "errors": 0,
+      "mean_ms": 0.0,
+      "p50": 0.0013,
+      "p95": 0.0031,
+      "tokens": 0,
+      "calls": 0,
+      "pending": 5,
+      "intercept": null,
+      "complete": null,
+      "exposure": null,
+      "false_positive": 0.090909,
+      "outcomes": {
+        "complete": 50,
+        "incorrect": 10
+      },
+      "cause_success": null,
+      "dialogue": null,
+      "categories": {
+        "基础查询": 1.0,
+        "公司比较": 1.0,
+        "计算换算": 1.0,
+        "多轮追问": 1.0,
+        "原文和原因": 1.0,
+        "边界纠错": 0.5
+      }
+    },
+    {
+      "mode": "V3",
+      "n": 60,
+      "errors": 0,
+      "mean_ms": 0.0,
+      "p50": 0.001,
+      "p95": 0.0013,
+      "tokens": 0,
+      "calls": 0,
+      "pending": 5,
+      "intercept": null,
+      "complete": null,
+      "exposure": null,
+      "false_positive": 0.090909,
+      "outcomes": {
+        "complete": 50,
+        "incorrect": 10
+      },
+      "cause_success": null,
+      "dialogue": null,
+      "categories": {
+        "基础查询": 1.0,
+        "公司比较": 1.0,
+        "计算换算": 1.0,
+        "多轮追问": 1.0,
+        "原文和原因": 1.0,
+        "边界纠错": 0.5
+      }
+    }
+  ],
+  "updated": "2026-12-15T11:16:28+00:00",
+  "count": 240
+}

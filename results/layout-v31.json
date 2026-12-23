@@ -1,0 +1,411 @@
+{
+  "visits": [
+    {
+      "name": "login",
+      "width": 1920,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "login",
+      "width": 1366,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "login",
+      "width": 1280,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "login",
+      "width": 768,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "login",
+      "width": 390,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "market",
+      "width": 1920,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "market",
+      "width": 1366,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "market",
+      "width": 1280,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "market",
+      "width": 768,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "market",
+      "width": 390,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "company",
+      "width": 1920,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "company",
+      "width": 1366,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "company",
+      "width": 1280,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "company",
+      "width": 768,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "company",
+      "width": 390,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "reports",
+      "width": 1920,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "reports",
+      "width": 1366,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "reports",
+      "width": 1280,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "reports",
+      "width": 768,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "reports",
+      "width": 390,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "admin",
+      "width": 1920,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "admin",
+      "width": 1366,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "admin",
+      "width": 1280,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "admin",
+      "width": 768,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "admin",
+      "width": 390,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "experiments",
+      "width": 1920,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "experiments",
+      "width": 1366,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "experiments",
+      "width": 1280,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "experiments",
+      "width": 768,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "experiments",
+      "width": 390,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "paired",
+      "width": 1920,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "paired",
+      "width": 1366,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "paired",
+      "width": 1280,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "paired",
+      "width": 768,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "paired",
+      "width": 390,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "分组柱状图",
+      "width": 1366,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "分组柱状图",
+      "width": 390,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "能力雷达图",
+      "width": 1366,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "能力雷达图",
+      "width": 390,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "成本散点图",
+      "width": 1366,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "成本散点图",
+      "width": 390,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "错误堆叠图",
+      "width": 1366,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "错误堆叠图",
+      "width": 390,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "训练曲线",
+      "width": 1366,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "训练曲线",
+      "width": 390,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "逐轮折线图",
+      "width": 1366,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "逐轮折线图",
+      "width": 390,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "题型热力图",
+      "width": 1366,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "题型热力图",
+      "width": 390,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "BERT 混淆矩阵",
+      "width": 1366,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "BERT 混淆矩阵",
+      "width": 390,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "耗时箱线图",
+      "width": 1366,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "耗时箱线图",
+      "width": 390,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "workspace",
+      "width": 1920,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "workspace",
+      "width": 1366,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "workspace",
+      "width": 1280,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "workspace",
+      "width": 768,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    },
+    {
+      "name": "workspace",
+      "width": 390,
+      "overflow": 0,
+      "blank": false,
+      "clippedCharts": 0
+    }
+  ],
+  "errors": []
+}

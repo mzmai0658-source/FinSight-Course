@@ -1,0 +1,29 @@
+{
+  "multi": {
+    "passed": false,
+    "n": 40,
+    "pending": true,
+    "rate_change": 0.0,
+    "p95_change": 0.419132,
+    "new_errors": [],
+    "reason": "待人工复核、效果与耗时未达标"
+  },
+  "route": {
+    "passed": false,
+    "n": 40,
+    "pending": false,
+    "rate_change": 0.0,
+    "p95_change": 3.486515,
+    "new_errors": [],
+    "reason": "没有样本通过 BERT 快速路由门槛、意图标签尚未全部复核、效果与耗时未达标"
+  },
+  "joint": {
+    "passed": false,
+    "reason": "两项独立验收通过后再进行联合回归"
+  },
+  "improved": {
+    "passed": false,
+    "recall_threshold": true,
+    "reason": "须用同题问答确认无新增无依据解释，检索命中不能代替证据审核"
+  }
+}

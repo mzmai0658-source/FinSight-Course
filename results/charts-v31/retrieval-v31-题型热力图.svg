@@ -1,0 +1,77 @@
+<svg width="1188" height="385" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="full" viewBox="0 0 1188 385">
+<rect width="1188" height="385" x="0" y="0" fill="#fff"></rect>
+<path d="M68.5 334.1398L68.5 100" fill="none" stroke="#54555a" stroke-linecap="round" class="zr6-cls-72"></path>
+<path d="M68.2788 334.5L1170 334.5" fill="none" stroke="#54555a" stroke-linecap="round" class="zr6-cls-72"></path>
+<text dominant-baseline="central" text-anchor="end" style="font-size:11px;font-family:Microsoft YaHei;" transform="translate(60.2788 304.8723)" fill="#54555a">bm25</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:11px;font-family:Microsoft YaHei;" transform="translate(60.2788 246.3374)" fill="#54555a">dense</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:11px;font-family:Microsoft YaHei;" transform="translate(60.2788 187.8024)" fill="#54555a">hybrid</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:11px;font-family:Microsoft YaHei;" transform="translate(60.2788 129.2675)" fill="#54555a">improved</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:11px;font-family:Microsoft YaHei;" transform="matrix(0.966,-0.259,0.259,0.966,251.899,342.1398)" fill="#54555a">经营与变动</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:11px;font-family:Microsoft YaHei;" transform="matrix(0.966,-0.259,0.259,0.966,619.1394,342.1398)" fill="#54555a">风险</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:11px;font-family:Microsoft YaHei;" transform="matrix(0.966,-0.259,0.259,0.966,986.3798,342.1398)" fill="#54555a">研发</text>
+<path d="M68.0288 275.3548l367.7404 0l0 59.0349l-367.7404 0Z" fill="rgb(80,125,203)" class="zr6-cls-73"></path>
+<path d="M435.2692 275.3548l367.7404 0l0 59.0349l-367.7404 0Z" fill="rgb(60,108,193)" class="zr6-cls-74"></path>
+<path d="M802.5096 275.3548l367.7404 0l0 59.0349l-367.7404 0Z" fill="rgb(39,91,183)" class="zr6-cls-75"></path>
+<path d="M68.0288 216.8199l367.7404 0l0 59.0349l-367.7404 0Z" fill="rgb(222,233,250)" class="zr6-cls-76"></path>
+<path d="M435.2692 216.8199l367.7404 0l0 59.0349l-367.7404 0Z" fill="rgb(222,233,250)" class="zr6-cls-76"></path>
+<path d="M802.5096 216.8199l367.7404 0l0 59.0349l-367.7404 0Z" fill="rgb(242,247,255)" class="zr6-cls-77"></path>
+<path d="M68.0288 158.2849l367.7404 0l0 59.0349l-367.7404 0Z" fill="rgb(142,175,232)" class="zr6-cls-78"></path>
+<path d="M435.2692 158.2849l367.7404 0l0 59.0349l-367.7404 0Z" fill="rgb(222,233,250)" class="zr6-cls-76"></path>
+<path d="M802.5096 158.2849l367.7404 0l0 59.0349l-367.7404 0Z" fill="rgb(182,204,241)" class="zr6-cls-79"></path>
+<path d="M68.0288 99.75l367.7404 0l0 59.0349l-367.7404 0Z" fill="rgb(60,108,193)" class="zr6-cls-74"></path>
+<path d="M435.2692 99.75l367.7404 0l0 59.0349l-367.7404 0Z" fill="rgb(39,91,183)" class="zr6-cls-75"></path>
+<path d="M802.5096 99.75l367.7404 0l0 59.0349l-367.7404 0Z" fill="rgb(39,91,183)" class="zr6-cls-75"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:11px;font-family:Microsoft YaHei;" transform="translate(251.899 304.8723)" fill="#eee" stroke="rgb(80,125,203)" stroke-width="2" paint-order="stroke" stroke-miterlimit="2">80</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:11px;font-family:Microsoft YaHei;" transform="translate(619.1394 304.8723)" fill="#eee" stroke="rgb(60,108,193)" stroke-width="2" paint-order="stroke" stroke-miterlimit="2">90</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:11px;font-family:Microsoft YaHei;" transform="translate(986.3798 304.8723)" fill="#eee" stroke="rgb(39,91,183)" stroke-width="2" paint-order="stroke" stroke-miterlimit="2">100</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:11px;font-family:Microsoft YaHei;" transform="translate(251.899 246.3374)" fill="#333">10</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:11px;font-family:Microsoft YaHei;" transform="translate(619.1394 246.3374)" fill="#333">10</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:11px;font-family:Microsoft YaHei;" transform="translate(986.3798 246.3374)" fill="#333">0</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:11px;font-family:Microsoft YaHei;" transform="translate(251.899 187.8024)" fill="#333">50</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:11px;font-family:Microsoft YaHei;" transform="translate(619.1394 187.8024)" fill="#333">10</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:11px;font-family:Microsoft YaHei;" transform="translate(986.3798 187.8024)" fill="#333">30</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:11px;font-family:Microsoft YaHei;" transform="translate(251.899 129.2675)" fill="#eee" stroke="rgb(60,108,193)" stroke-width="2" paint-order="stroke" stroke-miterlimit="2">90</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:11px;font-family:Microsoft YaHei;" transform="translate(619.1394 129.2675)" fill="#eee" stroke="rgb(39,91,183)" stroke-width="2" paint-order="stroke" stroke-miterlimit="2">100</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:11px;font-family:Microsoft YaHei;" transform="translate(986.3798 129.2675)" fill="#eee" stroke="rgb(39,91,183)" stroke-width="2" paint-order="stroke" stroke-miterlimit="2">100</text>
+<path d="M-5 -12.5l10 0l0 25l-10 0Z" transform="translate(594 69.5)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#b7b9be" stroke-width="0" class="zr6-cls-72"></path>
+<path d="M-5 -5l1183 0l0 51l-1183 0Z" transform="translate(5 5)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#3c3c41" stroke-width="0" class="zr6-cls-72"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:15px;font-family:Microsoft YaHei;font-weight:bold;" xml:space="preserve" y="7.5" transform="translate(5 5)" fill="#14294a">题型热力图 · 程序初评</text>
+<path d="M0 25l1173 0l0 16l-1173 0Z" transform="translate(5 5)" fill="none" class="zr6-cls-72"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:11px;font-family:Microsoft YaHei;" xml:space="preserve" y="33" transform="translate(5 5)" fill="#86878c">n=120 · course-base-v1 · text-embedding-v4 · 2026/12/15 19:04:07</text>
+<style ><![CDATA[
+.zr6-cls-72:hover {
+pointer-events:none;
+}
+.zr6-cls-73:hover {
+cursor:pointer;
+fill:rgba(88,137,223,1);
+}
+.zr6-cls-74:hover {
+cursor:pointer;
+fill:rgba(66,118,212,1);
+}
+.zr6-cls-75:hover {
+cursor:pointer;
+fill:rgba(42,100,201,1);
+}
+.zr6-cls-76:hover {
+cursor:pointer;
+fill:rgba(244,255,255,1);
+}
+.zr6-cls-77:hover {
+cursor:pointer;
+fill:rgba(255,255,255,1);
+}
+.zr6-cls-78:hover {
+cursor:pointer;
+fill:rgba(156,192,255,1);
+}
+.zr6-cls-79:hover {
+cursor:pointer;
+fill:rgba(200,224,255,1);
+}
+
+]]>
+
+</style>
+</svg>

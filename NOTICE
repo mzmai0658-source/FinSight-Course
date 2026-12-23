@@ -1,0 +1,21 @@
+FinSight 财报证据助手
+Copyright 2026 FinSight contributors
+
+Original FinSight source files are licensed under Apache License 2.0.
+This license does not replace third-party or combined-work obligations.
+
+The current runtime uses DeepSeek cloud generation, remote PaddleOCR, and
+DashScope text-embedding-v4 vectors stored in Chroma. Model weights,
+third-party binaries, private credentials, real PDFs and OCR are not
+redistributed in the source ZIP. Historical BGE compatibility is explicit,
+never a fallback. See docs/THIRD_PARTY.md.
+
+PyMuPDF is used in production PDF processing and evidence verification.
+It is available under AGPLv3 or a commercial license. When using its open
+source route, preserve applicable notices and provide the corresponding
+source, installation/build materials and applicable network source offer.
+The Apache license on original files does not remove these obligations.
+No commercial PyMuPDF license is asserted by this project.
+
+The course edition includes a locally fine-tuned Chinese BERT classifier.
+See docs/THIRD_PARTY.md for upstream attribution and data sources.

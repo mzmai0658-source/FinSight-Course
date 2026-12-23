@@ -1,0 +1,302 @@
+[
+  {
+    "id": "dev-rag-01",
+    "category": "开发集",
+    "question": "美的集团2023年报中哪里列出研发投入合计？",
+    "selection": [
+      [
+        "000333",
+        2023,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "relevant": [
+        {
+          "id": "e31fa03add1b0428df9d60b702f20197b35366755078c035ba78fbeea12e370e",
+          "source": "22f4915d91ada74a37eab8d074aef4c15420f3b1a8b5f5bd5777c00f97d58b86",
+          "page": 47
+        }
+      ],
+      "anchor": "研发投入合计"
+    }
+  },
+  {
+    "id": "dev-rag-02",
+    "category": "开发集",
+    "question": "立讯精密2023年报中哪里列出汇率风险？",
+    "selection": [
+      [
+        "002475",
+        2023,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "relevant": [
+        {
+          "id": "da486eb5bef875981df25a9fb604d846cffbf38ae13fd57c103a2feeb34cad53",
+          "source": "631d4d331124b052a1c0bf9b5e2414f53866ec9c595fd8d8c9047c8dd24f6b66",
+          "page": 39
+        },
+        {
+          "id": "50f0a80881e085d24a7e92b250986819b1fc283d2be0ef646caa4d26c12470ac",
+          "source": "631d4d331124b052a1c0bf9b5e2414f53866ec9c595fd8d8c9047c8dd24f6b66",
+          "page": 230
+        }
+      ],
+      "anchor": "汇率风险"
+    }
+  },
+  {
+    "id": "dev-rag-03",
+    "category": "开发集",
+    "question": "比亚迪2023年报中哪里列出应收账款坏账准备？",
+    "selection": [
+      [
+        "002594",
+        2023,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "relevant": [
+        {
+          "id": "4d812e2cee857f795da4b203e59749e3192e14f468b9350d05f3f8d6842c4ece",
+          "source": "959b00a12055470a63962303d90557dca90e84d104d92025aeb70805aa7cc036",
+          "page": 177
+        },
+        {
+          "id": "f5bde3f3e62af0ab55df67100eff883199d602a07b0291c19ebbe28d2e451fbe",
+          "source": "959b00a12055470a63962303d90557dca90e84d104d92025aeb70805aa7cc036",
+          "page": 180
+        },
+        {
+          "id": "83337c65a1b016495b4ee52a849e138feb3fe3a3b41f13f1fdbd2db6205e283f",
+          "source": "959b00a12055470a63962303d90557dca90e84d104d92025aeb70805aa7cc036",
+          "page": 256
+        }
+      ],
+      "anchor": "应收账款坏账准备"
+    }
+  },
+  {
+    "id": "dev-rag-04",
+    "category": "开发集",
+    "question": "宁德时代2023年报中哪里列出经营活动产生的现金流量净额？",
+    "selection": [
+      [
+        "300750",
+        2023,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "relevant": [
+        {
+          "id": "babf6de665f52b91bc591e2bed6f5c95ac0fb72c4a6c39ac843faec2569c0abf",
+          "source": "6081f0377617dddb82f900569d6458c278a7ab26697b34c87684188eac083471",
+          "page": 7
+        },
+        {
+          "id": "ccca7f6fba9e053910ffec6b5353363f22fea33dab08cbb466c3ee9b0a56e525",
+          "source": "6081f0377617dddb82f900569d6458c278a7ab26697b34c87684188eac083471",
+          "page": 8
+        },
+        {
+          "id": "fd6aee46b9ec8ccee4cdbbe695b8262f7870aa2c366c57150c874a9c330f1427",
+          "source": "6081f0377617dddb82f900569d6458c278a7ab26697b34c87684188eac083471",
+          "page": 23
+        },
+        {
+          "id": "85b81c6a8e8b56f20f2f97c3c4e62c6d734210f0ab6ba68a9c992cea11a75da6",
+          "source": "6081f0377617dddb82f900569d6458c278a7ab26697b34c87684188eac083471",
+          "page": 124
+        },
+        {
+          "id": "af8f8b5e8d06477771ce5e76c5d210a317dd649bc77cea89531fca7491fe20ea",
+          "source": "6081f0377617dddb82f900569d6458c278a7ab26697b34c87684188eac083471",
+          "page": 125
+        },
+        {
+          "id": "74d37f825e5ecc5a90a2cf14b8aa9b8ce3ec3a1454381b0a935db7dc694b5490",
+          "source": "6081f0377617dddb82f900569d6458c278a7ab26697b34c87684188eac083471",
+          "page": 202
+        }
+      ],
+      "anchor": "经营活动产生的现金流量净额"
+    }
+  },
+  {
+    "id": "dev-rag-05",
+    "category": "开发集",
+    "question": "三一重工2023年报中哪里列出营业收入和营业成本？",
+    "selection": [
+      [
+        "600031",
+        2023,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "relevant": [
+        {
+          "id": "3006a793782763955f791cc4305e1167fbaefb54185268350834aaed5dd3beda",
+          "source": "4cab0da4413e97becc91cac969d4cd19dc0fb87d8645d750424e1bdf600ebee9",
+          "page": 174
+        },
+        {
+          "id": "588397221ff79b4e472138a5771e83e34bd3b992e28a1ced1964f51ae1b8c143",
+          "source": "4cab0da4413e97becc91cac969d4cd19dc0fb87d8645d750424e1bdf600ebee9",
+          "page": 245
+        }
+      ],
+      "anchor": "营业收入和营业成本"
+    }
+  },
+  {
+    "id": "dev-rag-06",
+    "category": "开发集",
+    "question": "贵州茅台2023年报中哪里列出信用风险？",
+    "selection": [
+      [
+        "600519",
+        2023,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "relevant": [
+        {
+          "id": "3157c85072add824d8d6fb4059158138ad5983b2a4606e917b0d3802ce928d5d",
+          "source": "2125ff97a452ea79b0d784e2432f7d224b6aecc330b644b593477d69e22f4ed1",
+          "page": 64
+        },
+        {
+          "id": "c798bb3f948bb46f93d88eb6de4dc4bf9266d9c745a70a02b4e3d4049e8a5ab2",
+          "source": "2125ff97a452ea79b0d784e2432f7d224b6aecc330b644b593477d69e22f4ed1",
+          "page": 66
+        },
+        {
+          "id": "40edad93fc03d96d941d38056e68f441d88fc450cb3fc3ed43c75a3f626bd92a",
+          "source": "2125ff97a452ea79b0d784e2432f7d224b6aecc330b644b593477d69e22f4ed1",
+          "page": 79
+        },
+        {
+          "id": "a7004869716dd9252388a2efacb751aa8e7eb991b9178de3e8e27c539e098392",
+          "source": "2125ff97a452ea79b0d784e2432f7d224b6aecc330b644b593477d69e22f4ed1",
+          "page": 80
+        },
+        {
+          "id": "4055989f07c2927ad1b7e3ce343c85f76f7d204be1edd4b86ea4ac901dca81eb",
+          "source": "2125ff97a452ea79b0d784e2432f7d224b6aecc330b644b593477d69e22f4ed1",
+          "page": 106
+        },
+        {
+          "id": "1f5a1853ded0f07549df55a20305b1e9fad9ad8bd143b18ebfe1fbc377499173",
+          "source": "2125ff97a452ea79b0d784e2432f7d224b6aecc330b644b593477d69e22f4ed1",
+          "page": 123
+        },
+        {
+          "id": "2a050d72088bbb33c8d075dccbe2f880353a6401e3f17c98c6214ff5a27f61d1",
+          "source": "2125ff97a452ea79b0d784e2432f7d224b6aecc330b644b593477d69e22f4ed1",
+          "page": 124
+        }
+      ],
+      "anchor": "信用风险"
+    }
+  },
+  {
+    "id": "dev-rag-07",
+    "category": "开发集",
+    "question": "伊利股份2023年报中哪里列出研发人员数量？",
+    "selection": [
+      [
+        "600887",
+        2023,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "relevant": [
+        {
+          "id": "fb8fdde2a6cf69526526f9070f580c8e0d727b5c1db37ad4ca87835733419298",
+          "source": "d56b0be917eb89a07f092a3ecf1c269aea9f1698c51b648a53f69a0759ef44fe",
+          "page": 21
+        }
+      ],
+      "anchor": "研发人员数量"
+    }
+  },
+  {
+    "id": "dev-rag-08",
+    "category": "开发集",
+    "question": "长江电力2023年报中哪里列出资产负债率？",
+    "selection": [
+      [
+        "600900",
+        2023,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "relevant": [
+        {
+          "id": "932c2f9d6dbc2729e2d4015062386a660a5f565ab8d57419f8b2c1022574ffab",
+          "source": "a32aa92211f533bef9bd426a29158060d6bed4a31fca6c9f6805fd8659c90d38",
+          "page": 59
+        },
+        {
+          "id": "e882010fdda2a00bc24cf05c6b340332989e3939d39e4e1bf3b0e75a157fef0b",
+          "source": "a32aa92211f533bef9bd426a29158060d6bed4a31fca6c9f6805fd8659c90d38",
+          "page": 84
+        }
+      ],
+      "anchor": "资产负债率"
+    }
+  },
+  {
+    "id": "dev-rag-09",
+    "category": "开发集",
+    "question": "中国神华2023年报中哪里列出流动性风险？",
+    "selection": [
+      [
+        "601088",
+        2023,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "relevant": [
+        {
+          "id": "e5a1fbb3aaa8f765f8a8047e65806c4b5fb2f612ff546f60d37534fd25cf41cd",
+          "source": "451aaacb1779c2572807a0f25985d8c18db355c2b40f3eef0a673210c9820bf9",
+          "page": 262
+        }
+      ],
+      "anchor": "流动性风险"
+    }
+  },
+  {
+    "id": "dev-rag-10",
+    "category": "开发集",
+    "question": "中国建筑2023年报中哪里列出研发投入合计？",
+    "selection": [
+      [
+        "601668",
+        2023,
+        "FY"
+      ]
+    ],
+    "expected": {
+      "relevant": [
+        {
+          "id": "93d848f7f4ef618a61e30de24876766ae67723278a774ecd4c3274608402ce9b",
+          "source": "5e4e7e5dcf13b1e4d20ee52fd0f05872729f9bc9d86d08f49785f9400ea82da8",
+          "page": 43
+        }
+      ],
+      "anchor": "研发投入合计"
+    }
+  }
+]

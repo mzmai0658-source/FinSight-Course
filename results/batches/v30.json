@@ -1,0 +1,90 @@
+[
+  {
+    "kind": "qa",
+    "id": "qa-primary",
+    "suite": "qa",
+    "version": "course-base-v1",
+    "dataset": "74b57e0d665019d1e966a0617af1df4659c189aed50d19158c5fb4833c5ff881",
+    "total": 240
+  },
+  {
+    "kind": "memory",
+    "id": "memory-primary",
+    "suite": "memory",
+    "version": "course-base-v1",
+    "dataset": "b4fba93d9d4bd1cd33aac167cd2edc1c48ae1293cd539d55770ee33f46fdd27d",
+    "total": 160
+  },
+  {
+    "kind": "retrieval",
+    "id": "retrieval-course",
+    "suite": "retrieval",
+    "version": "course-base-v1",
+    "dataset": "78f32bba0bbcf05d4e55a410d19d1d6a68ca12c210bf487766fa60df6b2feb01",
+    "total": 90
+  },
+  {
+    "kind": "ablation",
+    "id": "ablation-course",
+    "suite": "ablation",
+    "version": "course-base-v1",
+    "dataset": "6fc23a2cc5b1a708830851d25dc8dad48482733cc9b16af8d892f66650f61b5e",
+    "total": 120
+  },
+  {
+    "kind": "ablation",
+    "id": "ablation-independent",
+    "suite": "ablation-independent",
+    "version": "course-base-v1",
+    "dataset": "20088ee00acd7f108b86df0bdfa0132c72b93a0eadd638748e1ad6c9c8c509d7",
+    "total": 140
+  },
+  {
+    "kind": "replay",
+    "id": "replay-course",
+    "suite": "replay",
+    "version": "course-base-v1",
+    "dataset": "ed8deef94c8f815510bba58f9170827658f159473c8ef065686c8039435bd505",
+    "total": 236
+  },
+  {
+    "kind": "route",
+    "id": "route-course",
+    "suite": "route",
+    "version": "course-base-v1",
+    "dataset": "c014f7ee47f527f2a34947a5a49e01c746e7ac29393b62d6acc00b2fca081bda",
+    "total": 80
+  },
+  {
+    "kind": "multi",
+    "id": "multi-course",
+    "suite": "multi",
+    "version": "course-base-v1",
+    "dataset": "bfddb651302fd522a2b11e39cb455f581b4cf5f07c97b0592bd76c1240b1dc7c",
+    "total": 80
+  },
+  {
+    "kind": "intent",
+    "id": "intent-course",
+    "suite": "intent",
+    "version": "course-base-v1",
+    "dataset": "8adc68f188a782682ab2643ad4b7ddc2f9f3b067ff8015ebedce03d4fe1c7bcc",
+    "total": 210
+  },
+  {
+    "kind": "generalization",
+    "id": "generalization-course",
+    "suite": "generalization",
+    "version": "course-expanded-v1",
+    "dataset": "0e098cab91eaaf747ea2c9e923d5bd12c9516e13ebb8e4274081177603daf16e",
+    "total": 25
+  },
+  {
+    "kind": "chartcheck",
+    "id": "chartcheck-course",
+    "suite": "chartcheck",
+    "version": "course-expanded-v1",
+    "dataset": "7cfc108587b8c2041b650f7f3dbfa9d0199efb6c064f50e720facd26eb215b41",
+    "total": 5
+  }
+]

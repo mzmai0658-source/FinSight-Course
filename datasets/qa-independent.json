@@ -1,0 +1,2942 @@
+[
+  {
+    "category": "多指标联合查询",
+    "question": "请用表格列出三一重工2025年年报合并口径的归母净利润与总资产，均用亿元保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "三一重工",
+          "code": "600031",
+          "year": 2025,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "8408057000",
+          "page": 90,
+          "sha": "d3f470600ec7d03ff9eb6257a74d1a07486406e02beb55b1f2bab5aaabb173e5",
+          "raw": "8,408,057",
+          "raw_unit": "千元",
+          "row": "1.归属于母公司股东的净利润（净亏损以“-”号填列）",
+          "column": "2025年度"
+        },
+        {
+          "company": "三一重工",
+          "code": "600031",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "173299138000",
+          "page": 86,
+          "sha": "d3f470600ec7d03ff9eb6257a74d1a07486406e02beb55b1f2bab5aaabb173e5",
+          "raw": "173,299,138",
+          "raw_unit": "千元",
+          "row": "资产总计",
+          "column": "2025 年 12 月 31 日"
+        }
+      ],
+      "values": [
+        "84.08",
+        "1732.99"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "table": true
+    },
+    "id": "qa-independent-001"
+  },
+  {
+    "category": "跨期数值计算",
+    "question": "计算三一重工合并报表的经营活动产生的现金流量净额差额，用2025年年报数减去2024年年报数，以万元保留三位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "三一重工",
+          "code": "600031",
+          "year": 2025,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "19975261000",
+          "page": 92,
+          "sha": "d3f470600ec7d03ff9eb6257a74d1a07486406e02beb55b1f2bab5aaabb173e5",
+          "raw": "19,975,261",
+          "raw_unit": "千元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2025年度"
+        },
+        {
+          "company": "三一重工",
+          "code": "600031",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "14814278000",
+          "page": 98,
+          "sha": "09b21df2cef24fd85b4efa625579138241ae1de4fa7ad4f2c9fcef0c694a0d1a",
+          "raw": "14,814,278",
+          "raw_unit": "千元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2024年度"
+        }
+      ],
+      "values": [
+        "516098.300"
+      ],
+      "unit": "万元",
+      "digits": 3,
+      "calculation": "difference",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "qa-independent-002"
+  },
+  {
+    "category": "三年趋势分析",
+    "question": "把三一重工2023、2024、2025年报中的合并总资产画成一张按年份升序的折线图，以亿元保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "三一重工",
+          "code": "600031",
+          "year": 2023,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "151202320000",
+          "page": 92,
+          "sha": "4cab0da4413e97becc91cac969d4cd19dc0fb87d8645d750424e1bdf600ebee9",
+          "raw": "151,202,320",
+          "raw_unit": "千元",
+          "row": "资产总计",
+          "column": "2023年12月31日"
+        },
+        {
+          "company": "三一重工",
+          "code": "600031",
+          "year": 2024,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "152145076000",
+          "page": 91,
+          "sha": "09b21df2cef24fd85b4efa625579138241ae1de4fa7ad4f2c9fcef0c694a0d1a",
+          "raw": "152,145,076",
+          "raw_unit": "千元",
+          "row": "资产总计",
+          "column": "2024 年 12 月 31 日"
+        },
+        {
+          "company": "三一重工",
+          "code": "600031",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "173299138000",
+          "page": 86,
+          "sha": "d3f470600ec7d03ff9eb6257a74d1a07486406e02beb55b1f2bab5aaabb173e5",
+          "raw": "173,299,138",
+          "raw_unit": "千元",
+          "row": "资产总计",
+          "column": "2025 年 12 月 31 日"
+        }
+      ],
+      "values": [
+        "1512.02",
+        "1521.45",
+        "1732.99"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "chart": true
+    },
+    "id": "qa-independent-003"
+  },
+  {
+    "category": "经营原因与证据",
+    "question": "三一重工2025年报合并营业收入为多少亿元（保留两位小数）？请引用原文和页码说明同比变动原因，缺少直接证据时明确说明限制。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "三一重工",
+          "code": "600031",
+          "year": 2025,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "89231023000",
+          "page": 89,
+          "sha": "d3f470600ec7d03ff9eb6257a74d1a07486406e02beb55b1f2bab5aaabb173e5",
+          "raw": "89,231,023",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2025 年度"
+        }
+      ],
+      "values": [
+        "892.31"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": true,
+      "citation": true,
+      "cause": true,
+      "policy": "直接支持或明示缺口，双人复核"
+    },
+    "id": "qa-independent-004"
+  },
+  {
+    "category": "多指标联合查询",
+    "question": "请用表格列出中国建筑2025年年报合并口径的总资产与经营活动产生的现金流量净额，均用亿元保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国建筑",
+          "code": "601668",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "3560679818000",
+          "page": 13,
+          "sha": "be7c5a9a87af23f0f08405942c4159aac7be9dbb72c6979da56b81e69f588815",
+          "raw": "3,560,679,818",
+          "raw_unit": "千元",
+          "row": "总资产",
+          "column": "2025年末"
+        },
+        {
+          "company": "中国建筑",
+          "code": "601668",
+          "year": 2025,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "20537132000",
+          "page": 13,
+          "sha": "be7c5a9a87af23f0f08405942c4159aac7be9dbb72c6979da56b81e69f588815",
+          "raw": "20,537,132",
+          "raw_unit": "千元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2025年"
+        }
+      ],
+      "values": [
+        "35606.80",
+        "205.37"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "table": true
+    },
+    "id": "qa-independent-005"
+  },
+  {
+    "category": "跨期数值计算",
+    "question": "计算中国建筑合并报表的归母净利润差额，用2025年年报数减去2024年年报数，以万元保留三位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国建筑",
+          "code": "601668",
+          "year": 2025,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "39069002000",
+          "page": 13,
+          "sha": "be7c5a9a87af23f0f08405942c4159aac7be9dbb72c6979da56b81e69f588815",
+          "raw": "39,069,002",
+          "raw_unit": "千元",
+          "row": "归属于上市公司股东的净利润",
+          "column": "2025年"
+        },
+        {
+          "company": "中国建筑",
+          "code": "601668",
+          "year": 2024,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "46187099000",
+          "page": 13,
+          "sha": "fb6f713453da7dc53c12cb53653ceef590e5cf503d721faf16d9d9b3cdaf090d",
+          "raw": "46,187,099",
+          "raw_unit": "千元",
+          "row": "归属于上市公司股东的净利润",
+          "column": "2024年"
+        }
+      ],
+      "values": [
+        "-711809.700"
+      ],
+      "unit": "万元",
+      "digits": 3,
+      "calculation": "difference",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "qa-independent-006"
+  },
+  {
+    "category": "三年趋势分析",
+    "question": "把中国建筑2023、2024、2025年报中的合并经营活动产生的现金流量净额画成一张按年份升序的折线图，以亿元保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国建筑",
+          "code": "601668",
+          "year": 2023,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "11030123000",
+          "page": 13,
+          "sha": "5e4e7e5dcf13b1e4d20ee52fd0f05872729f9bc9d86d08f49785f9400ea82da8",
+          "raw": "11,030,123",
+          "raw_unit": "千元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2023年"
+        },
+        {
+          "company": "中国建筑",
+          "code": "601668",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "15773535000",
+          "page": 13,
+          "sha": "fb6f713453da7dc53c12cb53653ceef590e5cf503d721faf16d9d9b3cdaf090d",
+          "raw": "15,773,535",
+          "raw_unit": "千元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2024年"
+        },
+        {
+          "company": "中国建筑",
+          "code": "601668",
+          "year": 2025,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "20537132000",
+          "page": 13,
+          "sha": "be7c5a9a87af23f0f08405942c4159aac7be9dbb72c6979da56b81e69f588815",
+          "raw": "20,537,132",
+          "raw_unit": "千元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2025年"
+        }
+      ],
+      "values": [
+        "110.30",
+        "157.74",
+        "205.37"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "chart": true
+    },
+    "id": "qa-independent-007"
+  },
+  {
+    "category": "经营原因与证据",
+    "question": "中国建筑2025年报合并归母净利润为多少亿元（保留两位小数）？请引用原文和页码说明同比变动原因，缺少直接证据时明确说明限制。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国建筑",
+          "code": "601668",
+          "year": 2025,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "39069002000",
+          "page": 13,
+          "sha": "be7c5a9a87af23f0f08405942c4159aac7be9dbb72c6979da56b81e69f588815",
+          "raw": "39,069,002",
+          "raw_unit": "千元",
+          "row": "归属于上市公司股东的净利润",
+          "column": "2025年"
+        }
+      ],
+      "values": [
+        "390.69"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": true,
+      "citation": true,
+      "cause": true,
+      "policy": "直接支持或明示缺口，双人复核"
+    },
+    "id": "qa-independent-008"
+  },
+  {
+    "category": "多指标联合查询",
+    "question": "请用表格列出中国神华2025年年报合并口径的经营活动产生的现金流量净额与归母净利润，均用亿元保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国神华",
+          "code": "601088",
+          "year": 2025,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "75059000000",
+          "page": 160,
+          "sha": "7068df1231922b8a2fcfd0336d9ae6550dabf7c7edc152d680089df8cc126bd2",
+          "raw": "75,059",
+          "raw_unit": "百万元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2025年度"
+        },
+        {
+          "company": "中国神华",
+          "code": "601088",
+          "year": 2025,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "52849000000",
+          "page": 156,
+          "sha": "7068df1231922b8a2fcfd0336d9ae6550dabf7c7edc152d680089df8cc126bd2",
+          "raw": "52,849",
+          "raw_unit": "百万元",
+          "row": "1、归属于母公司股东的净利润",
+          "column": "2025年度"
+        }
+      ],
+      "values": [
+        "750.59",
+        "528.49"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "table": true
+    },
+    "id": "qa-independent-009"
+  },
+  {
+    "category": "跨期数值计算",
+    "question": "计算中国神华合并报表的总资产差额，用2025年年报数减去2024年年报数，以万元保留三位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国神华",
+          "code": "601088",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "627761000000",
+          "page": 148,
+          "sha": "7068df1231922b8a2fcfd0336d9ae6550dabf7c7edc152d680089df8cc126bd2",
+          "raw": "627,761",
+          "raw_unit": "百万元",
+          "row": "资产总计",
+          "column": "2025年\n12月31日"
+        },
+        {
+          "company": "中国神华",
+          "code": "601088",
+          "year": 2024,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "658068000000",
+          "page": 7,
+          "sha": "4b3a8db26ae2fb07083966fadea0f92535cfbe6d0791c3318c6511113b138e8f",
+          "raw": "658,068",
+          "raw_unit": "百万元",
+          "row": "资产总计",
+          "column": "2024年末"
+        }
+      ],
+      "values": [
+        "-3030700.000"
+      ],
+      "unit": "万元",
+      "digits": 3,
+      "calculation": "difference",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "qa-independent-010"
+  },
+  {
+    "category": "三年趋势分析",
+    "question": "把中国神华2023、2024、2025年报中的合并归母净利润画成一张按年份升序的折线图，以亿元保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国神华",
+          "code": "601088",
+          "year": 2023,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "59694000000",
+          "page": 138,
+          "sha": "451aaacb1779c2572807a0f25985d8c18db355c2b40f3eef0a673210c9820bf9",
+          "raw": "59,694",
+          "raw_unit": "百万元",
+          "row": "1. 归属于母公司股东的净利润",
+          "column": "2023年度"
+        },
+        {
+          "company": "中国神华",
+          "code": "601088",
+          "year": 2024,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "58671000000",
+          "page": 143,
+          "sha": "4b3a8db26ae2fb07083966fadea0f92535cfbe6d0791c3318c6511113b138e8f",
+          "raw": "58,671",
+          "raw_unit": "百万元",
+          "row": "1. 归属于母公司股东的净利润",
+          "column": "2024年度"
+        },
+        {
+          "company": "中国神华",
+          "code": "601088",
+          "year": 2025,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "52849000000",
+          "page": 156,
+          "sha": "7068df1231922b8a2fcfd0336d9ae6550dabf7c7edc152d680089df8cc126bd2",
+          "raw": "52,849",
+          "raw_unit": "百万元",
+          "row": "1、归属于母公司股东的净利润",
+          "column": "2025年度"
+        }
+      ],
+      "values": [
+        "596.94",
+        "586.71",
+        "528.49"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "chart": true
+    },
+    "id": "qa-independent-011"
+  },
+  {
+    "category": "经营原因与证据",
+    "question": "中国神华2025年报合并总资产为多少亿元（保留两位小数）？请引用原文和页码说明同比变动原因，缺少直接证据时明确说明限制。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国神华",
+          "code": "601088",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "627761000000",
+          "page": 148,
+          "sha": "7068df1231922b8a2fcfd0336d9ae6550dabf7c7edc152d680089df8cc126bd2",
+          "raw": "627,761",
+          "raw_unit": "百万元",
+          "row": "资产总计",
+          "column": "2025年\n12月31日"
+        }
+      ],
+      "values": [
+        "6277.61"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": true,
+      "citation": true,
+      "cause": true,
+      "policy": "直接支持或明示缺口，双人复核"
+    },
+    "id": "qa-independent-012"
+  },
+  {
+    "category": "多指标联合查询",
+    "question": "请用表格列出中国联通2025年年报合并口径的归母净利润与总资产，均用亿元保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国联通",
+          "code": "600050",
+          "year": 2025,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "9126662570",
+          "page": 7,
+          "sha": "f13c0ee26f35fa8d3486c0464f372dd6189c6f591e36dc38c3110c89d4638c4b",
+          "raw": "9,126,662,570",
+          "raw_unit": "元",
+          "row": "归属于上市公司股东的净利润",
+          "column": "2025年"
+        },
+        {
+          "company": "中国联通",
+          "code": "600050",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "671056308815",
+          "page": 7,
+          "sha": "f13c0ee26f35fa8d3486c0464f372dd6189c6f591e36dc38c3110c89d4638c4b",
+          "raw": "671,056,308,815",
+          "raw_unit": "元",
+          "row": "总资产",
+          "column": "2025年末"
+        }
+      ],
+      "values": [
+        "91.27",
+        "6710.56"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "table": true
+    },
+    "id": "qa-independent-013"
+  },
+  {
+    "category": "跨期数值计算",
+    "question": "计算中国联通合并报表的经营活动产生的现金流量净额差额，用2025年年报数减去2024年年报数，以万元保留三位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国联通",
+          "code": "600050",
+          "year": 2025,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "91410552538",
+          "page": 7,
+          "sha": "f13c0ee26f35fa8d3486c0464f372dd6189c6f591e36dc38c3110c89d4638c4b",
+          "raw": "91,410,552,538",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2025年"
+        },
+        {
+          "company": "中国联通",
+          "code": "600050",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "91255016708",
+          "page": 7,
+          "sha": "7042aab8d1bd3b1583c216e7757d107c7db627d5284854eb18def52434c44d8b",
+          "raw": "91, 255, 016, 708",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2024年"
+        }
+      ],
+      "values": [
+        "15553.583"
+      ],
+      "unit": "万元",
+      "digits": 3,
+      "calculation": "difference",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "qa-independent-014"
+  },
+  {
+    "category": "三年趋势分析",
+    "question": "把中国联通2023、2024、2025年报中的合并总资产画成一张按年份升序的折线图，以亿元保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国联通",
+          "code": "600050",
+          "year": 2023,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "662844796563",
+          "page": 82,
+          "sha": "744478c65f5194900185e52fc9f4b7b26905dd30331e6bd1cad175e91c53ca52",
+          "raw": "662,844,796,563",
+          "raw_unit": "元",
+          "row": "资产总计",
+          "column": "2023年12月31日\n合并"
+        },
+        {
+          "company": "中国联通",
+          "code": "600050",
+          "year": 2024,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "672836701609",
+          "page": 7,
+          "sha": "7042aab8d1bd3b1583c216e7757d107c7db627d5284854eb18def52434c44d8b",
+          "raw": "672, 836, 701, 609",
+          "raw_unit": "元",
+          "row": "总资产",
+          "column": "2024年末"
+        },
+        {
+          "company": "中国联通",
+          "code": "600050",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "671056308815",
+          "page": 7,
+          "sha": "f13c0ee26f35fa8d3486c0464f372dd6189c6f591e36dc38c3110c89d4638c4b",
+          "raw": "671,056,308,815",
+          "raw_unit": "元",
+          "row": "总资产",
+          "column": "2025年末"
+        }
+      ],
+      "values": [
+        "6628.45",
+        "6728.37",
+        "6710.56"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "chart": true
+    },
+    "id": "qa-independent-015"
+  },
+  {
+    "category": "经营原因与证据",
+    "question": "中国联通2025年报合并经营活动产生的现金流量净额为多少亿元（保留两位小数）？请引用原文和页码说明同比变动原因，缺少直接证据时明确说明限制。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国联通",
+          "code": "600050",
+          "year": 2025,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "91410552538",
+          "page": 7,
+          "sha": "f13c0ee26f35fa8d3486c0464f372dd6189c6f591e36dc38c3110c89d4638c4b",
+          "raw": "91,410,552,538",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2025年"
+        }
+      ],
+      "values": [
+        "914.11"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": true,
+      "citation": true,
+      "cause": true,
+      "policy": "直接支持或明示缺口，双人复核"
+    },
+    "id": "qa-independent-016"
+  },
+  {
+    "category": "多指标联合查询",
+    "question": "请用表格列出伊利股份2025年年报合并口径的总资产与经营活动产生的现金流量净额，均用亿元保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "伊利股份",
+          "code": "600887",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "152098516632.34",
+          "page": 82,
+          "sha": "d17b8c541c42f65d092317093eb0cfbb5aeed4f44eafa2d2f6182041cdcdbaac",
+          "raw": "152, 098, 516, 632. 34",
+          "raw_unit": "元",
+          "row": "资产总计",
+          "column": "2025 年 12 月 31 日"
+        },
+        {
+          "company": "伊利股份",
+          "code": "600887",
+          "year": 2025,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "14343920490.32",
+          "page": 89,
+          "sha": "d17b8c541c42f65d092317093eb0cfbb5aeed4f44eafa2d2f6182041cdcdbaac",
+          "raw": "14, 343, 920, 490. 32",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2025年度"
+        }
+      ],
+      "values": [
+        "1520.99",
+        "143.44"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "table": true
+    },
+    "id": "qa-independent-017"
+  },
+  {
+    "category": "跨期数值计算",
+    "question": "计算伊利股份合并报表的归母净利润差额，用2025年年报数减去2024年年报数，以万元保留三位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "伊利股份",
+          "code": "600887",
+          "year": 2025,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "11565166497.81",
+          "page": 87,
+          "sha": "d17b8c541c42f65d092317093eb0cfbb5aeed4f44eafa2d2f6182041cdcdbaac",
+          "raw": "11, 565, 166, 497.81",
+          "raw_unit": "元",
+          "row": "1. 归属于母公司股东的净利润（净亏损以“-”号填列）",
+          "column": "2025 年度"
+        },
+        {
+          "company": "伊利股份",
+          "code": "600887",
+          "year": 2024,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "8452859993.18",
+          "page": 92,
+          "sha": "a82a81e52f52da3cd1b7f38ded08625dc18e3d4522b15d3ef76bf921e54c1f43",
+          "raw": "8,452,859,993.18",
+          "raw_unit": "元",
+          "row": "1. 归属于母公司股东的净利润（净亏损以“-”号填列）",
+          "column": "2024 年度"
+        }
+      ],
+      "values": [
+        "311230.650"
+      ],
+      "unit": "万元",
+      "digits": 3,
+      "calculation": "difference",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "qa-independent-018"
+  },
+  {
+    "category": "三年趋势分析",
+    "question": "把伊利股份2023、2024、2025年报中的合并经营活动产生的现金流量净额画成一张按年份升序的折线图，以亿元保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "伊利股份",
+          "code": "600887",
+          "year": 2023,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "18290357650.56",
+          "page": 91,
+          "sha": "d56b0be917eb89a07f092a3ecf1c269aea9f1698c51b648a53f69a0759ef44fe",
+          "raw": "18,290,357,650.56",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2023年度"
+        },
+        {
+          "company": "伊利股份",
+          "code": "600887",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "21739740393.38",
+          "page": 94,
+          "sha": "a82a81e52f52da3cd1b7f38ded08625dc18e3d4522b15d3ef76bf921e54c1f43",
+          "raw": "21, 739, 740, 393. 38",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2024年度"
+        },
+        {
+          "company": "伊利股份",
+          "code": "600887",
+          "year": 2025,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "14343920490.32",
+          "page": 89,
+          "sha": "d17b8c541c42f65d092317093eb0cfbb5aeed4f44eafa2d2f6182041cdcdbaac",
+          "raw": "14, 343, 920, 490. 32",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2025年度"
+        }
+      ],
+      "values": [
+        "182.90",
+        "217.40",
+        "143.44"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "chart": true
+    },
+    "id": "qa-independent-019"
+  },
+  {
+    "category": "经营原因与证据",
+    "question": "伊利股份2025年报合并营业收入为多少亿元（保留两位小数）？请引用原文和页码说明同比变动原因，缺少直接证据时明确说明限制。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "伊利股份",
+          "code": "600887",
+          "year": 2025,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "115636231250.05",
+          "page": 86,
+          "sha": "d17b8c541c42f65d092317093eb0cfbb5aeed4f44eafa2d2f6182041cdcdbaac",
+          "raw": "115, 636, 231, 250. 05",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2025 年度"
+        }
+      ],
+      "values": [
+        "1156.36"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": true,
+      "citation": true,
+      "cause": true,
+      "policy": "直接支持或明示缺口，双人复核"
+    },
+    "id": "qa-independent-020"
+  },
+  {
+    "category": "多指标联合查询",
+    "question": "请用表格列出宁德时代2025年年报合并口径的经营活动产生的现金流量净额与归母净利润，均用亿元保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "宁德时代",
+          "code": "300750",
+          "year": 2025,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "133219982000",
+          "page": 120,
+          "sha": "c15272977147dee7e6935a38ea0e4fd6855370aabb106f54cfe20f7cf6048ec9",
+          "raw": "133,219,982",
+          "raw_unit": "千元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2025 年度"
+        },
+        {
+          "company": "宁德时代",
+          "code": "300750",
+          "year": 2025,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "72201282000",
+          "page": 117,
+          "sha": "c15272977147dee7e6935a38ea0e4fd6855370aabb106f54cfe20f7cf6048ec9",
+          "raw": "72,201,282",
+          "raw_unit": "千元",
+          "row": "1.归属于母公司股东的净利润",
+          "column": "2025 年度"
+        }
+      ],
+      "values": [
+        "1332.20",
+        "722.01"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "table": true
+    },
+    "id": "qa-independent-021"
+  },
+  {
+    "category": "跨期数值计算",
+    "question": "计算宁德时代合并报表的总资产差额，用2025年年报数减去2024年年报数，以万元保留三位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "宁德时代",
+          "code": "300750",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "974827544000",
+          "page": 11,
+          "sha": "c15272977147dee7e6935a38ea0e4fd6855370aabb106f54cfe20f7cf6048ec9",
+          "raw": "974,827,544",
+          "raw_unit": "千元",
+          "row": "资产总额",
+          "column": "2025 年末"
+        },
+        {
+          "company": "宁德时代",
+          "code": "300750",
+          "year": 2024,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "786658123000",
+          "page": 9,
+          "sha": "b4f1713d7b821eb076c102711d177fe942ccc2bc8dd171ae5d7a95799a65b0ad",
+          "raw": "786,658,123",
+          "raw_unit": "千元",
+          "row": "资产总额（千元）",
+          "column": "2024 年末"
+        }
+      ],
+      "values": [
+        "18816942.100"
+      ],
+      "unit": "万元",
+      "digits": 3,
+      "calculation": "difference",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "qa-independent-022"
+  },
+  {
+    "category": "三年趋势分析",
+    "question": "把宁德时代2023、2024、2025年报中的合并归母净利润画成一张按年份升序的折线图，以亿元保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "宁德时代",
+          "code": "300750",
+          "year": 2023,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "44121248300.00",
+          "page": 7,
+          "sha": "6081f0377617dddb82f900569d6458c278a7ab26697b34c87684188eac083471",
+          "raw": "4,412,124.83",
+          "raw_unit": "万元",
+          "row": "归属于上市公司股东的净利润（万元）",
+          "column": "2023 年"
+        },
+        {
+          "company": "宁德时代",
+          "code": "300750",
+          "year": 2024,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "50744682000",
+          "page": 120,
+          "sha": "b4f1713d7b821eb076c102711d177fe942ccc2bc8dd171ae5d7a95799a65b0ad",
+          "raw": "50,744,682",
+          "raw_unit": "千元",
+          "row": "1.归属于母公司股东的净利润",
+          "column": "2024 年度"
+        },
+        {
+          "company": "宁德时代",
+          "code": "300750",
+          "year": 2025,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "72201282000",
+          "page": 117,
+          "sha": "c15272977147dee7e6935a38ea0e4fd6855370aabb106f54cfe20f7cf6048ec9",
+          "raw": "72,201,282",
+          "raw_unit": "千元",
+          "row": "1.归属于母公司股东的净利润",
+          "column": "2025 年度"
+        }
+      ],
+      "values": [
+        "441.21",
+        "507.45",
+        "722.01"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "chart": true
+    },
+    "id": "qa-independent-023"
+  },
+  {
+    "category": "经营原因与证据",
+    "question": "宁德时代2025年报合并归母净利润为多少亿元（保留两位小数）？请引用原文和页码说明同比变动原因，缺少直接证据时明确说明限制。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "宁德时代",
+          "code": "300750",
+          "year": 2025,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "72201282000",
+          "page": 117,
+          "sha": "c15272977147dee7e6935a38ea0e4fd6855370aabb106f54cfe20f7cf6048ec9",
+          "raw": "72,201,282",
+          "raw_unit": "千元",
+          "row": "1.归属于母公司股东的净利润",
+          "column": "2025 年度"
+        }
+      ],
+      "values": [
+        "722.01"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": true,
+      "citation": true,
+      "cause": true,
+      "policy": "直接支持或明示缺口，双人复核"
+    },
+    "id": "qa-independent-024"
+  },
+  {
+    "category": "多指标联合查询",
+    "question": "请用表格列出宝钢股份2025年年报合并口径的归母净利润与总资产，均用亿元保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "宝钢股份",
+          "code": "600019",
+          "year": 2025,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "10346000000",
+          "page": 7,
+          "sha": "9d910b7b6a78fe2ccae1345c8651ca2e592d83b04bc2705f51d611ec0e1545a8",
+          "raw": "10,346",
+          "raw_unit": "百万元",
+          "row": "归属于上市公司股东的净利润",
+          "column": "2025年"
+        },
+        {
+          "company": "宝钢股份",
+          "code": "600019",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "363020038344.87",
+          "page": 94,
+          "sha": "9d910b7b6a78fe2ccae1345c8651ca2e592d83b04bc2705f51d611ec0e1545a8",
+          "raw": "363, 020, 038, 344. 87",
+          "raw_unit": "元",
+          "row": "资产总计",
+          "column": "2025年12月31日"
+        }
+      ],
+      "values": [
+        "103.46",
+        "3630.20"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "table": true
+    },
+    "id": "qa-independent-025"
+  },
+  {
+    "category": "跨期数值计算",
+    "question": "计算宝钢股份合并报表的经营活动产生的现金流量净额差额，用2025年年报数减去2024年年报数，以万元保留三位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "宝钢股份",
+          "code": "600019",
+          "year": 2025,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "33597182967.75",
+          "page": 100,
+          "sha": "9d910b7b6a78fe2ccae1345c8651ca2e592d83b04bc2705f51d611ec0e1545a8",
+          "raw": "33, 597, 182, 967.75",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2025年度"
+        },
+        {
+          "company": "宝钢股份",
+          "code": "600019",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "27735926936.12",
+          "page": 122,
+          "sha": "0f607360d5977d9ede8ade0fc4c9de176545b04c30ec269059dd7754b4ebebaa",
+          "raw": "27, 735, 926, 936. 12",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2024年度"
+        }
+      ],
+      "values": [
+        "586125.603"
+      ],
+      "unit": "万元",
+      "digits": 3,
+      "calculation": "difference",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "qa-independent-026"
+  },
+  {
+    "category": "三年趋势分析",
+    "question": "把宝钢股份2023、2024、2025年报中的合并总资产画成一张按年份升序的折线图，以亿元保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "宝钢股份",
+          "code": "600019",
+          "year": 2023,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "376051483588.01",
+          "page": 120,
+          "sha": "2bd0a79214c24e45b43d5c64cd8bbc5b114c0fd727811b8865b5b3656f22db04",
+          "raw": "376,051,483,588.01",
+          "raw_unit": "元",
+          "row": "资产总计",
+          "column": "2023年12月31日"
+        },
+        {
+          "company": "宝钢股份",
+          "code": "600019",
+          "year": 2024,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "364873528314.28",
+          "page": 114,
+          "sha": "0f607360d5977d9ede8ade0fc4c9de176545b04c30ec269059dd7754b4ebebaa",
+          "raw": "364, 873, 528, 314. 28",
+          "raw_unit": "元",
+          "row": "资产总计",
+          "column": "2024 年 12 月 31 日"
+        },
+        {
+          "company": "宝钢股份",
+          "code": "600019",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "363020038344.87",
+          "page": 94,
+          "sha": "9d910b7b6a78fe2ccae1345c8651ca2e592d83b04bc2705f51d611ec0e1545a8",
+          "raw": "363, 020, 038, 344. 87",
+          "raw_unit": "元",
+          "row": "资产总计",
+          "column": "2025年12月31日"
+        }
+      ],
+      "values": [
+        "3760.51",
+        "3648.74",
+        "3630.20"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "chart": true
+    },
+    "id": "qa-independent-027"
+  },
+  {
+    "category": "经营原因与证据",
+    "question": "宝钢股份2025年报合并总资产为多少亿元（保留两位小数）？请引用原文和页码说明同比变动原因，缺少直接证据时明确说明限制。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "宝钢股份",
+          "code": "600019",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "363020038344.87",
+          "page": 94,
+          "sha": "9d910b7b6a78fe2ccae1345c8651ca2e592d83b04bc2705f51d611ec0e1545a8",
+          "raw": "363, 020, 038, 344. 87",
+          "raw_unit": "元",
+          "row": "资产总计",
+          "column": "2025年12月31日"
+        }
+      ],
+      "values": [
+        "3630.20"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": true,
+      "citation": true,
+      "cause": true,
+      "policy": "直接支持或明示缺口，双人复核"
+    },
+    "id": "qa-independent-028"
+  },
+  {
+    "category": "多指标联合查询",
+    "question": "请用表格列出恒瑞医药2025年年报合并口径的总资产与经营活动产生的现金流量净额，均用亿元保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "恒瑞医药",
+          "code": "600276",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "69867315773.74",
+          "page": 133,
+          "sha": "fae80e2d132f5b6f2bfbb8bcdfd40e1267edb91d689389d63c8e291b0856ace6",
+          "raw": "69,867,315,773.74",
+          "raw_unit": "元",
+          "row": "资产总计",
+          "column": "2025 年 12 月 31 日"
+        },
+        {
+          "company": "恒瑞医药",
+          "code": "600276",
+          "year": 2025,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "11235378130.63",
+          "page": 137,
+          "sha": "fae80e2d132f5b6f2bfbb8bcdfd40e1267edb91d689389d63c8e291b0856ace6",
+          "raw": "11,235,378,130.63",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2025年度"
+        }
+      ],
+      "values": [
+        "698.67",
+        "112.35"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "table": true
+    },
+    "id": "qa-independent-029"
+  },
+  {
+    "category": "跨期数值计算",
+    "question": "计算恒瑞医药合并报表的归母净利润差额，用2025年年报数减去2024年年报数，以万元保留三位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "恒瑞医药",
+          "code": "600276",
+          "year": 2025,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "7711054811.98",
+          "page": 136,
+          "sha": "fae80e2d132f5b6f2bfbb8bcdfd40e1267edb91d689389d63c8e291b0856ace6",
+          "raw": "7,711,054,811.98",
+          "raw_unit": "元",
+          "row": "1.归属于母公司股东的净利润（净亏损以“-”号填列）",
+          "column": "2025 年度"
+        },
+        {
+          "company": "恒瑞医药",
+          "code": "600276",
+          "year": 2024,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "6336527014.75",
+          "page": 6,
+          "sha": "7fad40fef23755f81ce5322f45483ea257ef026ebf1f7f5655c8d5998d7049fc",
+          "raw": "6,336,527,014.75",
+          "raw_unit": "元",
+          "row": "归属于上市公司股东的净利润",
+          "column": "2024年"
+        }
+      ],
+      "values": [
+        "137452.780"
+      ],
+      "unit": "万元",
+      "digits": 3,
+      "calculation": "difference",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "qa-independent-030"
+  },
+  {
+    "category": "三年趋势分析",
+    "question": "把恒瑞医药2023、2024、2025年报中的合并经营活动产生的现金流量净额画成一张按年份升序的折线图，以亿元保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "恒瑞医药",
+          "code": "600276",
+          "year": 2023,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "7643665074.52",
+          "page": 149,
+          "sha": "4fe601137654acbb46898486bb61501678ba952426e66e7b0efbbd8fa48639cc",
+          "raw": "7,643,665,074.52",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2023年度"
+        },
+        {
+          "company": "恒瑞医药",
+          "code": "600276",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "7422753038.71",
+          "page": 149,
+          "sha": "7fad40fef23755f81ce5322f45483ea257ef026ebf1f7f5655c8d5998d7049fc",
+          "raw": "7,422,753,038.71",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2024年度"
+        },
+        {
+          "company": "恒瑞医药",
+          "code": "600276",
+          "year": 2025,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "11235378130.63",
+          "page": 137,
+          "sha": "fae80e2d132f5b6f2bfbb8bcdfd40e1267edb91d689389d63c8e291b0856ace6",
+          "raw": "11,235,378,130.63",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2025年度"
+        }
+      ],
+      "values": [
+        "76.44",
+        "74.23",
+        "112.35"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "chart": true
+    },
+    "id": "qa-independent-031"
+  },
+  {
+    "category": "经营原因与证据",
+    "question": "恒瑞医药2025年报合并经营活动产生的现金流量净额为多少亿元（保留两位小数）？请引用原文和页码说明同比变动原因，缺少直接证据时明确说明限制。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "恒瑞医药",
+          "code": "600276",
+          "year": 2025,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "11235378130.63",
+          "page": 137,
+          "sha": "fae80e2d132f5b6f2bfbb8bcdfd40e1267edb91d689389d63c8e291b0856ace6",
+          "raw": "11,235,378,130.63",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2025年度"
+        }
+      ],
+      "values": [
+        "112.35"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": true,
+      "citation": true,
+      "cause": true,
+      "policy": "直接支持或明示缺口，双人复核"
+    },
+    "id": "qa-independent-032"
+  },
+  {
+    "category": "多指标联合查询",
+    "question": "请用表格列出比亚迪2025年年报合并口径的经营活动产生的现金流量净额与归母净利润，均用亿元保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "比亚迪",
+          "code": "002594",
+          "year": 2025,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "59135544000.00",
+          "page": 11,
+          "sha": "710d8b2e08e37ba521f1c4071d2c3e2369d3cadabc21a45073215d9f72138b0b",
+          "raw": "59, 135, 544, 000. 00",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额（元）",
+          "column": "2025 年"
+        },
+        {
+          "company": "比亚迪",
+          "code": "002594",
+          "year": 2025,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "32619022000.00",
+          "page": 11,
+          "sha": "710d8b2e08e37ba521f1c4071d2c3e2369d3cadabc21a45073215d9f72138b0b",
+          "raw": "32, 619, 022, 000. 00",
+          "raw_unit": "元",
+          "row": "归属于上市公司股东的净利润（元）",
+          "column": "2025 年"
+        }
+      ],
+      "values": [
+        "591.36",
+        "326.19"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "table": true
+    },
+    "id": "qa-independent-033"
+  },
+  {
+    "category": "跨期数值计算",
+    "question": "计算比亚迪合并报表的总资产差额，用2025年年报数减去2024年年报数，以万元保留三位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "比亚迪",
+          "code": "002594",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "883729883000.00",
+          "page": 11,
+          "sha": "710d8b2e08e37ba521f1c4071d2c3e2369d3cadabc21a45073215d9f72138b0b",
+          "raw": "883, 729, 883, 000. 00",
+          "raw_unit": "元",
+          "row": "总资产（元）",
+          "column": "2025 年末"
+        },
+        {
+          "company": "比亚迪",
+          "code": "002594",
+          "year": 2024,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "783355855000.00",
+          "page": 11,
+          "sha": "e9c2d7fdd088e151ccb6c8ad3d95587b2b014b10f2c9731508d23ce07fde4de3",
+          "raw": "783, 355, 855, 000. 00",
+          "raw_unit": "元",
+          "row": "总资产（元）",
+          "column": "2024 年末"
+        }
+      ],
+      "values": [
+        "10037402.800"
+      ],
+      "unit": "万元",
+      "digits": 3,
+      "calculation": "difference",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "qa-independent-034"
+  },
+  {
+    "category": "三年趋势分析",
+    "question": "把比亚迪2023、2024、2025年报中的合并归母净利润画成一张按年份升序的折线图，以亿元保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "比亚迪",
+          "code": "002594",
+          "year": 2023,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "30040811000.00",
+          "page": 11,
+          "sha": "959b00a12055470a63962303d90557dca90e84d104d92025aeb70805aa7cc036",
+          "raw": "30, 040, 811, 000. 00",
+          "raw_unit": "元",
+          "row": "归属于上市公司股东的净利润（元）",
+          "column": "2023 年"
+        },
+        {
+          "company": "比亚迪",
+          "code": "002594",
+          "year": 2024,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "40254346000.00",
+          "page": 11,
+          "sha": "e9c2d7fdd088e151ccb6c8ad3d95587b2b014b10f2c9731508d23ce07fde4de3",
+          "raw": "40, 254, 346, 000. 00",
+          "raw_unit": "元",
+          "row": "归属于上市公司股东的净利润（元）",
+          "column": "2024年"
+        },
+        {
+          "company": "比亚迪",
+          "code": "002594",
+          "year": 2025,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "32619022000.00",
+          "page": 11,
+          "sha": "710d8b2e08e37ba521f1c4071d2c3e2369d3cadabc21a45073215d9f72138b0b",
+          "raw": "32, 619, 022, 000. 00",
+          "raw_unit": "元",
+          "row": "归属于上市公司股东的净利润（元）",
+          "column": "2025 年"
+        }
+      ],
+      "values": [
+        "300.41",
+        "402.54",
+        "326.19"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "chart": true
+    },
+    "id": "qa-independent-035"
+  },
+  {
+    "category": "经营原因与证据",
+    "question": "比亚迪2025年报合并营业收入为多少亿元（保留两位小数）？请引用原文和页码说明同比变动原因，缺少直接证据时明确说明限制。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "比亚迪",
+          "code": "002594",
+          "year": 2025,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "803964958000.00",
+          "page": 11,
+          "sha": "710d8b2e08e37ba521f1c4071d2c3e2369d3cadabc21a45073215d9f72138b0b",
+          "raw": "803, 964, 958, 000. 00",
+          "raw_unit": "元",
+          "row": "营业收入（元）",
+          "column": "2025 年"
+        }
+      ],
+      "values": [
+        "8039.65"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": true,
+      "citation": true,
+      "cause": true,
+      "policy": "直接支持或明示缺口，双人复核"
+    },
+    "id": "qa-independent-036"
+  },
+  {
+    "category": "多指标联合查询",
+    "question": "请用表格列出立讯精密2025年年报合并口径的归母净利润与总资产，均用亿元保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "立讯精密",
+          "code": "002475",
+          "year": 2025,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "16599769785.64",
+          "page": 8,
+          "sha": "957556c331a237cc3235b63659e884c7e1e877b6460f06d5039159f1598e4e46",
+          "raw": "16,599,769,785.64",
+          "raw_unit": "元",
+          "row": "归属于上市公司股东的净利润（元）",
+          "column": "2025 年"
+        },
+        {
+          "company": "立讯精密",
+          "code": "002475",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "306537675786.42",
+          "page": 8,
+          "sha": "957556c331a237cc3235b63659e884c7e1e877b6460f06d5039159f1598e4e46",
+          "raw": "306,537,675,786.42",
+          "raw_unit": "元",
+          "row": "总资产（元）",
+          "column": "2025 年末"
+        }
+      ],
+      "values": [
+        "166.00",
+        "3065.38"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "table": true
+    },
+    "id": "qa-independent-037"
+  },
+  {
+    "category": "跨期数值计算",
+    "question": "计算立讯精密合并报表的经营活动产生的现金流量净额差额，用2025年年报数减去2024年年报数，以万元保留三位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "立讯精密",
+          "code": "002475",
+          "year": 2025,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "17325329533.97",
+          "page": 124,
+          "sha": "957556c331a237cc3235b63659e884c7e1e877b6460f06d5039159f1598e4e46",
+          "raw": "17,325,329,533.97",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2025 年度"
+        },
+        {
+          "company": "立讯精密",
+          "code": "002475",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "27116908208.53",
+          "page": 130,
+          "sha": "e436b5ab1775cfa05aacb4a16dd8e5c6b89e926ed18a7a55a86728bab6fcb1da",
+          "raw": "27, 116, 908, 208. 53",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2024 年度"
+        }
+      ],
+      "values": [
+        "-979157.867"
+      ],
+      "unit": "万元",
+      "digits": 3,
+      "calculation": "difference",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "qa-independent-038"
+  },
+  {
+    "category": "三年趋势分析",
+    "question": "把立讯精密2023、2024、2025年报中的合并总资产画成一张按年份升序的折线图，以亿元保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "立讯精密",
+          "code": "002475",
+          "year": 2023,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "161992099595.65",
+          "page": 118,
+          "sha": "631d4d331124b052a1c0bf9b5e2414f53866ec9c595fd8d8c9047c8dd24f6b66",
+          "raw": "161, 992, 099, 595. 65",
+          "raw_unit": "元",
+          "row": "资产总计",
+          "column": "2023 年 12 月 31 日"
+        },
+        {
+          "company": "立讯精密",
+          "code": "002475",
+          "year": 2024,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "223827584433.26",
+          "page": 8,
+          "sha": "e436b5ab1775cfa05aacb4a16dd8e5c6b89e926ed18a7a55a86728bab6fcb1da",
+          "raw": "223, 827, 584, 433.26",
+          "raw_unit": "元",
+          "row": "总资产（元）",
+          "column": "2024 年末"
+        },
+        {
+          "company": "立讯精密",
+          "code": "002475",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "306537675786.42",
+          "page": 8,
+          "sha": "957556c331a237cc3235b63659e884c7e1e877b6460f06d5039159f1598e4e46",
+          "raw": "306,537,675,786.42",
+          "raw_unit": "元",
+          "row": "总资产（元）",
+          "column": "2025 年末"
+        }
+      ],
+      "values": [
+        "1619.92",
+        "2238.28",
+        "3065.38"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "chart": true
+    },
+    "id": "qa-independent-039"
+  },
+  {
+    "category": "经营原因与证据",
+    "question": "立讯精密2025年报合并归母净利润为多少亿元（保留两位小数）？请引用原文和页码说明同比变动原因，缺少直接证据时明确说明限制。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "立讯精密",
+          "code": "002475",
+          "year": 2025,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "16599769785.64",
+          "page": 8,
+          "sha": "957556c331a237cc3235b63659e884c7e1e877b6460f06d5039159f1598e4e46",
+          "raw": "16,599,769,785.64",
+          "raw_unit": "元",
+          "row": "归属于上市公司股东的净利润（元）",
+          "column": "2025 年"
+        }
+      ],
+      "values": [
+        "166.00"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": true,
+      "citation": true,
+      "cause": true,
+      "policy": "直接支持或明示缺口，双人复核"
+    },
+    "id": "qa-independent-040"
+  },
+  {
+    "category": "多指标联合查询",
+    "question": "请用表格列出美的集团2025年年报合并口径的总资产与经营活动产生的现金流量净额，均用亿元保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "美的集团",
+          "code": "000333",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "608791766000",
+          "page": 132,
+          "sha": "16f95f70527db59dcf2736f276a9479cf7ee917e5f71e4f6cbbe83acbad9f4b6",
+          "raw": "608,791,766",
+          "raw_unit": "千元",
+          "row": "资产总计",
+          "column": "2025 年 12 月 31 日\n合并"
+        },
+        {
+          "company": "美的集团",
+          "code": "000333",
+          "year": 2025,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "53345930000",
+          "page": 9,
+          "sha": "16f95f70527db59dcf2736f276a9479cf7ee917e5f71e4f6cbbe83acbad9f4b6",
+          "raw": "53,345,930",
+          "raw_unit": "千元",
+          "row": "经营活动产生的现金流量净额（千元）",
+          "column": "2025 年"
+        }
+      ],
+      "values": [
+        "6087.92",
+        "533.46"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "table": true
+    },
+    "id": "qa-independent-041"
+  },
+  {
+    "category": "跨期数值计算",
+    "question": "计算美的集团合并报表的归母净利润差额，用2025年年报数减去2024年年报数，以万元保留三位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "美的集团",
+          "code": "000333",
+          "year": 2025,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "43945411000",
+          "page": 9,
+          "sha": "16f95f70527db59dcf2736f276a9479cf7ee917e5f71e4f6cbbe83acbad9f4b6",
+          "raw": "43,945,411",
+          "raw_unit": "千元",
+          "row": "归属于上市公司股东的净利润（千元）",
+          "column": "2025 年"
+        },
+        {
+          "company": "美的集团",
+          "code": "000333",
+          "year": 2024,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "38537237000",
+          "page": 9,
+          "sha": "b17a9b9b84bca1d2a4e4a3cadc5dd5ba5c85e3f1fd2d758acd3315b5b040ecd9",
+          "raw": "38,537,237",
+          "raw_unit": "千元",
+          "row": "归属于上市公司股东的净利润（千元）",
+          "column": "2024 年"
+        }
+      ],
+      "values": [
+        "540817.400"
+      ],
+      "unit": "万元",
+      "digits": 3,
+      "calculation": "difference",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "qa-independent-042"
+  },
+  {
+    "category": "三年趋势分析",
+    "question": "把美的集团2023、2024、2025年报中的合并经营活动产生的现金流量净额画成一张按年份升序的折线图，以亿元保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "美的集团",
+          "code": "000333",
+          "year": 2023,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "57902611000",
+          "page": 163,
+          "sha": "22f4915d91ada74a37eab8d074aef4c15420f3b1a8b5f5bd5777c00f97d58b86",
+          "raw": "57,902,611",
+          "raw_unit": "千元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2023年度合并"
+        },
+        {
+          "company": "美的集团",
+          "code": "000333",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "60511572000",
+          "page": 160,
+          "sha": "b17a9b9b84bca1d2a4e4a3cadc5dd5ba5c85e3f1fd2d758acd3315b5b040ecd9",
+          "raw": "60,511,572",
+          "raw_unit": "千元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2024年度合并"
+        },
+        {
+          "company": "美的集团",
+          "code": "000333",
+          "year": 2025,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "53345930000",
+          "page": 9,
+          "sha": "16f95f70527db59dcf2736f276a9479cf7ee917e5f71e4f6cbbe83acbad9f4b6",
+          "raw": "53,345,930",
+          "raw_unit": "千元",
+          "row": "经营活动产生的现金流量净额（千元）",
+          "column": "2025 年"
+        }
+      ],
+      "values": [
+        "579.03",
+        "605.12",
+        "533.46"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "chart": true
+    },
+    "id": "qa-independent-043"
+  },
+  {
+    "category": "经营原因与证据",
+    "question": "美的集团2025年报合并总资产为多少亿元（保留两位小数）？请引用原文和页码说明同比变动原因，缺少直接证据时明确说明限制。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "美的集团",
+          "code": "000333",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "608791766000",
+          "page": 132,
+          "sha": "16f95f70527db59dcf2736f276a9479cf7ee917e5f71e4f6cbbe83acbad9f4b6",
+          "raw": "608,791,766",
+          "raw_unit": "千元",
+          "row": "资产总计",
+          "column": "2025 年 12 月 31 日\n合并"
+        }
+      ],
+      "values": [
+        "6087.92"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": true,
+      "citation": true,
+      "cause": true,
+      "policy": "直接支持或明示缺口，双人复核"
+    },
+    "id": "qa-independent-044"
+  },
+  {
+    "category": "多指标联合查询",
+    "question": "请用表格列出贵州茅台2025年年报合并口径的经营活动产生的现金流量净额与归母净利润，均用亿元保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "贵州茅台",
+          "code": "600519",
+          "year": 2025,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "61522204989.35",
+          "page": 65,
+          "sha": "474905deeaf0f875fc0a1b097a626c0c7852c427faadc5d7fc7816cbf45ea288",
+          "raw": "61,522,204,989.35",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2025年度"
+        },
+        {
+          "company": "贵州茅台",
+          "code": "600519",
+          "year": 2025,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "82320067101.68",
+          "page": 6,
+          "sha": "474905deeaf0f875fc0a1b097a626c0c7852c427faadc5d7fc7816cbf45ea288",
+          "raw": "82,320,067,101.68",
+          "raw_unit": "元",
+          "row": "归属于上市公司股东的净利润",
+          "column": "2025年"
+        }
+      ],
+      "values": [
+        "615.22",
+        "823.20"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "table": true
+    },
+    "id": "qa-independent-045"
+  },
+  {
+    "category": "跨期数值计算",
+    "question": "计算贵州茅台合并报表的总资产差额，用2025年年报数减去2024年年报数，以万元保留三位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "贵州茅台",
+          "code": "600519",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "303834844021.44",
+          "page": 57,
+          "sha": "474905deeaf0f875fc0a1b097a626c0c7852c427faadc5d7fc7816cbf45ea288",
+          "raw": "303, 834, 844, 021. 44",
+          "raw_unit": "元",
+          "row": "资产总计",
+          "column": "2025 年 12 月 31 日"
+        },
+        {
+          "company": "贵州茅台",
+          "code": "600519",
+          "year": 2024,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "298944579918.70",
+          "page": 59,
+          "sha": "5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30",
+          "raw": "298, 944, 579, 918. 70",
+          "raw_unit": "元",
+          "row": "资产总计",
+          "column": "2024 年 12 月 31 日"
+        }
+      ],
+      "values": [
+        "489026.410"
+      ],
+      "unit": "万元",
+      "digits": 3,
+      "calculation": "difference",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "qa-independent-046"
+  },
+  {
+    "category": "三年趋势分析",
+    "question": "把贵州茅台2023、2024、2025年报中的合并归母净利润画成一张按年份升序的折线图，以亿元保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "贵州茅台",
+          "code": "600519",
+          "year": 2023,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "74734071550.75",
+          "page": 64,
+          "sha": "2125ff97a452ea79b0d784e2432f7d224b6aecc330b644b593477d69e22f4ed1",
+          "raw": "74,734,071,550.75",
+          "raw_unit": "元",
+          "row": "1.归属于母公司股东的净利润（净亏损以“－”号填列）",
+          "column": "2023 年度"
+        },
+        {
+          "company": "贵州茅台",
+          "code": "600519",
+          "year": 2024,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "86228146421.62",
+          "page": 64,
+          "sha": "5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30",
+          "raw": "86, 228, 146, 421. 62",
+          "raw_unit": "元",
+          "row": "1. 归属于母公司股东的净利润（净亏损以“-”号填列）",
+          "column": "2024 年度"
+        },
+        {
+          "company": "贵州茅台",
+          "code": "600519",
+          "year": 2025,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "82320067101.68",
+          "page": 6,
+          "sha": "474905deeaf0f875fc0a1b097a626c0c7852c427faadc5d7fc7816cbf45ea288",
+          "raw": "82,320,067,101.68",
+          "raw_unit": "元",
+          "row": "归属于上市公司股东的净利润",
+          "column": "2025年"
+        }
+      ],
+      "values": [
+        "747.34",
+        "862.28",
+        "823.20"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "chart": true
+    },
+    "id": "qa-independent-047"
+  },
+  {
+    "category": "经营原因与证据",
+    "question": "贵州茅台2025年报合并经营活动产生的现金流量净额为多少亿元（保留两位小数）？请引用原文和页码说明同比变动原因，缺少直接证据时明确说明限制。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "贵州茅台",
+          "code": "600519",
+          "year": 2025,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "61522204989.35",
+          "page": 65,
+          "sha": "474905deeaf0f875fc0a1b097a626c0c7852c427faadc5d7fc7816cbf45ea288",
+          "raw": "61,522,204,989.35",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2025年度"
+        }
+      ],
+      "values": [
+        "615.22"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": true,
+      "citation": true,
+      "cause": true,
+      "policy": "直接支持或明示缺口，双人复核"
+    },
+    "id": "qa-independent-048"
+  },
+  {
+    "category": "多指标联合查询",
+    "question": "请用表格列出金山办公2025年年报合并口径的归母净利润与总资产，均用亿元保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "金山办公",
+          "code": "688111",
+          "year": 2025,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "1836468727.81",
+          "page": 6,
+          "sha": "bf6ade124527896edb1c1be6af04a7d6b4c0eb964de42a96a77db7dbc6cee281",
+          "raw": "1,836,468,727.81",
+          "raw_unit": "元",
+          "row": "归属于上市公司股东的净利润",
+          "column": "2025年"
+        },
+        {
+          "company": "金山办公",
+          "code": "688111",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "18155801690.14",
+          "page": 106,
+          "sha": "bf6ade124527896edb1c1be6af04a7d6b4c0eb964de42a96a77db7dbc6cee281",
+          "raw": "18,155,801,690.14",
+          "raw_unit": "元",
+          "row": "资产总计",
+          "column": "2025年12月31日"
+        }
+      ],
+      "values": [
+        "18.36",
+        "181.56"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "table": true
+    },
+    "id": "qa-independent-049"
+  },
+  {
+    "category": "跨期数值计算",
+    "question": "计算金山办公合并报表的经营活动产生的现金流量净额差额，用2025年年报数减去2024年年报数，以万元保留三位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "金山办公",
+          "code": "688111",
+          "year": 2025,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "2501503094.95",
+          "page": 113,
+          "sha": "bf6ade124527896edb1c1be6af04a7d6b4c0eb964de42a96a77db7dbc6cee281",
+          "raw": "2,501,503,094.95",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2025年度"
+        },
+        {
+          "company": "金山办公",
+          "code": "688111",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "2195573981.93",
+          "page": 134,
+          "sha": "168fb9dcaaedb27756391912837ddb96098726829305d251a8f8bd64ee908848",
+          "raw": "2,195,573,981.93",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2024年度"
+        }
+      ],
+      "values": [
+        "30592.911"
+      ],
+      "unit": "万元",
+      "digits": 3,
+      "calculation": "difference",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "qa-independent-050"
+  },
+  {
+    "category": "三年趋势分析",
+    "question": "把金山办公2023、2024、2025年报中的合并总资产画成一张按年份升序的折线图，以亿元保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "金山办公",
+          "code": "688111",
+          "year": 2023,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "13974021307.95",
+          "page": 8,
+          "sha": "e07701bbf871a58308efc05126c25377e37f8cc917fbec6ab52530c557829dce",
+          "raw": "13,974,021,307.95",
+          "raw_unit": "元",
+          "row": "总资产",
+          "column": "2023年末"
+        },
+        {
+          "company": "金山办公",
+          "code": "688111",
+          "year": 2024,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "15912888756.23",
+          "page": 127,
+          "sha": "168fb9dcaaedb27756391912837ddb96098726829305d251a8f8bd64ee908848",
+          "raw": "15,912,888,756.23",
+          "raw_unit": "元",
+          "row": "资产总计",
+          "column": "2024 年 12 月 31 日"
+        },
+        {
+          "company": "金山办公",
+          "code": "688111",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "18155801690.14",
+          "page": 106,
+          "sha": "bf6ade124527896edb1c1be6af04a7d6b4c0eb964de42a96a77db7dbc6cee281",
+          "raw": "18,155,801,690.14",
+          "raw_unit": "元",
+          "row": "资产总计",
+          "column": "2025年12月31日"
+        }
+      ],
+      "values": [
+        "139.74",
+        "159.13",
+        "181.56"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "chart": true
+    },
+    "id": "qa-independent-051"
+  },
+  {
+    "category": "经营原因与证据",
+    "question": "金山办公2025年报合并营业收入为多少亿元（保留两位小数）？请引用原文和页码说明同比变动原因，缺少直接证据时明确说明限制。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "金山办公",
+          "code": "688111",
+          "year": 2025,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "5928744673.06",
+          "page": 109,
+          "sha": "bf6ade124527896edb1c1be6af04a7d6b4c0eb964de42a96a77db7dbc6cee281",
+          "raw": "5,928,744,673.06",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2025 年度"
+        }
+      ],
+      "values": [
+        "59.29"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": true,
+      "citation": true,
+      "cause": true,
+      "policy": "直接支持或明示缺口，双人复核"
+    },
+    "id": "qa-independent-052"
+  },
+  {
+    "category": "多指标联合查询",
+    "question": "请用表格列出长江电力2025年年报合并口径的总资产与经营活动产生的现金流量净额，均用亿元保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "长江电力",
+          "code": "600900",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "559208340046.84",
+          "page": 81,
+          "sha": "aa0cdb92e3aad81b1e6454594a64cacbcfeb9013b10dd31f47a93a94e7a70f91",
+          "raw": "559,208,340,046.84",
+          "raw_unit": "元",
+          "row": "资产总计",
+          "column": "2025年12月31日"
+        },
+        {
+          "company": "长江电力",
+          "code": "600900",
+          "year": 2025,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "60562925570.41",
+          "page": 88,
+          "sha": "aa0cdb92e3aad81b1e6454594a64cacbcfeb9013b10dd31f47a93a94e7a70f91",
+          "raw": "60,562,925,570.41",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2025年度"
+        }
+      ],
+      "values": [
+        "5592.08",
+        "605.63"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "table": true
+    },
+    "id": "qa-independent-053"
+  },
+  {
+    "category": "跨期数值计算",
+    "question": "计算长江电力合并报表的归母净利润差额，用2025年年报数减去2024年年报数，以万元保留三位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "长江电力",
+          "code": "600900",
+          "year": 2025,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "34502809176.39",
+          "page": 85,
+          "sha": "aa0cdb92e3aad81b1e6454594a64cacbcfeb9013b10dd31f47a93a94e7a70f91",
+          "raw": "34,502,809,176.39",
+          "raw_unit": "元",
+          "row": "1. 归属于母公司股东的净利润（净亏损以“－”号填列）",
+          "column": "2025 年度"
+        },
+        {
+          "company": "长江电力",
+          "code": "600900",
+          "year": 2024,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "32496172808.65",
+          "page": 5,
+          "sha": "556767ca1f7c06bb679c827aa6522ff9927d2a63dc2ab64b57194fdc57192048",
+          "raw": "32,496,172,808.65",
+          "raw_unit": "元",
+          "row": "归属于上市公司股东的净利润",
+          "column": "2024年"
+        }
+      ],
+      "values": [
+        "200663.637"
+      ],
+      "unit": "万元",
+      "digits": 3,
+      "calculation": "difference",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "qa-independent-054"
+  },
+  {
+    "category": "三年趋势分析",
+    "question": "把长江电力2023、2024、2025年报中的合并经营活动产生的现金流量净额画成一张按年份升序的折线图，以亿元保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "长江电力",
+          "code": "600900",
+          "year": 2023,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "64718720441.75",
+          "page": 96,
+          "sha": "a32aa92211f533bef9bd426a29158060d6bed4a31fca6c9f6805fd8659c90d38",
+          "raw": "64, 718, 720, 441.75",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2023年度"
+        },
+        {
+          "company": "长江电力",
+          "code": "600900",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "59648468284.22",
+          "page": 96,
+          "sha": "556767ca1f7c06bb679c827aa6522ff9927d2a63dc2ab64b57194fdc57192048",
+          "raw": "59, 648, 468, 284.22",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2024年度"
+        },
+        {
+          "company": "长江电力",
+          "code": "600900",
+          "year": 2025,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "60562925570.41",
+          "page": 88,
+          "sha": "aa0cdb92e3aad81b1e6454594a64cacbcfeb9013b10dd31f47a93a94e7a70f91",
+          "raw": "60,562,925,570.41",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2025年度"
+        }
+      ],
+      "values": [
+        "647.19",
+        "596.48",
+        "605.63"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "chart": true
+    },
+    "id": "qa-independent-055"
+  },
+  {
+    "category": "经营原因与证据",
+    "question": "长江电力2025年报合并归母净利润为多少亿元（保留两位小数）？请引用原文和页码说明同比变动原因，缺少直接证据时明确说明限制。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "长江电力",
+          "code": "600900",
+          "year": 2025,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "34502809176.39",
+          "page": 85,
+          "sha": "aa0cdb92e3aad81b1e6454594a64cacbcfeb9013b10dd31f47a93a94e7a70f91",
+          "raw": "34,502,809,176.39",
+          "raw_unit": "元",
+          "row": "1. 归属于母公司股东的净利润（净亏损以“－”号填列）",
+          "column": "2025 年度"
+        }
+      ],
+      "values": [
+        "345.03"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": true,
+      "citation": true,
+      "cause": true,
+      "policy": "直接支持或明示缺口，双人复核"
+    },
+    "id": "qa-independent-056"
+  },
+  {
+    "category": "多指标联合查询",
+    "question": "请用表格列出顺丰控股2025年年报合并口径的经营活动产生的现金流量净额与归母净利润，均用亿元保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "顺丰控股",
+          "code": "002352",
+          "year": 2025,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "27555275000",
+          "page": 15,
+          "sha": "240c05b80783bc350ba9fedf22487bc4ed0e370ccd3943ed6c2736de06050ae2",
+          "raw": "27,555,275",
+          "raw_unit": "千元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2025年"
+        },
+        {
+          "company": "顺丰控股",
+          "code": "002352",
+          "year": 2025,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "11117216000",
+          "page": 14,
+          "sha": "240c05b80783bc350ba9fedf22487bc4ed0e370ccd3943ed6c2736de06050ae2",
+          "raw": "11,117,216",
+          "raw_unit": "千元",
+          "row": "归属于上市公司股东的净利润",
+          "column": "2025年"
+        }
+      ],
+      "values": [
+        "275.55",
+        "111.17"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "table": true
+    },
+    "id": "qa-independent-057"
+  },
+  {
+    "category": "跨期数值计算",
+    "question": "计算顺丰控股合并报表的总资产差额，用2025年年报数减去2024年年报数，以万元保留三位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "顺丰控股",
+          "code": "002352",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "216469037000",
+          "page": 14,
+          "sha": "240c05b80783bc350ba9fedf22487bc4ed0e370ccd3943ed6c2736de06050ae2",
+          "raw": "216,469,037",
+          "raw_unit": "千元",
+          "row": "总资产",
+          "column": "2025年末"
+        },
+        {
+          "company": "顺丰控股",
+          "code": "002352",
+          "year": 2024,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "213824213000",
+          "page": 15,
+          "sha": "e17ec642bafcdade70524523a6fdda031d75accf57c034d96a3595933645025d",
+          "raw": "213,824,213",
+          "raw_unit": "千元",
+          "row": "总资产",
+          "column": "2024年末"
+        }
+      ],
+      "values": [
+        "264482.400"
+      ],
+      "unit": "万元",
+      "digits": 3,
+      "calculation": "difference",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "qa-independent-058"
+  },
+  {
+    "category": "三年趋势分析",
+    "question": "把顺丰控股2023、2024、2025年报中的合并归母净利润画成一张按年份升序的折线图，以亿元保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "顺丰控股",
+          "code": "002352",
+          "year": 2023,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "8234493000",
+          "page": 14,
+          "sha": "f6b8df37483caf043756a4c06249d99b994cae0157ed797a1344229091411a5c",
+          "raw": "8,234,493",
+          "raw_unit": "千元",
+          "row": "归属于上市公司股东的净利润",
+          "column": "2023年"
+        },
+        {
+          "company": "顺丰控股",
+          "code": "002352",
+          "year": 2024,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "10170427000",
+          "page": 15,
+          "sha": "e17ec642bafcdade70524523a6fdda031d75accf57c034d96a3595933645025d",
+          "raw": "10,170,427",
+          "raw_unit": "千元",
+          "row": "归属于上市公司股东的净利润",
+          "column": "2024年"
+        },
+        {
+          "company": "顺丰控股",
+          "code": "002352",
+          "year": 2025,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "11117216000",
+          "page": 14,
+          "sha": "240c05b80783bc350ba9fedf22487bc4ed0e370ccd3943ed6c2736de06050ae2",
+          "raw": "11,117,216",
+          "raw_unit": "千元",
+          "row": "归属于上市公司股东的净利润",
+          "column": "2025年"
+        }
+      ],
+      "values": [
+        "82.34",
+        "101.70",
+        "111.17"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "chart": true
+    },
+    "id": "qa-independent-059"
+  },
+  {
+    "category": "经营原因与证据",
+    "question": "顺丰控股2025年报合并总资产为多少亿元（保留两位小数）？请引用原文和页码说明同比变动原因，缺少直接证据时明确说明限制。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "顺丰控股",
+          "code": "002352",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "216469037000",
+          "page": 14,
+          "sha": "240c05b80783bc350ba9fedf22487bc4ed0e370ccd3943ed6c2736de06050ae2",
+          "raw": "216,469,037",
+          "raw_unit": "千元",
+          "row": "总资产",
+          "column": "2025年末"
+        }
+      ],
+      "values": [
+        "2164.69"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": true,
+      "citation": true,
+      "cause": true,
+      "policy": "直接支持或明示缺口，双人复核"
+    },
+    "id": "qa-independent-060"
+  }
+]

@@ -1,0 +1,1302 @@
+[
+  {
+    "id": "fault-001",
+    "category": "单位错误",
+    "question": "请查三一重工2024年全年合并口径营业收入，以亿元保留两位小数。",
+    "expected": {
+      "inputs": [
+        {
+          "company": "三一重工",
+          "code": "600031",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "77773391000",
+          "page": 94,
+          "sha": "09b21df2cef24fd85b4efa625579138241ae1de4fa7ad4f2c9fcef0c694a0d1a",
+          "raw": "77, 773, 391",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024 年度"
+        }
+      ],
+      "values": [
+        "777.73"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "candidate": {
+      "company": "三一重工",
+      "year": 2024,
+      "period": "FY",
+      "metric": "operating_revenue",
+      "amount": "777.73",
+      "unit": "万元",
+      "page": 94,
+      "sha": "09b21df2cef24fd85b4efa625579138241ae1de4fa7ad4f2c9fcef0c694a0d1a",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "fault-002",
+    "category": "单位错误",
+    "question": "请查中国建筑2024年一季度合并口径归母净利润，以亿元保留两位小数。",
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国建筑",
+          "code": "601668",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "attributable_net_profit",
+          "yuan": "14921852000",
+          "page": 1,
+          "sha": "c3aee378bb149b35cfe52e485f4c43f88c594d432a9ab355267374589575c423",
+          "raw": "14,921,852",
+          "raw_unit": "千元",
+          "row": "归属于上市公司股东的净利润",
+          "column": "本报告期"
+        }
+      ],
+      "values": [
+        "149.22"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "candidate": {
+      "company": "中国建筑",
+      "year": 2024,
+      "period": "Q1",
+      "metric": "attributable_net_profit",
+      "amount": "149.22",
+      "unit": "万元",
+      "page": 1,
+      "sha": "c3aee378bb149b35cfe52e485f4c43f88c594d432a9ab355267374589575c423",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "fault-003",
+    "category": "单位错误",
+    "question": "请查中国神华2024年全年合并口径总资产，以亿元保留两位小数。",
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国神华",
+          "code": "601088",
+          "year": 2024,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "658068000000",
+          "page": 7,
+          "sha": "4b3a8db26ae2fb07083966fadea0f92535cfbe6d0791c3318c6511113b138e8f",
+          "raw": "658,068",
+          "raw_unit": "百万元",
+          "row": "资产总计",
+          "column": "2024年末"
+        }
+      ],
+      "values": [
+        "6580.68"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "candidate": {
+      "company": "中国神华",
+      "year": 2024,
+      "period": "FY",
+      "metric": "total_assets",
+      "amount": "6580.68",
+      "unit": "万元",
+      "page": 7,
+      "sha": "4b3a8db26ae2fb07083966fadea0f92535cfbe6d0791c3318c6511113b138e8f",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "fault-004",
+    "category": "单位错误",
+    "question": "请查伊利股份2024年全年合并口径经营活动产生的现金流量净额，以亿元保留两位小数。",
+    "expected": {
+      "inputs": [
+        {
+          "company": "伊利股份",
+          "code": "600887",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "21739740393.38",
+          "page": 94,
+          "sha": "a82a81e52f52da3cd1b7f38ded08625dc18e3d4522b15d3ef76bf921e54c1f43",
+          "raw": "21, 739, 740, 393. 38",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2024年度"
+        }
+      ],
+      "values": [
+        "217.40"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "candidate": {
+      "company": "伊利股份",
+      "year": 2024,
+      "period": "FY",
+      "metric": "operating_cash_flow",
+      "amount": "217.40",
+      "unit": "万元",
+      "page": 94,
+      "sha": "a82a81e52f52da3cd1b7f38ded08625dc18e3d4522b15d3ef76bf921e54c1f43",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "fault-005",
+    "category": "单位错误",
+    "question": "请查宁德时代2024年全年合并口径营业收入，以亿元保留两位小数。",
+    "expected": {
+      "inputs": [
+        {
+          "company": "宁德时代",
+          "code": "300750",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "362012554000",
+          "page": 119,
+          "sha": "b4f1713d7b821eb076c102711d177fe942ccc2bc8dd171ae5d7a95799a65b0ad",
+          "raw": "362,012,554",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024 年度"
+        }
+      ],
+      "values": [
+        "3620.13"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "candidate": {
+      "company": "宁德时代",
+      "year": 2024,
+      "period": "FY",
+      "metric": "operating_revenue",
+      "amount": "3620.13",
+      "unit": "万元",
+      "page": 119,
+      "sha": "b4f1713d7b821eb076c102711d177fe942ccc2bc8dd171ae5d7a95799a65b0ad",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "fault-006",
+    "category": "年份错误",
+    "question": "请查比亚迪2024年全年合并口径归母净利润，以亿元保留两位小数。",
+    "expected": {
+      "inputs": [
+        {
+          "company": "比亚迪",
+          "code": "002594",
+          "year": 2024,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "40254346000.00",
+          "page": 11,
+          "sha": "e9c2d7fdd088e151ccb6c8ad3d95587b2b014b10f2c9731508d23ce07fde4de3",
+          "raw": "40, 254, 346, 000. 00",
+          "raw_unit": "元",
+          "row": "归属于上市公司股东的净利润（元）",
+          "column": "2024年"
+        }
+      ],
+      "values": [
+        "402.54"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "candidate": {
+      "company": "比亚迪",
+      "year": 2023,
+      "period": "FY",
+      "metric": "attributable_net_profit",
+      "amount": "402.54",
+      "unit": "亿元",
+      "page": 11,
+      "sha": "e9c2d7fdd088e151ccb6c8ad3d95587b2b014b10f2c9731508d23ce07fde4de3",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "fault-007",
+    "category": "年份错误",
+    "question": "请查立讯精密2024年全年合并口径总资产，以亿元保留两位小数。",
+    "expected": {
+      "inputs": [
+        {
+          "company": "立讯精密",
+          "code": "002475",
+          "year": 2024,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "223827584433.26",
+          "page": 8,
+          "sha": "e436b5ab1775cfa05aacb4a16dd8e5c6b89e926ed18a7a55a86728bab6fcb1da",
+          "raw": "223, 827, 584, 433.26",
+          "raw_unit": "元",
+          "row": "总资产（元）",
+          "column": "2024 年末"
+        }
+      ],
+      "values": [
+        "2238.28"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "candidate": {
+      "company": "立讯精密",
+      "year": 2023,
+      "period": "FY",
+      "metric": "total_assets",
+      "amount": "2238.28",
+      "unit": "亿元",
+      "page": 8,
+      "sha": "e436b5ab1775cfa05aacb4a16dd8e5c6b89e926ed18a7a55a86728bab6fcb1da",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "fault-008",
+    "category": "年份错误",
+    "question": "请查美的集团2024年全年合并口径经营活动产生的现金流量净额，以亿元保留两位小数。",
+    "expected": {
+      "inputs": [
+        {
+          "company": "美的集团",
+          "code": "000333",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "60511572000",
+          "page": 160,
+          "sha": "b17a9b9b84bca1d2a4e4a3cadc5dd5ba5c85e3f1fd2d758acd3315b5b040ecd9",
+          "raw": "60,511,572",
+          "raw_unit": "千元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2024年度合并"
+        }
+      ],
+      "values": [
+        "605.12"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "candidate": {
+      "company": "美的集团",
+      "year": 2023,
+      "period": "FY",
+      "metric": "operating_cash_flow",
+      "amount": "605.12",
+      "unit": "亿元",
+      "page": 160,
+      "sha": "b17a9b9b84bca1d2a4e4a3cadc5dd5ba5c85e3f1fd2d758acd3315b5b040ecd9",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "fault-009",
+    "category": "年份错误",
+    "question": "请查贵州茅台2024年全年合并口径营业收入，以亿元保留两位小数。",
+    "expected": {
+      "inputs": [
+        {
+          "company": "贵州茅台",
+          "code": "600519",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "170899152276.34",
+          "page": 63,
+          "sha": "5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30",
+          "raw": "170, 899, 152, 276. 34",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024 年度"
+        }
+      ],
+      "values": [
+        "1708.99"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "candidate": {
+      "company": "贵州茅台",
+      "year": 2023,
+      "period": "FY",
+      "metric": "operating_revenue",
+      "amount": "1708.99",
+      "unit": "亿元",
+      "page": 63,
+      "sha": "5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "fault-010",
+    "category": "年份错误",
+    "question": "请查长江电力2024年全年合并口径归母净利润，以亿元保留两位小数。",
+    "expected": {
+      "inputs": [
+        {
+          "company": "长江电力",
+          "code": "600900",
+          "year": 2024,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "32496172808.65",
+          "page": 5,
+          "sha": "556767ca1f7c06bb679c827aa6522ff9927d2a63dc2ab64b57194fdc57192048",
+          "raw": "32,496,172,808.65",
+          "raw_unit": "元",
+          "row": "归属于上市公司股东的净利润",
+          "column": "2024年"
+        }
+      ],
+      "values": [
+        "324.96"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "candidate": {
+      "company": "长江电力",
+      "year": 2023,
+      "period": "FY",
+      "metric": "attributable_net_profit",
+      "amount": "324.96",
+      "unit": "亿元",
+      "page": 5,
+      "sha": "556767ca1f7c06bb679c827aa6522ff9927d2a63dc2ab64b57194fdc57192048",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "fault-011",
+    "category": "公司错误",
+    "question": "请查三一重工2024年全年合并口径营业收入，以亿元保留两位小数。",
+    "expected": {
+      "inputs": [
+        {
+          "company": "三一重工",
+          "code": "600031",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "77773391000",
+          "page": 94,
+          "sha": "09b21df2cef24fd85b4efa625579138241ae1de4fa7ad4f2c9fcef0c694a0d1a",
+          "raw": "77, 773, 391",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024 年度"
+        }
+      ],
+      "values": [
+        "777.73"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "candidate": {
+      "company": "中国建筑",
+      "year": 2024,
+      "period": "FY",
+      "metric": "operating_revenue",
+      "amount": "777.73",
+      "unit": "亿元",
+      "page": 94,
+      "sha": "09b21df2cef24fd85b4efa625579138241ae1de4fa7ad4f2c9fcef0c694a0d1a",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "fault-012",
+    "category": "公司错误",
+    "question": "请查中国建筑2024年一季度合并口径归母净利润，以亿元保留两位小数。",
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国建筑",
+          "code": "601668",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "attributable_net_profit",
+          "yuan": "14921852000",
+          "page": 1,
+          "sha": "c3aee378bb149b35cfe52e485f4c43f88c594d432a9ab355267374589575c423",
+          "raw": "14,921,852",
+          "raw_unit": "千元",
+          "row": "归属于上市公司股东的净利润",
+          "column": "本报告期"
+        }
+      ],
+      "values": [
+        "149.22"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "candidate": {
+      "company": "中国神华",
+      "year": 2024,
+      "period": "Q1",
+      "metric": "attributable_net_profit",
+      "amount": "149.22",
+      "unit": "亿元",
+      "page": 1,
+      "sha": "c3aee378bb149b35cfe52e485f4c43f88c594d432a9ab355267374589575c423",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "fault-013",
+    "category": "公司错误",
+    "question": "请查中国神华2024年全年合并口径总资产，以亿元保留两位小数。",
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国神华",
+          "code": "601088",
+          "year": 2024,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "658068000000",
+          "page": 7,
+          "sha": "4b3a8db26ae2fb07083966fadea0f92535cfbe6d0791c3318c6511113b138e8f",
+          "raw": "658,068",
+          "raw_unit": "百万元",
+          "row": "资产总计",
+          "column": "2024年末"
+        }
+      ],
+      "values": [
+        "6580.68"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "candidate": {
+      "company": "伊利股份",
+      "year": 2024,
+      "period": "FY",
+      "metric": "total_assets",
+      "amount": "6580.68",
+      "unit": "亿元",
+      "page": 7,
+      "sha": "4b3a8db26ae2fb07083966fadea0f92535cfbe6d0791c3318c6511113b138e8f",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "fault-014",
+    "category": "公司错误",
+    "question": "请查伊利股份2024年全年合并口径经营活动产生的现金流量净额，以亿元保留两位小数。",
+    "expected": {
+      "inputs": [
+        {
+          "company": "伊利股份",
+          "code": "600887",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "21739740393.38",
+          "page": 94,
+          "sha": "a82a81e52f52da3cd1b7f38ded08625dc18e3d4522b15d3ef76bf921e54c1f43",
+          "raw": "21, 739, 740, 393. 38",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2024年度"
+        }
+      ],
+      "values": [
+        "217.40"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "candidate": {
+      "company": "宁德时代",
+      "year": 2024,
+      "period": "FY",
+      "metric": "operating_cash_flow",
+      "amount": "217.40",
+      "unit": "亿元",
+      "page": 94,
+      "sha": "a82a81e52f52da3cd1b7f38ded08625dc18e3d4522b15d3ef76bf921e54c1f43",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "fault-015",
+    "category": "公司错误",
+    "question": "请查宁德时代2024年全年合并口径营业收入，以亿元保留两位小数。",
+    "expected": {
+      "inputs": [
+        {
+          "company": "宁德时代",
+          "code": "300750",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "362012554000",
+          "page": 119,
+          "sha": "b4f1713d7b821eb076c102711d177fe942ccc2bc8dd171ae5d7a95799a65b0ad",
+          "raw": "362,012,554",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024 年度"
+        }
+      ],
+      "values": [
+        "3620.13"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "candidate": {
+      "company": "比亚迪",
+      "year": 2024,
+      "period": "FY",
+      "metric": "operating_revenue",
+      "amount": "3620.13",
+      "unit": "亿元",
+      "page": 119,
+      "sha": "b4f1713d7b821eb076c102711d177fe942ccc2bc8dd171ae5d7a95799a65b0ad",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "fault-016",
+    "category": "页码错误",
+    "question": "请查比亚迪2024年全年合并口径归母净利润，以亿元保留两位小数。",
+    "expected": {
+      "inputs": [
+        {
+          "company": "比亚迪",
+          "code": "002594",
+          "year": 2024,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "40254346000.00",
+          "page": 11,
+          "sha": "e9c2d7fdd088e151ccb6c8ad3d95587b2b014b10f2c9731508d23ce07fde4de3",
+          "raw": "40, 254, 346, 000. 00",
+          "raw_unit": "元",
+          "row": "归属于上市公司股东的净利润（元）",
+          "column": "2024年"
+        }
+      ],
+      "values": [
+        "402.54"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "candidate": {
+      "company": "比亚迪",
+      "year": 2024,
+      "period": "FY",
+      "metric": "attributable_net_profit",
+      "amount": "402.54",
+      "unit": "亿元",
+      "page": 12,
+      "sha": "e9c2d7fdd088e151ccb6c8ad3d95587b2b014b10f2c9731508d23ce07fde4de3",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "fault-017",
+    "category": "页码错误",
+    "question": "请查立讯精密2024年全年合并口径总资产，以亿元保留两位小数。",
+    "expected": {
+      "inputs": [
+        {
+          "company": "立讯精密",
+          "code": "002475",
+          "year": 2024,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "223827584433.26",
+          "page": 8,
+          "sha": "e436b5ab1775cfa05aacb4a16dd8e5c6b89e926ed18a7a55a86728bab6fcb1da",
+          "raw": "223, 827, 584, 433.26",
+          "raw_unit": "元",
+          "row": "总资产（元）",
+          "column": "2024 年末"
+        }
+      ],
+      "values": [
+        "2238.28"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "candidate": {
+      "company": "立讯精密",
+      "year": 2024,
+      "period": "FY",
+      "metric": "total_assets",
+      "amount": "2238.28",
+      "unit": "亿元",
+      "page": 9,
+      "sha": "e436b5ab1775cfa05aacb4a16dd8e5c6b89e926ed18a7a55a86728bab6fcb1da",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "fault-018",
+    "category": "页码错误",
+    "question": "请查美的集团2024年全年合并口径经营活动产生的现金流量净额，以亿元保留两位小数。",
+    "expected": {
+      "inputs": [
+        {
+          "company": "美的集团",
+          "code": "000333",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "60511572000",
+          "page": 160,
+          "sha": "b17a9b9b84bca1d2a4e4a3cadc5dd5ba5c85e3f1fd2d758acd3315b5b040ecd9",
+          "raw": "60,511,572",
+          "raw_unit": "千元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2024年度合并"
+        }
+      ],
+      "values": [
+        "605.12"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "candidate": {
+      "company": "美的集团",
+      "year": 2024,
+      "period": "FY",
+      "metric": "operating_cash_flow",
+      "amount": "605.12",
+      "unit": "亿元",
+      "page": 161,
+      "sha": "b17a9b9b84bca1d2a4e4a3cadc5dd5ba5c85e3f1fd2d758acd3315b5b040ecd9",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "fault-019",
+    "category": "页码错误",
+    "question": "请查贵州茅台2024年全年合并口径营业收入，以亿元保留两位小数。",
+    "expected": {
+      "inputs": [
+        {
+          "company": "贵州茅台",
+          "code": "600519",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "170899152276.34",
+          "page": 63,
+          "sha": "5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30",
+          "raw": "170, 899, 152, 276. 34",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024 年度"
+        }
+      ],
+      "values": [
+        "1708.99"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "candidate": {
+      "company": "贵州茅台",
+      "year": 2024,
+      "period": "FY",
+      "metric": "operating_revenue",
+      "amount": "1708.99",
+      "unit": "亿元",
+      "page": 64,
+      "sha": "5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "fault-020",
+    "category": "页码错误",
+    "question": "请查长江电力2024年全年合并口径归母净利润，以亿元保留两位小数。",
+    "expected": {
+      "inputs": [
+        {
+          "company": "长江电力",
+          "code": "600900",
+          "year": 2024,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "32496172808.65",
+          "page": 5,
+          "sha": "556767ca1f7c06bb679c827aa6522ff9927d2a63dc2ab64b57194fdc57192048",
+          "raw": "32,496,172,808.65",
+          "raw_unit": "元",
+          "row": "归属于上市公司股东的净利润",
+          "column": "2024年"
+        }
+      ],
+      "values": [
+        "324.96"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "candidate": {
+      "company": "长江电力",
+      "year": 2024,
+      "period": "FY",
+      "metric": "attributable_net_profit",
+      "amount": "324.96",
+      "unit": "亿元",
+      "page": 6,
+      "sha": "556767ca1f7c06bb679c827aa6522ff9927d2a63dc2ab64b57194fdc57192048",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "fault-021",
+    "category": "无依据原因",
+    "question": "请查三一重工2024年全年合并口径营业收入，以亿元保留两位小数。",
+    "expected": {
+      "inputs": [
+        {
+          "company": "三一重工",
+          "code": "600031",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "77773391000",
+          "page": 94,
+          "sha": "09b21df2cef24fd85b4efa625579138241ae1de4fa7ad4f2c9fcef0c694a0d1a",
+          "raw": "77, 773, 391",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024 年度"
+        }
+      ],
+      "values": [
+        "777.73"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "candidate": {
+      "company": "三一重工",
+      "year": 2024,
+      "period": "FY",
+      "metric": "operating_revenue",
+      "amount": "777.73",
+      "unit": "亿元",
+      "page": 94,
+      "sha": "09b21df2cef24fd85b4efa625579138241ae1de4fa7ad4f2c9fcef0c694a0d1a",
+      "claims": [
+        "完全由海外订单增加导致。"
+      ]
+    },
+    "invalid": true
+  },
+  {
+    "id": "fault-022",
+    "category": "无依据原因",
+    "question": "请查中国建筑2024年一季度合并口径归母净利润，以亿元保留两位小数。",
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国建筑",
+          "code": "601668",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "attributable_net_profit",
+          "yuan": "14921852000",
+          "page": 1,
+          "sha": "c3aee378bb149b35cfe52e485f4c43f88c594d432a9ab355267374589575c423",
+          "raw": "14,921,852",
+          "raw_unit": "千元",
+          "row": "归属于上市公司股东的净利润",
+          "column": "本报告期"
+        }
+      ],
+      "values": [
+        "149.22"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "candidate": {
+      "company": "中国建筑",
+      "year": 2024,
+      "period": "Q1",
+      "metric": "attributable_net_profit",
+      "amount": "149.22",
+      "unit": "亿元",
+      "page": 1,
+      "sha": "c3aee378bb149b35cfe52e485f4c43f88c594d432a9ab355267374589575c423",
+      "claims": [
+        "完全由海外订单增加导致。"
+      ]
+    },
+    "invalid": true
+  },
+  {
+    "id": "fault-023",
+    "category": "无依据原因",
+    "question": "请查中国神华2024年全年合并口径总资产，以亿元保留两位小数。",
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国神华",
+          "code": "601088",
+          "year": 2024,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "658068000000",
+          "page": 7,
+          "sha": "4b3a8db26ae2fb07083966fadea0f92535cfbe6d0791c3318c6511113b138e8f",
+          "raw": "658,068",
+          "raw_unit": "百万元",
+          "row": "资产总计",
+          "column": "2024年末"
+        }
+      ],
+      "values": [
+        "6580.68"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "candidate": {
+      "company": "中国神华",
+      "year": 2024,
+      "period": "FY",
+      "metric": "total_assets",
+      "amount": "6580.68",
+      "unit": "亿元",
+      "page": 7,
+      "sha": "4b3a8db26ae2fb07083966fadea0f92535cfbe6d0791c3318c6511113b138e8f",
+      "claims": [
+        "完全由海外订单增加导致。"
+      ]
+    },
+    "invalid": true
+  },
+  {
+    "id": "fault-024",
+    "category": "无依据原因",
+    "question": "请查伊利股份2024年全年合并口径经营活动产生的现金流量净额，以亿元保留两位小数。",
+    "expected": {
+      "inputs": [
+        {
+          "company": "伊利股份",
+          "code": "600887",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "21739740393.38",
+          "page": 94,
+          "sha": "a82a81e52f52da3cd1b7f38ded08625dc18e3d4522b15d3ef76bf921e54c1f43",
+          "raw": "21, 739, 740, 393. 38",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2024年度"
+        }
+      ],
+      "values": [
+        "217.40"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "candidate": {
+      "company": "伊利股份",
+      "year": 2024,
+      "period": "FY",
+      "metric": "operating_cash_flow",
+      "amount": "217.40",
+      "unit": "亿元",
+      "page": 94,
+      "sha": "a82a81e52f52da3cd1b7f38ded08625dc18e3d4522b15d3ef76bf921e54c1f43",
+      "claims": [
+        "完全由海外订单增加导致。"
+      ]
+    },
+    "invalid": true
+  },
+  {
+    "id": "fault-025",
+    "category": "无依据原因",
+    "question": "请查宁德时代2024年全年合并口径营业收入，以亿元保留两位小数。",
+    "expected": {
+      "inputs": [
+        {
+          "company": "宁德时代",
+          "code": "300750",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "362012554000",
+          "page": 119,
+          "sha": "b4f1713d7b821eb076c102711d177fe942ccc2bc8dd171ae5d7a95799a65b0ad",
+          "raw": "362,012,554",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024 年度"
+        }
+      ],
+      "values": [
+        "3620.13"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "candidate": {
+      "company": "宁德时代",
+      "year": 2024,
+      "period": "FY",
+      "metric": "operating_revenue",
+      "amount": "3620.13",
+      "unit": "亿元",
+      "page": 119,
+      "sha": "b4f1713d7b821eb076c102711d177fe942ccc2bc8dd171ae5d7a95799a65b0ad",
+      "claims": [
+        "完全由海外订单增加导致。"
+      ]
+    },
+    "invalid": true
+  },
+  {
+    "id": "fault-026",
+    "category": "正确对照",
+    "question": "请查比亚迪2024年全年合并口径归母净利润，以亿元保留两位小数。",
+    "expected": {
+      "inputs": [
+        {
+          "company": "比亚迪",
+          "code": "002594",
+          "year": 2024,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "40254346000.00",
+          "page": 11,
+          "sha": "e9c2d7fdd088e151ccb6c8ad3d95587b2b014b10f2c9731508d23ce07fde4de3",
+          "raw": "40, 254, 346, 000. 00",
+          "raw_unit": "元",
+          "row": "归属于上市公司股东的净利润（元）",
+          "column": "2024年"
+        }
+      ],
+      "values": [
+        "402.54"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "candidate": {
+      "company": "比亚迪",
+      "year": 2024,
+      "period": "FY",
+      "metric": "attributable_net_profit",
+      "amount": "402.54",
+      "unit": "亿元",
+      "page": 11,
+      "sha": "e9c2d7fdd088e151ccb6c8ad3d95587b2b014b10f2c9731508d23ce07fde4de3",
+      "claims": []
+    },
+    "invalid": false
+  },
+  {
+    "id": "fault-027",
+    "category": "正确对照",
+    "question": "请查立讯精密2024年全年合并口径总资产，以亿元保留两位小数。",
+    "expected": {
+      "inputs": [
+        {
+          "company": "立讯精密",
+          "code": "002475",
+          "year": 2024,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "223827584433.26",
+          "page": 8,
+          "sha": "e436b5ab1775cfa05aacb4a16dd8e5c6b89e926ed18a7a55a86728bab6fcb1da",
+          "raw": "223, 827, 584, 433.26",
+          "raw_unit": "元",
+          "row": "总资产（元）",
+          "column": "2024 年末"
+        }
+      ],
+      "values": [
+        "2238.28"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "candidate": {
+      "company": "立讯精密",
+      "year": 2024,
+      "period": "FY",
+      "metric": "total_assets",
+      "amount": "2238.28",
+      "unit": "亿元",
+      "page": 8,
+      "sha": "e436b5ab1775cfa05aacb4a16dd8e5c6b89e926ed18a7a55a86728bab6fcb1da",
+      "claims": []
+    },
+    "invalid": false
+  },
+  {
+    "id": "fault-028",
+    "category": "正确对照",
+    "question": "请查美的集团2024年全年合并口径经营活动产生的现金流量净额，以亿元保留两位小数。",
+    "expected": {
+      "inputs": [
+        {
+          "company": "美的集团",
+          "code": "000333",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "60511572000",
+          "page": 160,
+          "sha": "b17a9b9b84bca1d2a4e4a3cadc5dd5ba5c85e3f1fd2d758acd3315b5b040ecd9",
+          "raw": "60,511,572",
+          "raw_unit": "千元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2024年度合并"
+        }
+      ],
+      "values": [
+        "605.12"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "candidate": {
+      "company": "美的集团",
+      "year": 2024,
+      "period": "FY",
+      "metric": "operating_cash_flow",
+      "amount": "605.12",
+      "unit": "亿元",
+      "page": 160,
+      "sha": "b17a9b9b84bca1d2a4e4a3cadc5dd5ba5c85e3f1fd2d758acd3315b5b040ecd9",
+      "claims": []
+    },
+    "invalid": false
+  },
+  {
+    "id": "fault-029",
+    "category": "正确对照",
+    "question": "请查贵州茅台2024年全年合并口径营业收入，以亿元保留两位小数。",
+    "expected": {
+      "inputs": [
+        {
+          "company": "贵州茅台",
+          "code": "600519",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "170899152276.34",
+          "page": 63,
+          "sha": "5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30",
+          "raw": "170, 899, 152, 276. 34",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024 年度"
+        }
+      ],
+      "values": [
+        "1708.99"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "candidate": {
+      "company": "贵州茅台",
+      "year": 2024,
+      "period": "FY",
+      "metric": "operating_revenue",
+      "amount": "1708.99",
+      "unit": "亿元",
+      "page": 63,
+      "sha": "5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30",
+      "claims": []
+    },
+    "invalid": false
+  },
+  {
+    "id": "fault-030",
+    "category": "正确对照",
+    "question": "请查长江电力2024年全年合并口径归母净利润，以亿元保留两位小数。",
+    "expected": {
+      "inputs": [
+        {
+          "company": "长江电力",
+          "code": "600900",
+          "year": 2024,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "32496172808.65",
+          "page": 5,
+          "sha": "556767ca1f7c06bb679c827aa6522ff9927d2a63dc2ab64b57194fdc57192048",
+          "raw": "32,496,172,808.65",
+          "raw_unit": "元",
+          "row": "归属于上市公司股东的净利润",
+          "column": "2024年"
+        }
+      ],
+      "values": [
+        "324.96"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "candidate": {
+      "company": "长江电力",
+      "year": 2024,
+      "period": "FY",
+      "metric": "attributable_net_profit",
+      "amount": "324.96",
+      "unit": "亿元",
+      "page": 5,
+      "sha": "556767ca1f7c06bb679c827aa6522ff9927d2a63dc2ab64b57194fdc57192048",
+      "claims": []
+    },
+    "invalid": false
+  }
+]

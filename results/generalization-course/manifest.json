@@ -1,0 +1,15 @@
+{
+  "kind": "generalization",
+  "run_id": "generalization-course",
+  "model": "deepseek-flash",
+  "embedding": "text-embedding-v4",
+  "version": "eba58e986717dd21887a5a759c4fc633bfed16bb84bb8f7189b5fd11f33c1d18",
+  "source": "2f5965619145eafd9048aab8a86c2890d32d0a13b1d3ddd85896cddb55147132",
+  "scorer": "b145280493773fd59441cf282abe72dd5e20ebf453ae1a69897e619d97276446",
+  "dataset": "0e098cab91eaaf747ea2c9e923d5bd12c9516e13ebb8e4274081177603daf16e",
+  "total": 25,
+  "temperature": 0,
+  "max_tokens": 3072,
+  "thinking": false,
+  "started": "2026-12-14T15:13:04+00:00"
+}

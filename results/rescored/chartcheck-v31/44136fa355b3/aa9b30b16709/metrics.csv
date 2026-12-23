@@ -1,0 +1,14 @@
+﻿id,mode,category,question,answer,error,ms,tokens,calls_count,complete,provisional,pending,numeric,citation,partial,status,subtasks,cause_success,gap_disclosed,correct_gap,hallucination,unsupported_proxy,refusal,context,wrong_value,wrong_inheritance
+generalization-005,D,跨年趋势,画出恒瑞医药2023年至2025年各年合并营业收入折线图，亿元，保留两位小数。,恒瑞医药营业收入（合并口径）为2023 年报 228.20 亿元、2024 年报 279.85 亿元、2025 年报 316.29 亿元。,,1656.0,6224,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'chart': True}",,,,False,False,,,False,
+generalization-010,D,跨年趋势,画出顺丰控股2023年至2025年各年合并营业收入折线图，亿元，保留两位小数。,"顺丰控股营业收入（合并口径）为2023 年报 2,584.09 亿元、2024 年报 2,844.20 亿元、2025 年报 3,082.27 亿元。",,1625.0,6224,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'chart': True}",,,,False,False,,,False,
+generalization-015,D,跨年趋势,画出中国联通2023年至2025年各年合并营业收入折线图，亿元，保留两位小数。,"中国联通营业收入（合并口径）为2023 年报 3,725.97 亿元、2024 年报 3,895.89 亿元、2025 年报 3,922.23 亿元。",,1688.0,6222,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'chart': True}",,,,False,False,,,False,
+generalization-020,D,跨年趋势,画出金山办公2023年至2025年各年合并营业收入折线图，亿元，保留两位小数。,"| 公司 | 报告期 | 指标 | 口径 | 数值 | 单位 |
+|---|---|---|---|---:|---|
+| 金山办公 | 2023 年报 | 营业收入 | 合并 | 45.56 | 亿元 |
+| 金山办公 | 2024 年报 | 营业收入 | 合并 | 51.21 | 亿元 |
+| 金山办公 | 2025 年报 | 营业收入 | 合并 | 59.29 | 亿元 |",,1531.0,6207,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'chart': True}",,,,False,False,,,False,
+generalization-025,D,跨年趋势,画出宝钢股份2023年至2025年各年合并营业收入折线图，亿元，保留两位小数。,"| 公司 | 报告期 | 指标 | 口径 | 数值 | 单位 |
+|---|---|---|---|---:|---|
+| 宝钢股份 | 2023 年报 | 营业收入 | 合并 | 3,445.00 | 亿元 |
+| 宝钢股份 | 2024 年报 | 营业收入 | 合并 | 3,221.16 | 亿元 |
+| 宝钢股份 | 2025 年报 | 营业收入 | 合并 | 3,175.08 | 亿元 |",,1453.0,6209,1,True,True,False,True,True,False,complete,"{'numeric': True, 'identity': True, 'chart': True}",,,,False,False,,,False,

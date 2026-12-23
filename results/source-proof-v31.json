@@ -1,0 +1,2889 @@
+{
+  "algorithm": "84b7d3f009af5efac8db4a0010efc2fafc808b0420db3bec2f97bc21d27d247f",
+  "copied": {
+    "base": 439,
+    "expanded": 499
+  },
+  "items": [
+    {
+      "company": "三一重工",
+      "metric": "attributable_net_profit",
+      "year": 2023,
+      "sha": "4cab0da4413e97becc91cac969d4cd19dc0fb87d8645d750424e1bdf600ebee9",
+      "page": 96,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 2014.153,
+      "receipt_ms": 1.622,
+      "stats": {
+        "identity_ms": 0.888,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "三一重工",
+      "metric": "operating_cash_flow",
+      "year": 2023,
+      "sha": "4cab0da4413e97becc91cac969d4cd19dc0fb87d8645d750424e1bdf600ebee9",
+      "page": 98,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 432.656,
+      "receipt_ms": 1.68,
+      "stats": {
+        "identity_ms": 0.876,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "三一重工",
+      "metric": "operating_revenue",
+      "year": 2023,
+      "sha": "4cab0da4413e97becc91cac969d4cd19dc0fb87d8645d750424e1bdf600ebee9",
+      "page": 95,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 23.033,
+      "receipt_ms": 1.635,
+      "stats": {
+        "identity_ms": 0.837,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "三一重工",
+      "metric": "total_assets",
+      "year": 2023,
+      "sha": "4cab0da4413e97becc91cac969d4cd19dc0fb87d8645d750424e1bdf600ebee9",
+      "page": 92,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 942.893,
+      "receipt_ms": 2.209,
+      "stats": {
+        "identity_ms": 1.324,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "三一重工",
+      "metric": "attributable_net_profit",
+      "year": 2024,
+      "sha": "09b21df2cef24fd85b4efa625579138241ae1de4fa7ad4f2c9fcef0c694a0d1a",
+      "page": 95,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 1713.26,
+      "receipt_ms": 1.806,
+      "stats": {
+        "identity_ms": 1.004,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "三一重工",
+      "metric": "operating_cash_flow",
+      "year": 2024,
+      "sha": "09b21df2cef24fd85b4efa625579138241ae1de4fa7ad4f2c9fcef0c694a0d1a",
+      "page": 98,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 1044.357,
+      "receipt_ms": 2.284,
+      "stats": {
+        "identity_ms": 1.299,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "三一重工",
+      "metric": "operating_revenue",
+      "year": 2024,
+      "sha": "09b21df2cef24fd85b4efa625579138241ae1de4fa7ad4f2c9fcef0c694a0d1a",
+      "page": 94,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 23.189,
+      "receipt_ms": 1.533,
+      "stats": {
+        "identity_ms": 0.762,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "三一重工",
+      "metric": "total_assets",
+      "year": 2024,
+      "sha": "09b21df2cef24fd85b4efa625579138241ae1de4fa7ad4f2c9fcef0c694a0d1a",
+      "page": 91,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 937.277,
+      "receipt_ms": 1.704,
+      "stats": {
+        "identity_ms": 0.922,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "三一重工",
+      "metric": "attributable_net_profit",
+      "year": 2025,
+      "sha": "d3f470600ec7d03ff9eb6257a74d1a07486406e02beb55b1f2bab5aaabb173e5",
+      "page": 90,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 1100.573,
+      "receipt_ms": 1.778,
+      "stats": {
+        "identity_ms": 0.969,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "三一重工",
+      "metric": "operating_cash_flow",
+      "year": 2025,
+      "sha": "d3f470600ec7d03ff9eb6257a74d1a07486406e02beb55b1f2bab5aaabb173e5",
+      "page": 92,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 242.738,
+      "receipt_ms": 1.569,
+      "stats": {
+        "identity_ms": 0.818,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "三一重工",
+      "metric": "operating_revenue",
+      "year": 2025,
+      "sha": "d3f470600ec7d03ff9eb6257a74d1a07486406e02beb55b1f2bab5aaabb173e5",
+      "page": 89,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 13.085,
+      "receipt_ms": 1.476,
+      "stats": {
+        "identity_ms": 0.718,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "三一重工",
+      "metric": "total_assets",
+      "year": 2025,
+      "sha": "d3f470600ec7d03ff9eb6257a74d1a07486406e02beb55b1f2bab5aaabb173e5",
+      "page": 86,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 476.756,
+      "receipt_ms": 1.903,
+      "stats": {
+        "identity_ms": 0.943,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国建筑",
+      "metric": "attributable_net_profit",
+      "year": 2023,
+      "sha": "5e4e7e5dcf13b1e4d20ee52fd0f05872729f9bc9d86d08f49785f9400ea82da8",
+      "page": 13,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 2199.835,
+      "receipt_ms": 1.552,
+      "stats": {
+        "identity_ms": 0.862,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国建筑",
+      "metric": "operating_cash_flow",
+      "year": 2023,
+      "sha": "5e4e7e5dcf13b1e4d20ee52fd0f05872729f9bc9d86d08f49785f9400ea82da8",
+      "page": 13,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 3.398,
+      "receipt_ms": 1.487,
+      "stats": {
+        "identity_ms": 0.811,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国建筑",
+      "metric": "operating_revenue",
+      "year": 2023,
+      "sha": "5e4e7e5dcf13b1e4d20ee52fd0f05872729f9bc9d86d08f49785f9400ea82da8",
+      "page": 13,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 3.507,
+      "receipt_ms": 1.405,
+      "stats": {
+        "identity_ms": 0.81,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国建筑",
+      "metric": "total_assets",
+      "year": 2023,
+      "sha": "5e4e7e5dcf13b1e4d20ee52fd0f05872729f9bc9d86d08f49785f9400ea82da8",
+      "page": 13,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 4.021,
+      "receipt_ms": 1.574,
+      "stats": {
+        "identity_ms": 0.87,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国建筑",
+      "metric": "attributable_net_profit",
+      "year": 2024,
+      "sha": "fb6f713453da7dc53c12cb53653ceef590e5cf503d721faf16d9d9b3cdaf090d",
+      "page": 13,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 2319.925,
+      "receipt_ms": 1.746,
+      "stats": {
+        "identity_ms": 1.016,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国建筑",
+      "metric": "operating_cash_flow",
+      "year": 2024,
+      "sha": "fb6f713453da7dc53c12cb53653ceef590e5cf503d721faf16d9d9b3cdaf090d",
+      "page": 13,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 3.785,
+      "receipt_ms": 1.405,
+      "stats": {
+        "identity_ms": 0.776,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国建筑",
+      "metric": "operating_revenue",
+      "year": 2024,
+      "sha": "fb6f713453da7dc53c12cb53653ceef590e5cf503d721faf16d9d9b3cdaf090d",
+      "page": 13,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 4.543,
+      "receipt_ms": 1.978,
+      "stats": {
+        "identity_ms": 1.169,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国建筑",
+      "metric": "total_assets",
+      "year": 2024,
+      "sha": "fb6f713453da7dc53c12cb53653ceef590e5cf503d721faf16d9d9b3cdaf090d",
+      "page": 13,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 4.222,
+      "receipt_ms": 1.62,
+      "stats": {
+        "identity_ms": 0.894,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国建筑",
+      "metric": "attributable_net_profit",
+      "year": 2025,
+      "sha": "be7c5a9a87af23f0f08405942c4159aac7be9dbb72c6979da56b81e69f588815",
+      "page": 13,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 2134.758,
+      "receipt_ms": 1.764,
+      "stats": {
+        "identity_ms": 0.944,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国建筑",
+      "metric": "operating_cash_flow",
+      "year": 2025,
+      "sha": "be7c5a9a87af23f0f08405942c4159aac7be9dbb72c6979da56b81e69f588815",
+      "page": 13,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 4.372,
+      "receipt_ms": 1.719,
+      "stats": {
+        "identity_ms": 0.928,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国建筑",
+      "metric": "operating_revenue",
+      "year": 2025,
+      "sha": "be7c5a9a87af23f0f08405942c4159aac7be9dbb72c6979da56b81e69f588815",
+      "page": 13,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 4.504,
+      "receipt_ms": 1.674,
+      "stats": {
+        "identity_ms": 0.923,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国建筑",
+      "metric": "total_assets",
+      "year": 2025,
+      "sha": "be7c5a9a87af23f0f08405942c4159aac7be9dbb72c6979da56b81e69f588815",
+      "page": 13,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 4.745,
+      "receipt_ms": 1.712,
+      "stats": {
+        "identity_ms": 0.942,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国神华",
+      "metric": "attributable_net_profit",
+      "year": 2023,
+      "sha": "451aaacb1779c2572807a0f25985d8c18db355c2b40f3eef0a673210c9820bf9",
+      "page": 138,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 1230.472,
+      "receipt_ms": 1.647,
+      "stats": {
+        "identity_ms": 0.846,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国神华",
+      "metric": "operating_cash_flow",
+      "year": 2023,
+      "sha": "451aaacb1779c2572807a0f25985d8c18db355c2b40f3eef0a673210c9820bf9",
+      "page": 142,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 226.955,
+      "receipt_ms": 1.608,
+      "stats": {
+        "identity_ms": 0.765,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国神华",
+      "metric": "operating_revenue",
+      "year": 2023,
+      "sha": "451aaacb1779c2572807a0f25985d8c18db355c2b40f3eef0a673210c9820bf9",
+      "page": 137,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 262.587,
+      "receipt_ms": 1.495,
+      "stats": {
+        "identity_ms": 0.758,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国神华",
+      "metric": "total_assets",
+      "year": 2023,
+      "sha": "451aaacb1779c2572807a0f25985d8c18db355c2b40f3eef0a673210c9820bf9",
+      "page": 131,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 236.616,
+      "receipt_ms": 1.481,
+      "stats": {
+        "identity_ms": 0.76,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国神华",
+      "metric": "attributable_net_profit",
+      "year": 2024,
+      "sha": "4b3a8db26ae2fb07083966fadea0f92535cfbe6d0791c3318c6511113b138e8f",
+      "page": 143,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 980.949,
+      "receipt_ms": 1.751,
+      "stats": {
+        "identity_ms": 0.865,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国神华",
+      "metric": "operating_cash_flow",
+      "year": 2024,
+      "sha": "4b3a8db26ae2fb07083966fadea0f92535cfbe6d0791c3318c6511113b138e8f",
+      "page": 147,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 185.781,
+      "receipt_ms": 1.489,
+      "stats": {
+        "identity_ms": 0.757,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国神华",
+      "metric": "operating_revenue",
+      "year": 2024,
+      "sha": "4b3a8db26ae2fb07083966fadea0f92535cfbe6d0791c3318c6511113b138e8f",
+      "page": 142,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 210.643,
+      "receipt_ms": 1.378,
+      "stats": {
+        "identity_ms": 0.69,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国神华",
+      "metric": "total_assets",
+      "year": 2024,
+      "sha": "4b3a8db26ae2fb07083966fadea0f92535cfbe6d0791c3318c6511113b138e8f",
+      "page": 7,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 279.047,
+      "receipt_ms": 1.916,
+      "stats": {
+        "identity_ms": 1.138,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国神华",
+      "metric": "attributable_net_profit",
+      "year": 2025,
+      "sha": "7068df1231922b8a2fcfd0336d9ae6550dabf7c7edc152d680089df8cc126bd2",
+      "page": 156,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 1464.716,
+      "receipt_ms": 1.661,
+      "stats": {
+        "identity_ms": 0.892,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国神华",
+      "metric": "operating_cash_flow",
+      "year": 2025,
+      "sha": "7068df1231922b8a2fcfd0336d9ae6550dabf7c7edc152d680089df8cc126bd2",
+      "page": 160,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 408.935,
+      "receipt_ms": 1.409,
+      "stats": {
+        "identity_ms": 0.71,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国神华",
+      "metric": "operating_revenue",
+      "year": 2025,
+      "sha": "7068df1231922b8a2fcfd0336d9ae6550dabf7c7edc152d680089df8cc126bd2",
+      "page": 155,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 439.238,
+      "receipt_ms": 1.564,
+      "stats": {
+        "identity_ms": 0.748,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国神华",
+      "metric": "total_assets",
+      "year": 2025,
+      "sha": "7068df1231922b8a2fcfd0336d9ae6550dabf7c7edc152d680089df8cc126bd2",
+      "page": 148,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 398.782,
+      "receipt_ms": 1.508,
+      "stats": {
+        "identity_ms": 0.763,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国联通",
+      "metric": "attributable_net_profit",
+      "year": 2023,
+      "sha": "744478c65f5194900185e52fc9f4b7b26905dd30331e6bd1cad175e91c53ca52",
+      "page": 84,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 1754.65,
+      "receipt_ms": 1.757,
+      "stats": {
+        "identity_ms": 0.94,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国联通",
+      "metric": "operating_cash_flow",
+      "year": 2023,
+      "sha": "744478c65f5194900185e52fc9f4b7b26905dd30331e6bd1cad175e91c53ca52",
+      "page": 85,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 1080.043,
+      "receipt_ms": 1.786,
+      "stats": {
+        "identity_ms": 1.007,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国联通",
+      "metric": "operating_revenue",
+      "year": 2023,
+      "sha": "744478c65f5194900185e52fc9f4b7b26905dd30331e6bd1cad175e91c53ca52",
+      "page": 84,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 29.205,
+      "receipt_ms": 1.703,
+      "stats": {
+        "identity_ms": 0.87,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国联通",
+      "metric": "total_assets",
+      "year": 2023,
+      "sha": "744478c65f5194900185e52fc9f4b7b26905dd30331e6bd1cad175e91c53ca52",
+      "page": 82,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 585.604,
+      "receipt_ms": 1.756,
+      "stats": {
+        "identity_ms": 0.94,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国联通",
+      "metric": "attributable_net_profit",
+      "year": 2024,
+      "sha": "7042aab8d1bd3b1583c216e7757d107c7db627d5284854eb18def52434c44d8b",
+      "page": 7,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 1194.599,
+      "receipt_ms": 1.548,
+      "stats": {
+        "identity_ms": 0.789,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国联通",
+      "metric": "operating_cash_flow",
+      "year": 2024,
+      "sha": "7042aab8d1bd3b1583c216e7757d107c7db627d5284854eb18def52434c44d8b",
+      "page": 7,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 10.9,
+      "receipt_ms": 1.713,
+      "stats": {
+        "identity_ms": 0.892,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国联通",
+      "metric": "operating_revenue",
+      "year": 2024,
+      "sha": "7042aab8d1bd3b1583c216e7757d107c7db627d5284854eb18def52434c44d8b",
+      "page": 7,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 7.655,
+      "receipt_ms": 1.581,
+      "stats": {
+        "identity_ms": 0.792,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国联通",
+      "metric": "total_assets",
+      "year": 2024,
+      "sha": "7042aab8d1bd3b1583c216e7757d107c7db627d5284854eb18def52434c44d8b",
+      "page": 7,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 12.126,
+      "receipt_ms": 1.66,
+      "stats": {
+        "identity_ms": 0.851,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国联通",
+      "metric": "attributable_net_profit",
+      "year": 2025,
+      "sha": "f13c0ee26f35fa8d3486c0464f372dd6189c6f591e36dc38c3110c89d4638c4b",
+      "page": 7,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 1597.009,
+      "receipt_ms": 1.706,
+      "stats": {
+        "identity_ms": 0.932,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国联通",
+      "metric": "operating_cash_flow",
+      "year": 2025,
+      "sha": "f13c0ee26f35fa8d3486c0464f372dd6189c6f591e36dc38c3110c89d4638c4b",
+      "page": 7,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 7.84,
+      "receipt_ms": 1.627,
+      "stats": {
+        "identity_ms": 0.826,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国联通",
+      "metric": "operating_revenue",
+      "year": 2025,
+      "sha": "f13c0ee26f35fa8d3486c0464f372dd6189c6f591e36dc38c3110c89d4638c4b",
+      "page": 7,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 6.951,
+      "receipt_ms": 1.494,
+      "stats": {
+        "identity_ms": 0.732,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "中国联通",
+      "metric": "total_assets",
+      "year": 2025,
+      "sha": "f13c0ee26f35fa8d3486c0464f372dd6189c6f591e36dc38c3110c89d4638c4b",
+      "page": 7,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 10.146,
+      "receipt_ms": 1.519,
+      "stats": {
+        "identity_ms": 0.776,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "伊利股份",
+      "metric": "attributable_net_profit",
+      "year": 2023,
+      "sha": "d56b0be917eb89a07f092a3ecf1c269aea9f1698c51b648a53f69a0759ef44fe",
+      "page": 89,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 1685.028,
+      "receipt_ms": 1.914,
+      "stats": {
+        "identity_ms": 1.025,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "伊利股份",
+      "metric": "operating_cash_flow",
+      "year": 2023,
+      "sha": "d56b0be917eb89a07f092a3ecf1c269aea9f1698c51b648a53f69a0759ef44fe",
+      "page": 91,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 375.379,
+      "receipt_ms": 1.569,
+      "stats": {
+        "identity_ms": 0.83,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "伊利股份",
+      "metric": "operating_revenue",
+      "year": 2023,
+      "sha": "d56b0be917eb89a07f092a3ecf1c269aea9f1698c51b648a53f69a0759ef44fe",
+      "page": 88,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 12.841,
+      "receipt_ms": 1.997,
+      "stats": {
+        "identity_ms": 1.125,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "伊利股份",
+      "metric": "total_assets",
+      "year": 2023,
+      "sha": "d56b0be917eb89a07f092a3ecf1c269aea9f1698c51b648a53f69a0759ef44fe",
+      "page": 84,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 506.323,
+      "receipt_ms": 1.848,
+      "stats": {
+        "identity_ms": 0.971,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "伊利股份",
+      "metric": "attributable_net_profit",
+      "year": 2024,
+      "sha": "a82a81e52f52da3cd1b7f38ded08625dc18e3d4522b15d3ef76bf921e54c1f43",
+      "page": 92,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 1080.3,
+      "receipt_ms": 4.163,
+      "stats": {
+        "identity_ms": 2.447,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "伊利股份",
+      "metric": "operating_cash_flow",
+      "year": 2024,
+      "sha": "a82a81e52f52da3cd1b7f38ded08625dc18e3d4522b15d3ef76bf921e54c1f43",
+      "page": 94,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 235.674,
+      "receipt_ms": 1.825,
+      "stats": {
+        "identity_ms": 0.972,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "伊利股份",
+      "metric": "operating_revenue",
+      "year": 2024,
+      "sha": "a82a81e52f52da3cd1b7f38ded08625dc18e3d4522b15d3ef76bf921e54c1f43",
+      "page": 91,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 9.777,
+      "receipt_ms": 1.545,
+      "stats": {
+        "identity_ms": 0.761,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "伊利股份",
+      "metric": "total_assets",
+      "year": 2024,
+      "sha": "a82a81e52f52da3cd1b7f38ded08625dc18e3d4522b15d3ef76bf921e54c1f43",
+      "page": 87,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 330.203,
+      "receipt_ms": 1.544,
+      "stats": {
+        "identity_ms": 0.747,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "伊利股份",
+      "metric": "attributable_net_profit",
+      "year": 2025,
+      "sha": "d17b8c541c42f65d092317093eb0cfbb5aeed4f44eafa2d2f6182041cdcdbaac",
+      "page": 87,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 966.951,
+      "receipt_ms": 2.899,
+      "stats": {
+        "identity_ms": 1.034,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "伊利股份",
+      "metric": "operating_cash_flow",
+      "year": 2025,
+      "sha": "d17b8c541c42f65d092317093eb0cfbb5aeed4f44eafa2d2f6182041cdcdbaac",
+      "page": 89,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 210.058,
+      "receipt_ms": 1.463,
+      "stats": {
+        "identity_ms": 0.731,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "伊利股份",
+      "metric": "operating_revenue",
+      "year": 2025,
+      "sha": "d17b8c541c42f65d092317093eb0cfbb5aeed4f44eafa2d2f6182041cdcdbaac",
+      "page": 86,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 9.093,
+      "receipt_ms": 1.429,
+      "stats": {
+        "identity_ms": 0.719,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "伊利股份",
+      "metric": "total_assets",
+      "year": 2025,
+      "sha": "d17b8c541c42f65d092317093eb0cfbb5aeed4f44eafa2d2f6182041cdcdbaac",
+      "page": 82,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 323.895,
+      "receipt_ms": 1.613,
+      "stats": {
+        "identity_ms": 0.802,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "宁德时代",
+      "metric": "attributable_net_profit",
+      "year": 2023,
+      "sha": "6081f0377617dddb82f900569d6458c278a7ab26697b34c87684188eac083471",
+      "page": 7,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 1269.965,
+      "receipt_ms": 1.98,
+      "stats": {
+        "identity_ms": 1.171,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "宁德时代",
+      "metric": "operating_cash_flow",
+      "year": 2023,
+      "sha": "6081f0377617dddb82f900569d6458c278a7ab26697b34c87684188eac083471",
+      "page": 124,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 873.116,
+      "receipt_ms": 1.808,
+      "stats": {
+        "identity_ms": 1.016,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "宁德时代",
+      "metric": "operating_revenue",
+      "year": 2023,
+      "sha": "6081f0377617dddb82f900569d6458c278a7ab26697b34c87684188eac083471",
+      "page": 7,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 8.518,
+      "receipt_ms": 1.789,
+      "stats": {
+        "identity_ms": 1.029,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "宁德时代",
+      "metric": "total_assets",
+      "year": 2023,
+      "sha": "6081f0377617dddb82f900569d6458c278a7ab26697b34c87684188eac083471",
+      "page": 116,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 851.055,
+      "receipt_ms": 1.604,
+      "stats": {
+        "identity_ms": 0.872,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "宁德时代",
+      "metric": "attributable_net_profit",
+      "year": 2024,
+      "sha": "b4f1713d7b821eb076c102711d177fe942ccc2bc8dd171ae5d7a95799a65b0ad",
+      "page": 120,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 1489.356,
+      "receipt_ms": 2.183,
+      "stats": {
+        "identity_ms": 1.292,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "宁德时代",
+      "metric": "operating_cash_flow",
+      "year": 2024,
+      "sha": "b4f1713d7b821eb076c102711d177fe942ccc2bc8dd171ae5d7a95799a65b0ad",
+      "page": 123,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 752.598,
+      "receipt_ms": 1.862,
+      "stats": {
+        "identity_ms": 1.032,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "宁德时代",
+      "metric": "operating_revenue",
+      "year": 2024,
+      "sha": "b4f1713d7b821eb076c102711d177fe942ccc2bc8dd171ae5d7a95799a65b0ad",
+      "page": 119,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 18.872,
+      "receipt_ms": 1.625,
+      "stats": {
+        "identity_ms": 0.847,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "宁德时代",
+      "metric": "total_assets",
+      "year": 2024,
+      "sha": "b4f1713d7b821eb076c102711d177fe942ccc2bc8dd171ae5d7a95799a65b0ad",
+      "page": 9,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 298.969,
+      "receipt_ms": 1.776,
+      "stats": {
+        "identity_ms": 0.971,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "宁德时代",
+      "metric": "attributable_net_profit",
+      "year": 2025,
+      "sha": "c15272977147dee7e6935a38ea0e4fd6855370aabb106f54cfe20f7cf6048ec9",
+      "page": 117,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 1097.248,
+      "receipt_ms": 2.284,
+      "stats": {
+        "identity_ms": 1.288,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "宁德时代",
+      "metric": "operating_cash_flow",
+      "year": 2025,
+      "sha": "c15272977147dee7e6935a38ea0e4fd6855370aabb106f54cfe20f7cf6048ec9",
+      "page": 120,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 584.522,
+      "receipt_ms": 1.992,
+      "stats": {
+        "identity_ms": 0.989,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "宁德时代",
+      "metric": "operating_revenue",
+      "year": 2025,
+      "sha": "c15272977147dee7e6935a38ea0e4fd6855370aabb106f54cfe20f7cf6048ec9",
+      "page": 116,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 11.509,
+      "receipt_ms": 1.65,
+      "stats": {
+        "identity_ms": 0.859,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "宁德时代",
+      "metric": "total_assets",
+      "year": 2025,
+      "sha": "c15272977147dee7e6935a38ea0e4fd6855370aabb106f54cfe20f7cf6048ec9",
+      "page": 11,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 277.975,
+      "receipt_ms": 1.844,
+      "stats": {
+        "identity_ms": 1.008,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "宝钢股份",
+      "metric": "attributable_net_profit",
+      "year": 2023,
+      "sha": "2bd0a79214c24e45b43d5c64cd8bbc5b114c0fd727811b8865b5b3656f22db04",
+      "page": 124,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 1649.536,
+      "receipt_ms": 1.785,
+      "stats": {
+        "identity_ms": 0.978,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "宝钢股份",
+      "metric": "operating_cash_flow",
+      "year": 2023,
+      "sha": "2bd0a79214c24e45b43d5c64cd8bbc5b114c0fd727811b8865b5b3656f22db04",
+      "page": 126,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 453.359,
+      "receipt_ms": 1.686,
+      "stats": {
+        "identity_ms": 0.93,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "宝钢股份",
+      "metric": "operating_revenue",
+      "year": 2023,
+      "sha": "2bd0a79214c24e45b43d5c64cd8bbc5b114c0fd727811b8865b5b3656f22db04",
+      "page": 123,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 11.178,
+      "receipt_ms": 1.466,
+      "stats": {
+        "identity_ms": 0.826,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "宝钢股份",
+      "metric": "total_assets",
+      "year": 2023,
+      "sha": "2bd0a79214c24e45b43d5c64cd8bbc5b114c0fd727811b8865b5b3656f22db04",
+      "page": 120,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 515.791,
+      "receipt_ms": 1.741,
+      "stats": {
+        "identity_ms": 0.9,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "宝钢股份",
+      "metric": "attributable_net_profit",
+      "year": 2024,
+      "sha": "0f607360d5977d9ede8ade0fc4c9de176545b04c30ec269059dd7754b4ebebaa",
+      "page": 118,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 879.243,
+      "receipt_ms": 1.736,
+      "stats": {
+        "identity_ms": 0.943,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "宝钢股份",
+      "metric": "operating_cash_flow",
+      "year": 2024,
+      "sha": "0f607360d5977d9ede8ade0fc4c9de176545b04c30ec269059dd7754b4ebebaa",
+      "page": 122,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 298.761,
+      "receipt_ms": 1.912,
+      "stats": {
+        "identity_ms": 1.187,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "宝钢股份",
+      "metric": "operating_revenue",
+      "year": 2024,
+      "sha": "0f607360d5977d9ede8ade0fc4c9de176545b04c30ec269059dd7754b4ebebaa",
+      "page": 118,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 6.847,
+      "receipt_ms": 1.322,
+      "stats": {
+        "identity_ms": 0.682,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "宝钢股份",
+      "metric": "total_assets",
+      "year": 2024,
+      "sha": "0f607360d5977d9ede8ade0fc4c9de176545b04c30ec269059dd7754b4ebebaa",
+      "page": 114,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 310.727,
+      "receipt_ms": 1.682,
+      "stats": {
+        "identity_ms": 0.821,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "宝钢股份",
+      "metric": "attributable_net_profit",
+      "year": 2025,
+      "sha": "9d910b7b6a78fe2ccae1345c8651ca2e592d83b04bc2705f51d611ec0e1545a8",
+      "page": 7,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 1261.39,
+      "receipt_ms": 2.279,
+      "stats": {
+        "identity_ms": 1.38,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "宝钢股份",
+      "metric": "operating_cash_flow",
+      "year": 2025,
+      "sha": "9d910b7b6a78fe2ccae1345c8651ca2e592d83b04bc2705f51d611ec0e1545a8",
+      "page": 100,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 551.593,
+      "receipt_ms": 1.678,
+      "stats": {
+        "identity_ms": 0.913,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "宝钢股份",
+      "metric": "operating_revenue",
+      "year": 2025,
+      "sha": "9d910b7b6a78fe2ccae1345c8651ca2e592d83b04bc2705f51d611ec0e1545a8",
+      "page": 97,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 248.058,
+      "receipt_ms": 1.616,
+      "stats": {
+        "identity_ms": 0.831,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "宝钢股份",
+      "metric": "total_assets",
+      "year": 2025,
+      "sha": "9d910b7b6a78fe2ccae1345c8651ca2e592d83b04bc2705f51d611ec0e1545a8",
+      "page": 94,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 309.073,
+      "receipt_ms": 1.69,
+      "stats": {
+        "identity_ms": 0.845,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "恒瑞医药",
+      "metric": "attributable_net_profit",
+      "year": 2023,
+      "sha": "4fe601137654acbb46898486bb61501678ba952426e66e7b0efbbd8fa48639cc",
+      "page": 148,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 1656.239,
+      "receipt_ms": 1.843,
+      "stats": {
+        "identity_ms": 1.019,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "恒瑞医药",
+      "metric": "operating_cash_flow",
+      "year": 2023,
+      "sha": "4fe601137654acbb46898486bb61501678ba952426e66e7b0efbbd8fa48639cc",
+      "page": 149,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 436.677,
+      "receipt_ms": 1.591,
+      "stats": {
+        "identity_ms": 0.802,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "恒瑞医药",
+      "metric": "operating_revenue",
+      "year": 2023,
+      "sha": "4fe601137654acbb46898486bb61501678ba952426e66e7b0efbbd8fa48639cc",
+      "page": 147,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 12.182,
+      "receipt_ms": 1.327,
+      "stats": {
+        "identity_ms": 0.636,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "恒瑞医药",
+      "metric": "total_assets",
+      "year": 2023,
+      "sha": "4fe601137654acbb46898486bb61501678ba952426e66e7b0efbbd8fa48639cc",
+      "page": 145,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 519.791,
+      "receipt_ms": 1.613,
+      "stats": {
+        "identity_ms": 0.926,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "恒瑞医药",
+      "metric": "attributable_net_profit",
+      "year": 2024,
+      "sha": "7fad40fef23755f81ce5322f45483ea257ef026ebf1f7f5655c8d5998d7049fc",
+      "page": 6,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 973.701,
+      "receipt_ms": 1.566,
+      "stats": {
+        "identity_ms": 0.827,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "恒瑞医药",
+      "metric": "operating_cash_flow",
+      "year": 2024,
+      "sha": "7fad40fef23755f81ce5322f45483ea257ef026ebf1f7f5655c8d5998d7049fc",
+      "page": 149,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 384.754,
+      "receipt_ms": 1.855,
+      "stats": {
+        "identity_ms": 0.755,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "恒瑞医药",
+      "metric": "operating_revenue",
+      "year": 2024,
+      "sha": "7fad40fef23755f81ce5322f45483ea257ef026ebf1f7f5655c8d5998d7049fc",
+      "page": 146,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 362.465,
+      "receipt_ms": 1.747,
+      "stats": {
+        "identity_ms": 1.011,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "恒瑞医药",
+      "metric": "total_assets",
+      "year": 2024,
+      "sha": "7fad40fef23755f81ce5322f45483ea257ef026ebf1f7f5655c8d5998d7049fc",
+      "page": 144,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 442.385,
+      "receipt_ms": 1.655,
+      "stats": {
+        "identity_ms": 0.901,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "恒瑞医药",
+      "metric": "attributable_net_profit",
+      "year": 2025,
+      "sha": "fae80e2d132f5b6f2bfbb8bcdfd40e1267edb91d689389d63c8e291b0856ace6",
+      "page": 136,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 977.427,
+      "receipt_ms": 1.76,
+      "stats": {
+        "identity_ms": 0.978,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "恒瑞医药",
+      "metric": "operating_cash_flow",
+      "year": 2025,
+      "sha": "fae80e2d132f5b6f2bfbb8bcdfd40e1267edb91d689389d63c8e291b0856ace6",
+      "page": 137,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 304.264,
+      "receipt_ms": 1.951,
+      "stats": {
+        "identity_ms": 1.107,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "恒瑞医药",
+      "metric": "operating_revenue",
+      "year": 2025,
+      "sha": "fae80e2d132f5b6f2bfbb8bcdfd40e1267edb91d689389d63c8e291b0856ace6",
+      "page": 135,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 11.627,
+      "receipt_ms": 1.706,
+      "stats": {
+        "identity_ms": 0.867,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "恒瑞医药",
+      "metric": "total_assets",
+      "year": 2025,
+      "sha": "fae80e2d132f5b6f2bfbb8bcdfd40e1267edb91d689389d63c8e291b0856ace6",
+      "page": 133,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 380.016,
+      "receipt_ms": 2.628,
+      "stats": {
+        "identity_ms": 1.676,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "比亚迪",
+      "metric": "attributable_net_profit",
+      "year": 2023,
+      "sha": "959b00a12055470a63962303d90557dca90e84d104d92025aeb70805aa7cc036",
+      "page": 11,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 2009.287,
+      "receipt_ms": 2.086,
+      "stats": {
+        "identity_ms": 0.989,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "比亚迪",
+      "metric": "operating_cash_flow",
+      "year": 2023,
+      "sha": "959b00a12055470a63962303d90557dca90e84d104d92025aeb70805aa7cc036",
+      "page": 11,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 10.864,
+      "receipt_ms": 2.154,
+      "stats": {
+        "identity_ms": 1.263,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "比亚迪",
+      "metric": "operating_revenue",
+      "year": 2023,
+      "sha": "959b00a12055470a63962303d90557dca90e84d104d92025aeb70805aa7cc036",
+      "page": 11,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 7.067,
+      "receipt_ms": 1.569,
+      "stats": {
+        "identity_ms": 0.852,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "比亚迪",
+      "metric": "total_assets",
+      "year": 2023,
+      "sha": "959b00a12055470a63962303d90557dca90e84d104d92025aeb70805aa7cc036",
+      "page": 11,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 16.421,
+      "receipt_ms": 2.036,
+      "stats": {
+        "identity_ms": 1.227,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "比亚迪",
+      "metric": "attributable_net_profit",
+      "year": 2024,
+      "sha": "e9c2d7fdd088e151ccb6c8ad3d95587b2b014b10f2c9731508d23ce07fde4de3",
+      "page": 11,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 2876.138,
+      "receipt_ms": 2.036,
+      "stats": {
+        "identity_ms": 1.109,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "比亚迪",
+      "metric": "operating_cash_flow",
+      "year": 2024,
+      "sha": "e9c2d7fdd088e151ccb6c8ad3d95587b2b014b10f2c9731508d23ce07fde4de3",
+      "page": 11,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 8.686,
+      "receipt_ms": 1.769,
+      "stats": {
+        "identity_ms": 0.99,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "比亚迪",
+      "metric": "operating_revenue",
+      "year": 2024,
+      "sha": "e9c2d7fdd088e151ccb6c8ad3d95587b2b014b10f2c9731508d23ce07fde4de3",
+      "page": 10,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 9.732,
+      "receipt_ms": 1.782,
+      "stats": {
+        "identity_ms": 0.972,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "比亚迪",
+      "metric": "total_assets",
+      "year": 2024,
+      "sha": "e9c2d7fdd088e151ccb6c8ad3d95587b2b014b10f2c9731508d23ce07fde4de3",
+      "page": 11,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 12.637,
+      "receipt_ms": 1.825,
+      "stats": {
+        "identity_ms": 0.946,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "比亚迪",
+      "metric": "attributable_net_profit",
+      "year": 2025,
+      "sha": "710d8b2e08e37ba521f1c4071d2c3e2369d3cadabc21a45073215d9f72138b0b",
+      "page": 11,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 1358.795,
+      "receipt_ms": 3.2,
+      "stats": {
+        "identity_ms": 1.822,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "比亚迪",
+      "metric": "operating_cash_flow",
+      "year": 2025,
+      "sha": "710d8b2e08e37ba521f1c4071d2c3e2369d3cadabc21a45073215d9f72138b0b",
+      "page": 11,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 12.722,
+      "receipt_ms": 1.889,
+      "stats": {
+        "identity_ms": 1.056,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "比亚迪",
+      "metric": "operating_revenue",
+      "year": 2025,
+      "sha": "710d8b2e08e37ba521f1c4071d2c3e2369d3cadabc21a45073215d9f72138b0b",
+      "page": 11,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 7.639,
+      "receipt_ms": 2.061,
+      "stats": {
+        "identity_ms": 1.028,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "比亚迪",
+      "metric": "total_assets",
+      "year": 2025,
+      "sha": "710d8b2e08e37ba521f1c4071d2c3e2369d3cadabc21a45073215d9f72138b0b",
+      "page": 11,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 17.428,
+      "receipt_ms": 2.411,
+      "stats": {
+        "identity_ms": 1.488,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "立讯精密",
+      "metric": "attributable_net_profit",
+      "year": 2023,
+      "sha": "631d4d331124b052a1c0bf9b5e2414f53866ec9c595fd8d8c9047c8dd24f6b66",
+      "page": 122,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 1467.858,
+      "receipt_ms": 2.312,
+      "stats": {
+        "identity_ms": 1.356,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "立讯精密",
+      "metric": "operating_cash_flow",
+      "year": 2023,
+      "sha": "631d4d331124b052a1c0bf9b5e2414f53866ec9c595fd8d8c9047c8dd24f6b66",
+      "page": 125,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 816.657,
+      "receipt_ms": 2.284,
+      "stats": {
+        "identity_ms": 1.236,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "立讯精密",
+      "metric": "operating_revenue",
+      "year": 2023,
+      "sha": "631d4d331124b052a1c0bf9b5e2414f53866ec9c595fd8d8c9047c8dd24f6b66",
+      "page": 121,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 13.406,
+      "receipt_ms": 1.645,
+      "stats": {
+        "identity_ms": 0.925,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "立讯精密",
+      "metric": "total_assets",
+      "year": 2023,
+      "sha": "631d4d331124b052a1c0bf9b5e2414f53866ec9c595fd8d8c9047c8dd24f6b66",
+      "page": 118,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 973.596,
+      "receipt_ms": 1.747,
+      "stats": {
+        "identity_ms": 0.92,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "立讯精密",
+      "metric": "attributable_net_profit",
+      "year": 2024,
+      "sha": "e436b5ab1775cfa05aacb4a16dd8e5c6b89e926ed18a7a55a86728bab6fcb1da",
+      "page": 8,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 811.683,
+      "receipt_ms": 1.576,
+      "stats": {
+        "identity_ms": 0.888,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "立讯精密",
+      "metric": "operating_cash_flow",
+      "year": 2024,
+      "sha": "e436b5ab1775cfa05aacb4a16dd8e5c6b89e926ed18a7a55a86728bab6fcb1da",
+      "page": 130,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 299.481,
+      "receipt_ms": 1.969,
+      "stats": {
+        "identity_ms": 1.119,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "立讯精密",
+      "metric": "operating_revenue",
+      "year": 2024,
+      "sha": "e436b5ab1775cfa05aacb4a16dd8e5c6b89e926ed18a7a55a86728bab6fcb1da",
+      "page": 126,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 243.711,
+      "receipt_ms": 1.447,
+      "stats": {
+        "identity_ms": 0.783,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "立讯精密",
+      "metric": "total_assets",
+      "year": 2024,
+      "sha": "e436b5ab1775cfa05aacb4a16dd8e5c6b89e926ed18a7a55a86728bab6fcb1da",
+      "page": 8,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 12.442,
+      "receipt_ms": 2.111,
+      "stats": {
+        "identity_ms": 1.208,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "立讯精密",
+      "metric": "attributable_net_profit",
+      "year": 2025,
+      "sha": "957556c331a237cc3235b63659e884c7e1e877b6460f06d5039159f1598e4e46",
+      "page": 8,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 1453.007,
+      "receipt_ms": 1.777,
+      "stats": {
+        "identity_ms": 0.917,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "立讯精密",
+      "metric": "operating_cash_flow",
+      "year": 2025,
+      "sha": "957556c331a237cc3235b63659e884c7e1e877b6460f06d5039159f1598e4e46",
+      "page": 124,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 475.069,
+      "receipt_ms": 1.711,
+      "stats": {
+        "identity_ms": 0.794,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "立讯精密",
+      "metric": "operating_revenue",
+      "year": 2025,
+      "sha": "957556c331a237cc3235b63659e884c7e1e877b6460f06d5039159f1598e4e46",
+      "page": 121,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 805.91,
+      "receipt_ms": 1.669,
+      "stats": {
+        "identity_ms": 0.944,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "立讯精密",
+      "metric": "total_assets",
+      "year": 2025,
+      "sha": "957556c331a237cc3235b63659e884c7e1e877b6460f06d5039159f1598e4e46",
+      "page": 8,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 13.93,
+      "receipt_ms": 1.917,
+      "stats": {
+        "identity_ms": 1.066,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "美的集团",
+      "metric": "attributable_net_profit",
+      "year": 2023,
+      "sha": "22f4915d91ada74a37eab8d074aef4c15420f3b1a8b5f5bd5777c00f97d58b86",
+      "page": 10,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 1325.145,
+      "receipt_ms": 1.748,
+      "stats": {
+        "identity_ms": 0.924,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "美的集团",
+      "metric": "operating_cash_flow",
+      "year": 2023,
+      "sha": "22f4915d91ada74a37eab8d074aef4c15420f3b1a8b5f5bd5777c00f97d58b86",
+      "page": 163,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 959.524,
+      "receipt_ms": 1.702,
+      "stats": {
+        "identity_ms": 0.862,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "美的集团",
+      "metric": "operating_revenue",
+      "year": 2023,
+      "sha": "22f4915d91ada74a37eab8d074aef4c15420f3b1a8b5f5bd5777c00f97d58b86",
+      "page": 161,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 494.012,
+      "receipt_ms": 1.548,
+      "stats": {
+        "identity_ms": 0.822,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "美的集团",
+      "metric": "total_assets",
+      "year": 2023,
+      "sha": "22f4915d91ada74a37eab8d074aef4c15420f3b1a8b5f5bd5777c00f97d58b86",
+      "page": 159,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 495.741,
+      "receipt_ms": 1.732,
+      "stats": {
+        "identity_ms": 0.855,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "美的集团",
+      "metric": "attributable_net_profit",
+      "year": 2024,
+      "sha": "b17a9b9b84bca1d2a4e4a3cadc5dd5ba5c85e3f1fd2d758acd3315b5b040ecd9",
+      "page": 9,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 1373.354,
+      "receipt_ms": 1.895,
+      "stats": {
+        "identity_ms": 1.011,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "美的集团",
+      "metric": "operating_cash_flow",
+      "year": 2024,
+      "sha": "b17a9b9b84bca1d2a4e4a3cadc5dd5ba5c85e3f1fd2d758acd3315b5b040ecd9",
+      "page": 160,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 649.317,
+      "receipt_ms": 1.827,
+      "stats": {
+        "identity_ms": 0.941,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "美的集团",
+      "metric": "operating_revenue",
+      "year": 2024,
+      "sha": "b17a9b9b84bca1d2a4e4a3cadc5dd5ba5c85e3f1fd2d758acd3315b5b040ecd9",
+      "page": 158,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 549.032,
+      "receipt_ms": 2.193,
+      "stats": {
+        "identity_ms": 1.412,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "美的集团",
+      "metric": "total_assets",
+      "year": 2024,
+      "sha": "b17a9b9b84bca1d2a4e4a3cadc5dd5ba5c85e3f1fd2d758acd3315b5b040ecd9",
+      "page": 156,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 515.207,
+      "receipt_ms": 1.593,
+      "stats": {
+        "identity_ms": 0.841,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "美的集团",
+      "metric": "attributable_net_profit",
+      "year": 2025,
+      "sha": "16f95f70527db59dcf2736f276a9479cf7ee917e5f71e4f6cbbe83acbad9f4b6",
+      "page": 9,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 1213.71,
+      "receipt_ms": 1.918,
+      "stats": {
+        "identity_ms": 1.119,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "美的集团",
+      "metric": "operating_cash_flow",
+      "year": 2025,
+      "sha": "16f95f70527db59dcf2736f276a9479cf7ee917e5f71e4f6cbbe83acbad9f4b6",
+      "page": 9,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 7.573,
+      "receipt_ms": 1.431,
+      "stats": {
+        "identity_ms": 0.791,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "美的集团",
+      "metric": "operating_revenue",
+      "year": 2025,
+      "sha": "16f95f70527db59dcf2736f276a9479cf7ee917e5f71e4f6cbbe83acbad9f4b6",
+      "page": 135,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 503.311,
+      "receipt_ms": 1.819,
+      "stats": {
+        "identity_ms": 0.928,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "美的集团",
+      "metric": "total_assets",
+      "year": 2025,
+      "sha": "16f95f70527db59dcf2736f276a9479cf7ee917e5f71e4f6cbbe83acbad9f4b6",
+      "page": 132,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 457.497,
+      "receipt_ms": 1.65,
+      "stats": {
+        "identity_ms": 0.855,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "贵州茅台",
+      "metric": "attributable_net_profit",
+      "year": 2023,
+      "sha": "2125ff97a452ea79b0d784e2432f7d224b6aecc330b644b593477d69e22f4ed1",
+      "page": 64,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 1103.436,
+      "receipt_ms": 1.924,
+      "stats": {
+        "identity_ms": 0.968,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "贵州茅台",
+      "metric": "operating_cash_flow",
+      "year": 2023,
+      "sha": "2125ff97a452ea79b0d784e2432f7d224b6aecc330b644b593477d69e22f4ed1",
+      "page": 5,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 350.918,
+      "receipt_ms": 1.753,
+      "stats": {
+        "identity_ms": 0.939,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "贵州茅台",
+      "metric": "operating_revenue",
+      "year": 2023,
+      "sha": "2125ff97a452ea79b0d784e2432f7d224b6aecc330b644b593477d69e22f4ed1",
+      "page": 63,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 10.089,
+      "receipt_ms": 1.395,
+      "stats": {
+        "identity_ms": 0.679,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "贵州茅台",
+      "metric": "total_assets",
+      "year": 2023,
+      "sha": "2125ff97a452ea79b0d784e2432f7d224b6aecc330b644b593477d69e22f4ed1",
+      "page": 59,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 586.244,
+      "receipt_ms": 1.413,
+      "stats": {
+        "identity_ms": 0.728,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "贵州茅台",
+      "metric": "attributable_net_profit",
+      "year": 2024,
+      "sha": "5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30",
+      "page": 64,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 1085.591,
+      "receipt_ms": 1.692,
+      "stats": {
+        "identity_ms": 0.882,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "贵州茅台",
+      "metric": "operating_cash_flow",
+      "year": 2024,
+      "sha": "5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30",
+      "page": 5,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 292.804,
+      "receipt_ms": 1.71,
+      "stats": {
+        "identity_ms": 0.874,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "贵州茅台",
+      "metric": "operating_revenue",
+      "year": 2024,
+      "sha": "5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30",
+      "page": 63,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 9.53,
+      "receipt_ms": 1.418,
+      "stats": {
+        "identity_ms": 0.692,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "贵州茅台",
+      "metric": "total_assets",
+      "year": 2024,
+      "sha": "5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30",
+      "page": 59,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 634.217,
+      "receipt_ms": 1.772,
+      "stats": {
+        "identity_ms": 1.017,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "贵州茅台",
+      "metric": "attributable_net_profit",
+      "year": 2025,
+      "sha": "474905deeaf0f875fc0a1b097a626c0c7852c427faadc5d7fc7816cbf45ea288",
+      "page": 6,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 508.081,
+      "receipt_ms": 1.539,
+      "stats": {
+        "identity_ms": 0.793,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "贵州茅台",
+      "metric": "operating_cash_flow",
+      "year": 2025,
+      "sha": "474905deeaf0f875fc0a1b097a626c0c7852c427faadc5d7fc7816cbf45ea288",
+      "page": 65,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 313.141,
+      "receipt_ms": 1.713,
+      "stats": {
+        "identity_ms": 1.03,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "贵州茅台",
+      "metric": "operating_revenue",
+      "year": 2025,
+      "sha": "474905deeaf0f875fc0a1b097a626c0c7852c427faadc5d7fc7816cbf45ea288",
+      "page": 61,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 532.864,
+      "receipt_ms": 1.57,
+      "stats": {
+        "identity_ms": 0.804,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "贵州茅台",
+      "metric": "total_assets",
+      "year": 2025,
+      "sha": "474905deeaf0f875fc0a1b097a626c0c7852c427faadc5d7fc7816cbf45ea288",
+      "page": 57,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 382.928,
+      "receipt_ms": 1.964,
+      "stats": {
+        "identity_ms": 1.157,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "金山办公",
+      "metric": "attributable_net_profit",
+      "year": 2023,
+      "sha": "e07701bbf871a58308efc05126c25377e37f8cc917fbec6ab52530c557829dce",
+      "page": 7,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 1292.26,
+      "receipt_ms": 1.747,
+      "stats": {
+        "identity_ms": 0.832,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "金山办公",
+      "metric": "operating_cash_flow",
+      "year": 2023,
+      "sha": "e07701bbf871a58308efc05126c25377e37f8cc917fbec6ab52530c557829dce",
+      "page": 7,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 10.107,
+      "receipt_ms": 1.733,
+      "stats": {
+        "identity_ms": 0.862,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "金山办公",
+      "metric": "operating_revenue",
+      "year": 2023,
+      "sha": "e07701bbf871a58308efc05126c25377e37f8cc917fbec6ab52530c557829dce",
+      "page": 7,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 7.678,
+      "receipt_ms": 1.658,
+      "stats": {
+        "identity_ms": 0.847,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "金山办公",
+      "metric": "total_assets",
+      "year": 2023,
+      "sha": "e07701bbf871a58308efc05126c25377e37f8cc917fbec6ab52530c557829dce",
+      "page": 8,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 689.042,
+      "receipt_ms": 2.167,
+      "stats": {
+        "identity_ms": 1.233,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "金山办公",
+      "metric": "attributable_net_profit",
+      "year": 2024,
+      "sha": "168fb9dcaaedb27756391912837ddb96098726829305d251a8f8bd64ee908848",
+      "page": 131,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 1625.01,
+      "receipt_ms": 1.921,
+      "stats": {
+        "identity_ms": 0.988,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "金山办公",
+      "metric": "operating_cash_flow",
+      "year": 2024,
+      "sha": "168fb9dcaaedb27756391912837ddb96098726829305d251a8f8bd64ee908848",
+      "page": 134,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 417.348,
+      "receipt_ms": 1.633,
+      "stats": {
+        "identity_ms": 0.855,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "金山办公",
+      "metric": "operating_revenue",
+      "year": 2024,
+      "sha": "168fb9dcaaedb27756391912837ddb96098726829305d251a8f8bd64ee908848",
+      "page": 130,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 12.72,
+      "receipt_ms": 1.467,
+      "stats": {
+        "identity_ms": 0.739,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "金山办公",
+      "metric": "total_assets",
+      "year": 2024,
+      "sha": "168fb9dcaaedb27756391912837ddb96098726829305d251a8f8bd64ee908848",
+      "page": 127,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 887.61,
+      "receipt_ms": 1.758,
+      "stats": {
+        "identity_ms": 0.989,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "金山办公",
+      "metric": "attributable_net_profit",
+      "year": 2025,
+      "sha": "bf6ade124527896edb1c1be6af04a7d6b4c0eb964de42a96a77db7dbc6cee281",
+      "page": 6,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 693.893,
+      "receipt_ms": 1.72,
+      "stats": {
+        "identity_ms": 0.84,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "金山办公",
+      "metric": "operating_cash_flow",
+      "year": 2025,
+      "sha": "bf6ade124527896edb1c1be6af04a7d6b4c0eb964de42a96a77db7dbc6cee281",
+      "page": 113,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 236.211,
+      "receipt_ms": 1.591,
+      "stats": {
+        "identity_ms": 0.742,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "金山办公",
+      "metric": "operating_revenue",
+      "year": 2025,
+      "sha": "bf6ade124527896edb1c1be6af04a7d6b4c0eb964de42a96a77db7dbc6cee281",
+      "page": 109,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 231.198,
+      "receipt_ms": 1.808,
+      "stats": {
+        "identity_ms": 0.982,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "金山办公",
+      "metric": "total_assets",
+      "year": 2025,
+      "sha": "bf6ade124527896edb1c1be6af04a7d6b4c0eb964de42a96a77db7dbc6cee281",
+      "page": 106,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 461.799,
+      "receipt_ms": 1.824,
+      "stats": {
+        "identity_ms": 1.065,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "长江电力",
+      "metric": "attributable_net_profit",
+      "year": 2023,
+      "sha": "a32aa92211f533bef9bd426a29158060d6bed4a31fca6c9f6805fd8659c90d38",
+      "page": 93,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 960.893,
+      "receipt_ms": 1.814,
+      "stats": {
+        "identity_ms": 0.907,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "长江电力",
+      "metric": "operating_cash_flow",
+      "year": 2023,
+      "sha": "a32aa92211f533bef9bd426a29158060d6bed4a31fca6c9f6805fd8659c90d38",
+      "page": 96,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 446.669,
+      "receipt_ms": 2.049,
+      "stats": {
+        "identity_ms": 1.216,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "长江电力",
+      "metric": "operating_revenue",
+      "year": 2023,
+      "sha": "a32aa92211f533bef9bd426a29158060d6bed4a31fca6c9f6805fd8659c90d38",
+      "page": 92,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 8.055,
+      "receipt_ms": 1.492,
+      "stats": {
+        "identity_ms": 0.787,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "长江电力",
+      "metric": "total_assets",
+      "year": 2023,
+      "sha": "a32aa92211f533bef9bd426a29158060d6bed4a31fca6c9f6805fd8659c90d38",
+      "page": 89,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 485.079,
+      "receipt_ms": 1.616,
+      "stats": {
+        "identity_ms": 0.873,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "长江电力",
+      "metric": "attributable_net_profit",
+      "year": 2024,
+      "sha": "556767ca1f7c06bb679c827aa6522ff9927d2a63dc2ab64b57194fdc57192048",
+      "page": 5,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 752.99,
+      "receipt_ms": 1.699,
+      "stats": {
+        "identity_ms": 0.993,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "长江电力",
+      "metric": "operating_cash_flow",
+      "year": 2024,
+      "sha": "556767ca1f7c06bb679c827aa6522ff9927d2a63dc2ab64b57194fdc57192048",
+      "page": 96,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 795.897,
+      "receipt_ms": 3.051,
+      "stats": {
+        "identity_ms": 2.203,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "长江电力",
+      "metric": "operating_revenue",
+      "year": 2024,
+      "sha": "556767ca1f7c06bb679c827aa6522ff9927d2a63dc2ab64b57194fdc57192048",
+      "page": 92,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 229.504,
+      "receipt_ms": 1.561,
+      "stats": {
+        "identity_ms": 0.781,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "长江电力",
+      "metric": "total_assets",
+      "year": 2024,
+      "sha": "556767ca1f7c06bb679c827aa6522ff9927d2a63dc2ab64b57194fdc57192048",
+      "page": 89,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 540.933,
+      "receipt_ms": 1.862,
+      "stats": {
+        "identity_ms": 1.019,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "长江电力",
+      "metric": "attributable_net_profit",
+      "year": 2025,
+      "sha": "aa0cdb92e3aad81b1e6454594a64cacbcfeb9013b10dd31f47a93a94e7a70f91",
+      "page": 85,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 1072.433,
+      "receipt_ms": 1.925,
+      "stats": {
+        "identity_ms": 1.108,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "长江电力",
+      "metric": "operating_cash_flow",
+      "year": 2025,
+      "sha": "aa0cdb92e3aad81b1e6454594a64cacbcfeb9013b10dd31f47a93a94e7a70f91",
+      "page": 88,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 488.6,
+      "receipt_ms": 1.78,
+      "stats": {
+        "identity_ms": 1.001,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "长江电力",
+      "metric": "operating_revenue",
+      "year": 2025,
+      "sha": "aa0cdb92e3aad81b1e6454594a64cacbcfeb9013b10dd31f47a93a94e7a70f91",
+      "page": 84,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 9.062,
+      "receipt_ms": 1.512,
+      "stats": {
+        "identity_ms": 0.747,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "长江电力",
+      "metric": "total_assets",
+      "year": 2025,
+      "sha": "aa0cdb92e3aad81b1e6454594a64cacbcfeb9013b10dd31f47a93a94e7a70f91",
+      "page": 81,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 474.023,
+      "receipt_ms": 1.773,
+      "stats": {
+        "identity_ms": 1.024,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "顺丰控股",
+      "metric": "attributable_net_profit",
+      "year": 2023,
+      "sha": "f6b8df37483caf043756a4c06249d99b994cae0157ed797a1344229091411a5c",
+      "page": 14,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 7033.35,
+      "receipt_ms": 1.631,
+      "stats": {
+        "identity_ms": 0.938,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "顺丰控股",
+      "metric": "operating_cash_flow",
+      "year": 2023,
+      "sha": "f6b8df37483caf043756a4c06249d99b994cae0157ed797a1344229091411a5c",
+      "page": 14,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 3.246,
+      "receipt_ms": 1.456,
+      "stats": {
+        "identity_ms": 0.767,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "顺丰控股",
+      "metric": "operating_revenue",
+      "year": 2023,
+      "sha": "f6b8df37483caf043756a4c06249d99b994cae0157ed797a1344229091411a5c",
+      "page": 14,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 2.988,
+      "receipt_ms": 1.271,
+      "stats": {
+        "identity_ms": 0.728,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "顺丰控股",
+      "metric": "total_assets",
+      "year": 2023,
+      "sha": "f6b8df37483caf043756a4c06249d99b994cae0157ed797a1344229091411a5c",
+      "page": 14,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 3.416,
+      "receipt_ms": 1.298,
+      "stats": {
+        "identity_ms": 0.74,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "顺丰控股",
+      "metric": "attributable_net_profit",
+      "year": 2024,
+      "sha": "e17ec642bafcdade70524523a6fdda031d75accf57c034d96a3595933645025d",
+      "page": 15,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 6645.637,
+      "receipt_ms": 2.015,
+      "stats": {
+        "identity_ms": 1.241,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "顺丰控股",
+      "metric": "operating_cash_flow",
+      "year": 2024,
+      "sha": "e17ec642bafcdade70524523a6fdda031d75accf57c034d96a3595933645025d",
+      "page": 16,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 5548.187,
+      "receipt_ms": 1.633,
+      "stats": {
+        "identity_ms": 0.944,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "顺丰控股",
+      "metric": "operating_revenue",
+      "year": 2024,
+      "sha": "e17ec642bafcdade70524523a6fdda031d75accf57c034d96a3595933645025d",
+      "page": 15,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 5.63,
+      "receipt_ms": 1.974,
+      "stats": {
+        "identity_ms": 1.097,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "顺丰控股",
+      "metric": "total_assets",
+      "year": 2024,
+      "sha": "e17ec642bafcdade70524523a6fdda031d75accf57c034d96a3595933645025d",
+      "page": 15,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 3.271,
+      "receipt_ms": 1.419,
+      "stats": {
+        "identity_ms": 0.805,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "顺丰控股",
+      "metric": "attributable_net_profit",
+      "year": 2025,
+      "sha": "240c05b80783bc350ba9fedf22487bc4ed0e370ccd3943ed6c2736de06050ae2",
+      "page": 14,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 1477.97,
+      "receipt_ms": 2.358,
+      "stats": {
+        "identity_ms": 1.439,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "顺丰控股",
+      "metric": "operating_cash_flow",
+      "year": 2025,
+      "sha": "240c05b80783bc350ba9fedf22487bc4ed0e370ccd3943ed6c2736de06050ae2",
+      "page": 15,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 434.555,
+      "receipt_ms": 1.832,
+      "stats": {
+        "identity_ms": 1.106,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "顺丰控股",
+      "metric": "operating_revenue",
+      "year": 2025,
+      "sha": "240c05b80783bc350ba9fedf22487bc4ed0e370ccd3943ed6c2736de06050ae2",
+      "page": 14,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 3.727,
+      "receipt_ms": 1.41,
+      "stats": {
+        "identity_ms": 0.753,
+        "hits": 1
+      },
+      "quote": true
+    },
+    {
+      "company": "顺丰控股",
+      "metric": "total_assets",
+      "year": 2025,
+      "sha": "240c05b80783bc350ba9fedf22487bc4ed0e370ccd3943ed6c2736de06050ae2",
+      "page": 14,
+      "checked": true,
+      "cached": true,
+      "parse_ms": 2.936,
+      "receipt_ms": 1.268,
+      "stats": {
+        "identity_ms": 0.707,
+        "hits": 1
+      },
+      "quote": true
+    }
+  ]
+}

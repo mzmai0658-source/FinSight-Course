@@ -1,0 +1,267 @@
+{
+  "price_date": "2026-12-14",
+  "pricing": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+  "scope": "Recorded generation usage only. Cache split unknown. Excludes OCR, embedding, unreported usage and interactive sessions.",
+  "batches": [
+    {
+      "run": "ablation-course",
+      "kind": "ablation",
+      "records": 120,
+      "errors": 0,
+      "started": "2026-12-14T14:58:22+00:00",
+      "embedding_requests": null,
+      "requests": 0,
+      "failures": 0,
+      "responses_with_usage": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimate_min_cny": null,
+      "estimate_max_cny": null
+    },
+    {
+      "run": "ablation-independent",
+      "kind": "ablation",
+      "records": 140,
+      "errors": 0,
+      "started": "2026-12-14T16:06:50+00:00",
+      "embedding_requests": null,
+      "requests": 0,
+      "failures": 0,
+      "responses_with_usage": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimate_min_cny": null,
+      "estimate_max_cny": null
+    },
+    {
+      "run": "chartcheck-course",
+      "kind": "chartcheck",
+      "records": 5,
+      "errors": 0,
+      "started": "2026-12-14T15:18:04+00:00",
+      "embedding_requests": null,
+      "requests": 5,
+      "failures": 0,
+      "responses_with_usage": 5,
+      "input_tokens": 71101,
+      "output_tokens": 865,
+      "estimate_min_cny": 0.004882,
+      "estimate_max_cny": 0.074561
+    },
+    {
+      "run": "generalization-course",
+      "kind": "generalization",
+      "records": 25,
+      "errors": 0,
+      "started": "2026-12-14T15:13:04+00:00",
+      "embedding_requests": null,
+      "requests": 25,
+      "failures": 0,
+      "responses_with_usage": 25,
+      "input_tokens": 355290,
+      "output_tokens": 3930,
+      "estimate_min_cny": 0.022826,
+      "estimate_max_cny": 0.37101
+    },
+    {
+      "run": "intent-course",
+      "kind": "intent",
+      "records": 210,
+      "errors": 0,
+      "started": "2026-12-14T14:58:22+00:00",
+      "embedding_requests": null,
+      "requests": 210,
+      "failures": 0,
+      "responses_with_usage": 210,
+      "input_tokens": 21544,
+      "output_tokens": 1246,
+      "estimate_min_cny": 0.005415,
+      "estimate_max_cny": 0.026528
+    },
+    {
+      "run": "memory-primary",
+      "kind": "memory",
+      "records": 160,
+      "errors": 4,
+      "started": "2026-12-14T14:34:13+00:00",
+      "embedding_requests": null,
+      "requests": 167,
+      "failures": 4,
+      "responses_with_usage": 163,
+      "input_tokens": 2373456,
+      "output_tokens": 15200,
+      "estimate_min_cny": 0.108269,
+      "estimate_max_cny": 2.434256
+    },
+    {
+      "run": "multi-course",
+      "kind": "multi",
+      "records": 80,
+      "errors": 0,
+      "started": "2026-12-14T14:59:40+00:00",
+      "embedding_requests": null,
+      "requests": 178,
+      "failures": 0,
+      "responses_with_usage": 178,
+      "input_tokens": 1393939,
+      "output_tokens": 33335,
+      "estimate_min_cny": 0.161219,
+      "estimate_max_cny": 1.527279
+    },
+    {
+      "run": "qa-primary",
+      "kind": "qa",
+      "records": 240,
+      "errors": 4,
+      "started": "2026-12-14T14:29:20+00:00",
+      "embedding_requests": null,
+      "requests": 310,
+      "failures": 3,
+      "responses_with_usage": 307,
+      "input_tokens": 2044151,
+      "output_tokens": 32218,
+      "estimate_min_cny": 0.169755,
+      "estimate_max_cny": 2.173023
+    },
+    {
+      "run": "replay-course",
+      "kind": "replay",
+      "records": 236,
+      "errors": 0,
+      "started": "2026-12-14T15:20:40+00:00",
+      "embedding_requests": null,
+      "requests": 0,
+      "failures": 0,
+      "responses_with_usage": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimate_min_cny": null,
+      "estimate_max_cny": null
+    },
+    {
+      "run": "retrieval-course",
+      "kind": "retrieval",
+      "records": 90,
+      "errors": 0,
+      "started": "2026-12-14T14:57:34+00:00",
+      "embedding_requests": null,
+      "requests": 0,
+      "failures": 0,
+      "responses_with_usage": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimate_min_cny": null,
+      "estimate_max_cny": null
+    },
+    {
+      "run": "route-course",
+      "kind": "route",
+      "records": 80,
+      "errors": 0,
+      "started": "2026-12-14T15:10:33+00:00",
+      "embedding_requests": null,
+      "requests": 80,
+      "failures": 0,
+      "responses_with_usage": 80,
+      "input_tokens": 1130266,
+      "output_tokens": 11032,
+      "estimate_min_cny": 0.066733,
+      "estimate_max_cny": 1.174394
+    }
+  ],
+  "ocr": {
+    "reports": [
+      {
+        "report_id": "600276_2023_FY",
+        "pages": 246,
+        "state": "completed"
+      },
+      {
+        "report_id": "600276_2024_FY",
+        "pages": 249,
+        "state": "completed"
+      },
+      {
+        "report_id": "600276_2025_FY",
+        "pages": 236,
+        "state": "completed"
+      },
+      {
+        "report_id": "002352_2023_FY",
+        "pages": 226,
+        "state": "completed"
+      },
+      {
+        "report_id": "002352_2024_FY",
+        "pages": 250,
+        "state": "completed"
+      },
+      {
+        "report_id": "002352_2025_FY",
+        "pages": 283,
+        "state": "completed"
+      },
+      {
+        "report_id": "600050_2023_FY",
+        "pages": 215,
+        "state": "completed"
+      },
+      {
+        "report_id": "600050_2024_FY",
+        "pages": 216,
+        "state": "completed"
+      },
+      {
+        "report_id": "600050_2025_FY",
+        "pages": 213,
+        "state": "completed"
+      },
+      {
+        "report_id": "688111_2023_FY",
+        "pages": 305,
+        "state": "completed"
+      },
+      {
+        "report_id": "688111_2024_FY",
+        "pages": 296,
+        "state": "completed"
+      },
+      {
+        "report_id": "688111_2025_FY",
+        "pages": 262,
+        "state": "completed"
+      },
+      {
+        "report_id": "600019_2023_FY",
+        "pages": 280,
+        "state": "completed"
+      },
+      {
+        "report_id": "600019_2024_FY",
+        "pages": 272,
+        "state": "completed"
+      },
+      {
+        "report_id": "600019_2025_FY",
+        "pages": 245,
+        "state": "completed"
+      }
+    ],
+    "completed_pages": 3794,
+    "uncertain_prior_submit_pages": 740
+  },
+  "index_receipts": [
+    {
+      "version": "57158cac686241327eb378609820b23f80e965815d312972bdaaf9ce706feb81",
+      "new_vectors_this_run": 5363,
+      "embedding_calls_this_run": 537,
+      "reused_vectors_this_run": 21437
+    },
+    {
+      "version": "eba58e986717dd21887a5a759c4fc633bfed16bb84bb8f7189b5fd11f33c1d18",
+      "new_vectors_this_run": 0,
+      "embedding_calls_this_run": 0,
+      "reused_vectors_this_run": 743
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "replay",
+  "run_id": "replay-qa-independent-v31",
+  "model": "offline-rules",
+  "embedding": "unused",
+  "version": "cc120d8808da5b83ed345db6714a53f0a6534631545b63429a35f4d7721c41e3",
+  "scorer_version": "3.1",
+  "version_label": "course-expanded-v2",
+  "source": "29e19dc2bca15965b4261dfd1744ea711d9d23a0cd1d77fb59488bb86ae41551",
+  "scorer": "29e19dc2bca15965b4261dfd1744ea711d9d23a0cd1d77fb59488bb86ae41551",
+  "dataset": "b927e5d4104d3610282f05a286a1d4df21bd446623ac06a3748600d94da00b87",
+  "total": 240,
+  "temperature": 0,
+  "max_tokens": 3072,
+  "thinking": false,
+  "suite": "qa-independent",
+  "started": "2026-12-15T11:29:23+00:00",
+  "origin": "qa-independent-v31/D"
+}

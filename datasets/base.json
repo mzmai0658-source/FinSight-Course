@@ -1,0 +1,17 @@
+{
+  "dataset": "course-base-v1",
+  "source_sha256": "492d49986c8f0af96ebb11e9e60d3eeca6e0eac3d0e1f1255946af7beb8e6f99",
+  "files": 700,
+  "companies": 10,
+  "reports": 119,
+  "facts": 7607,
+  "verified": 5554,
+  "unverified": 1400,
+  "derived": 653,
+  "vectors": 21437,
+  "version": "caaa851bfac89f33498e0c8c4569582214a048b45c05dc49a173090889202b6a",
+  "model": "deepseek-flash",
+  "embedding": "text-embedding-v4",
+  "dimensions": 1024,
+  "temperature": 0
+}

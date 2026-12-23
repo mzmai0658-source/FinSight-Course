@@ -1,0 +1,81 @@
+<svg width="1188" height="385" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="full" viewBox="0 0 1188 385">
+<rect width="1188" height="385" x="0" y="0" fill="#fff"></rect>
+<path d="M34.9629 347.5L1170 347.5" fill="none" stroke="#dbdee4" class="zr4-cls-52"></path>
+<path d="M34.9629 311.5L1170 311.5" fill="none" stroke="#dbdee4" class="zr4-cls-52"></path>
+<path d="M34.9629 276.5L1170 276.5" fill="none" stroke="#dbdee4" class="zr4-cls-52"></path>
+<path d="M34.9629 241.5L1170 241.5" fill="none" stroke="#dbdee4" class="zr4-cls-52"></path>
+<path d="M34.9629 206.5L1170 206.5" fill="none" stroke="#dbdee4" class="zr4-cls-52"></path>
+<path d="M34.9629 170.5L1170 170.5" fill="none" stroke="#dbdee4" class="zr4-cls-52"></path>
+<path d="M34.9629 135.5L1170 135.5" fill="none" stroke="#dbdee4" class="zr4-cls-52"></path>
+<path d="M34.9629 100.5L1170 100.5" fill="none" stroke="#dbdee4" class="zr4-cls-52"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" y="-6" transform="translate(34.9629 85)" fill="#54555a">Loss</text>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(1185 347)" fill="#54555a">轮次</text>
+<path d="M34.9629 347.5L1170 347.5" fill="none" stroke="#54555a" stroke-linecap="round" class="zr4-cls-52"></path>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(26.9629 347)" fill="#54555a">0</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(26.9629 311.7143)" fill="#54555a">0.2</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(26.9629 276.4286)" fill="#54555a">0.4</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(26.9629 241.1429)" fill="#54555a">0.6</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(26.9629 205.8571)" fill="#54555a">0.8</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(26.9629 170.5714)" fill="#54555a">1</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(26.9629 135.2857)" fill="#54555a">1.2</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(26.9629 100)" fill="#54555a">1.4</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" y="6" transform="translate(224.1357 355)" fill="#54555a">1</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" y="6" transform="translate(602.4814 355)" fill="#54555a">2</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" y="6" transform="translate(980.8271 355)" fill="#54555a">3</text>
+<g clip-path="url(#zr4-c0)">
+<path d="M224.1357 135.0831L602.4814 335.9551L980.8271 345.7437" fill="none" stroke="#2456c1" stroke-width="2" stroke-linejoin="bevel" class="zr4-cls-54"></path>
+</g>
+<g clip-path="url(#zr4-c1)">
+<path d="M224.1357 282.4948L602.4814 333.1815L980.8271 336.8451" fill="none" stroke="#13a082" stroke-width="2" stroke-linejoin="bevel" class="zr4-cls-54"></path>
+</g>
+<path d="M1 0A1 1 0 1 1 1 -0.0001" transform="matrix(3,0,0,3,224.1357,135.0831)" fill="#fff" stroke="#2456c1" stroke-width="0.6666666666666666" class="zr4-cls-55"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.0001" transform="matrix(3,0,0,3,602.4814,335.9551)" fill="#fff" stroke="#2456c1" stroke-width="0.6666666666666666" class="zr4-cls-55"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.0001" transform="matrix(3,0,0,3,980.8271,345.7437)" fill="#fff" stroke="#2456c1" stroke-width="0.6666666666666666" class="zr4-cls-55"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.0001" transform="matrix(3,0,0,3,224.1357,282.4948)" fill="#fff" stroke="#13a082" stroke-width="0.6666666666666666" class="zr4-cls-55"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.0001" transform="matrix(3,0,0,3,602.4814,333.1815)" fill="#fff" stroke="#13a082" stroke-width="0.6666666666666666" class="zr4-cls-55"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.0001" transform="matrix(3,0,0,3,980.8271,336.8451)" fill="#fff" stroke="#13a082" stroke-width="0.6666666666666666" class="zr4-cls-55"></path>
+<path d="M-5 -5.9l128 0l0 25l-128 0Z" transform="translate(535 62.9)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#b7b9be" stroke-width="0" class="zr4-cls-52"></path>
+<path d="M0 7L25 7" transform="translate(536 62.5)" fill="#000" stroke="#2456c1" stroke-width="2" stroke-linecap="butt" stroke-miterlimit="10" class="zr4-cls-52"></path>
+<path d="M18.1 7A5.6 5.6 0 1 1 18.1 6.9994" transform="translate(536 62.5)" fill="#fff" stroke="#2456c1" stroke-width="2" stroke-linecap="butt" stroke-miterlimit="10" class="zr4-cls-52"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" x="30" y="7" transform="translate(536 62.5)" fill="#54555a">训练</text>
+<path d="M-1 0.4l55 0l0 13.2l-55 0Z" transform="translate(536 62.5)" fill="none" class="zr4-cls-56"></path>
+<path d="M0 7L25 7" transform="translate(599 62.5)" fill="#000" stroke="#13a082" stroke-width="2" stroke-linecap="butt" stroke-miterlimit="10" class="zr4-cls-52"></path>
+<path d="M18.1 7A5.6 5.6 0 1 1 18.1 6.9994" transform="translate(599 62.5)" fill="#fff" stroke="#13a082" stroke-width="2" stroke-linecap="butt" stroke-miterlimit="10" class="zr4-cls-52"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" x="30" y="7" transform="translate(599 62.5)" fill="#54555a">验证</text>
+<path d="M-1 0.4l55 0l0 13.2l-55 0Z" transform="translate(599 62.5)" fill="none" class="zr4-cls-56"></path>
+<path d="M-5 -5l1183 0l0 51l-1183 0Z" transform="translate(5 5)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#3c3c41" stroke-width="0" class="zr4-cls-52"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:15px;font-family:Microsoft YaHei;font-weight:bold;" y="7.5" transform="translate(5 5)" fill="#14294a">训练曲线</text>
+<path d="M0 25l1173 0l0 16l-1173 0Z" transform="translate(5 5)" fill="none" class="zr4-cls-52"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:11px;font-family:Microsoft YaHei;" xml:space="preserve" y="33" transform="translate(5 5)" fill="#86878c">bert-base-chinese · seed 3407 · intent-v1 · n=980 / 210 / 210 · 2026/12/14 22:54:27</text>
+<defs >
+<clipPath id="zr4-c0">
+<path d="M33 99l1139 0l0 249l-1139 0Z" fill="#000" class="zr4-cls-53"></path>
+</clipPath>
+<clipPath id="zr4-c1">
+<path d="M33 99l1139 0l0 249l-1139 0Z" fill="#000" class="zr4-cls-53"></path>
+</clipPath>
+</defs>
+<style ><![CDATA[
+.zr4-cls-52:hover {
+pointer-events:none;
+}
+.zr4-cls-53:hover {
+cursor:pointer;
+fill:rgba(0,0,0,1);
+}
+.zr4-cls-54:hover {
+cursor:pointer;
+}
+.zr4-cls-55:hover {
+cursor:pointer;
+fill:rgba(255,255,255,1);
+}
+.zr4-cls-56:hover {
+cursor:pointer;
+fill:rgba(0,0,0,0);
+}
+
+]]>
+
+</style>
+</svg>

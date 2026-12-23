@@ -1,0 +1,15 @@
+{
+  "dataset": "course-expanded-v1",
+  "companies": 15,
+  "version": "eba58e986717dd21887a5a759c4fc633bfed16bb84bb8f7189b5fd11f33c1d18",
+  "work": "data/runtime/submissions/ocr_trial/eba58e986717dd21887a5a759c4fc633bfed16bb84bb8f7189b5fd11f33c1d18",
+  "collection": "financial_cloud_ce2da39af3a35773c4427ab85cdf9fd6",
+  "reports": 134,
+  "facts": 8550,
+  "chunks": 26800,
+  "statuses": {
+    "verified": 6155,
+    "unverified": 1664,
+    "derived": 731
+  }
+}

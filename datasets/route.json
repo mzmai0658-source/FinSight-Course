@@ -1,0 +1,1322 @@
+[
+  {
+    "category": "分类路由",
+    "question": "三一重工2023年报合并营业收入是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "三一重工",
+          "code": "600031",
+          "year": 2023,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "73221725000",
+          "page": 95,
+          "sha": "4cab0da4413e97becc91cac969d4cd19dc0fb87d8645d750424e1bdf600ebee9",
+          "raw": "73,221,725",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2023年度"
+        }
+      ],
+      "values": [
+        "732.22"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-001"
+  },
+  {
+    "category": "分类路由",
+    "question": "中国神华2023年报合并营业收入是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国神华",
+          "code": "601088",
+          "year": 2023,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "343074000000",
+          "page": 137,
+          "sha": "451aaacb1779c2572807a0f25985d8c18db355c2b40f3eef0a673210c9820bf9",
+          "raw": "343,074",
+          "raw_unit": "百万元",
+          "row": "一、营业收入",
+          "column": "2023年度"
+        }
+      ],
+      "values": [
+        "3430.74"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-002"
+  },
+  {
+    "category": "分类路由",
+    "question": "伊利股份2023年报合并营业收入是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "伊利股份",
+          "code": "600887",
+          "year": 2023,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "125758168916.51",
+          "page": 88,
+          "sha": "d56b0be917eb89a07f092a3ecf1c269aea9f1698c51b648a53f69a0759ef44fe",
+          "raw": "125, 758, 168, 916. 51",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2023 年度"
+        }
+      ],
+      "values": [
+        "1257.58"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-003"
+  },
+  {
+    "category": "分类路由",
+    "question": "宁德时代2023年报合并营业收入是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "宁德时代",
+          "code": "300750",
+          "year": 2023,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "400917044900.00",
+          "page": 7,
+          "sha": "6081f0377617dddb82f900569d6458c278a7ab26697b34c87684188eac083471",
+          "raw": "40,091,704.49",
+          "raw_unit": "万元",
+          "row": "营业收入（万元）",
+          "column": "2023 年"
+        }
+      ],
+      "values": [
+        "4009.17"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-004"
+  },
+  {
+    "category": "分类路由",
+    "question": "比亚迪2023年报合并营业收入是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "比亚迪",
+          "code": "002594",
+          "year": 2023,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "602315354000.00",
+          "page": 11,
+          "sha": "959b00a12055470a63962303d90557dca90e84d104d92025aeb70805aa7cc036",
+          "raw": "602, 315, 354, 000. 00",
+          "raw_unit": "元",
+          "row": "营业收入（元）",
+          "column": "2023 年"
+        }
+      ],
+      "values": [
+        "6023.15"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-005"
+  },
+  {
+    "category": "分类路由",
+    "question": "立讯精密2023年报合并营业收入是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "立讯精密",
+          "code": "002475",
+          "year": 2023,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "231905459829.83",
+          "page": 121,
+          "sha": "631d4d331124b052a1c0bf9b5e2414f53866ec9c595fd8d8c9047c8dd24f6b66",
+          "raw": "231, 905, 459, 829. 83",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2023 年度"
+        }
+      ],
+      "values": [
+        "2319.05"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-006"
+  },
+  {
+    "category": "分类路由",
+    "question": "美的集团2023年报合并营业收入是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "美的集团",
+          "code": "000333",
+          "year": 2023,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "372037280000",
+          "page": 161,
+          "sha": "22f4915d91ada74a37eab8d074aef4c15420f3b1a8b5f5bd5777c00f97d58b86",
+          "raw": "372,037,280",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2023年度合并"
+        }
+      ],
+      "values": [
+        "3720.37"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-007"
+  },
+  {
+    "category": "分类路由",
+    "question": "贵州茅台2023年报合并营业收入是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "贵州茅台",
+          "code": "600519",
+          "year": 2023,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "147693604994.14",
+          "page": 63,
+          "sha": "2125ff97a452ea79b0d784e2432f7d224b6aecc330b644b593477d69e22f4ed1",
+          "raw": "147, 693, 604, 994.14",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2023 年度"
+        }
+      ],
+      "values": [
+        "1476.94"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-008"
+  },
+  {
+    "category": "分类路由",
+    "question": "长江电力2023年报合并营业收入是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "长江电力",
+          "code": "600900",
+          "year": 2023,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "78111573265.75",
+          "page": 92,
+          "sha": "a32aa92211f533bef9bd426a29158060d6bed4a31fca6c9f6805fd8659c90d38",
+          "raw": "78, 111, 573, 265. 75",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2023年度"
+        }
+      ],
+      "values": [
+        "781.12"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-009"
+  },
+  {
+    "category": "分类路由",
+    "question": "三一重工2024年报合并归母净利润是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "三一重工",
+          "code": "600031",
+          "year": 2024,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "5975451000",
+          "page": 95,
+          "sha": "09b21df2cef24fd85b4efa625579138241ae1de4fa7ad4f2c9fcef0c694a0d1a",
+          "raw": "5,975,451",
+          "raw_unit": "千元",
+          "row": "1.归属于母公司股东的净利润（净亏损以“－”号填列）",
+          "column": "2024 年度"
+        }
+      ],
+      "values": [
+        "59.75"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-010"
+  },
+  {
+    "category": "分类路由",
+    "question": "中国神华2024年报合并归母净利润是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国神华",
+          "code": "601088",
+          "year": 2024,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "58671000000",
+          "page": 143,
+          "sha": "4b3a8db26ae2fb07083966fadea0f92535cfbe6d0791c3318c6511113b138e8f",
+          "raw": "58,671",
+          "raw_unit": "百万元",
+          "row": "1. 归属于母公司股东的净利润",
+          "column": "2024年度"
+        }
+      ],
+      "values": [
+        "586.71"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-011"
+  },
+  {
+    "category": "分类路由",
+    "question": "伊利股份2024年报合并归母净利润是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "伊利股份",
+          "code": "600887",
+          "year": 2024,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "8452859993.18",
+          "page": 92,
+          "sha": "a82a81e52f52da3cd1b7f38ded08625dc18e3d4522b15d3ef76bf921e54c1f43",
+          "raw": "8,452,859,993.18",
+          "raw_unit": "元",
+          "row": "1. 归属于母公司股东的净利润（净亏损以“-”号填列）",
+          "column": "2024 年度"
+        }
+      ],
+      "values": [
+        "84.53"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-012"
+  },
+  {
+    "category": "分类路由",
+    "question": "宁德时代2024年报合并归母净利润是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "宁德时代",
+          "code": "300750",
+          "year": 2024,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "50744682000",
+          "page": 120,
+          "sha": "b4f1713d7b821eb076c102711d177fe942ccc2bc8dd171ae5d7a95799a65b0ad",
+          "raw": "50,744,682",
+          "raw_unit": "千元",
+          "row": "1.归属于母公司股东的净利润",
+          "column": "2024 年度"
+        }
+      ],
+      "values": [
+        "507.45"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-013"
+  },
+  {
+    "category": "分类路由",
+    "question": "比亚迪2024年报合并归母净利润是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "比亚迪",
+          "code": "002594",
+          "year": 2024,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "40254346000.00",
+          "page": 11,
+          "sha": "e9c2d7fdd088e151ccb6c8ad3d95587b2b014b10f2c9731508d23ce07fde4de3",
+          "raw": "40, 254, 346, 000. 00",
+          "raw_unit": "元",
+          "row": "归属于上市公司股东的净利润（元）",
+          "column": "2024年"
+        }
+      ],
+      "values": [
+        "402.54"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-014"
+  },
+  {
+    "category": "分类路由",
+    "question": "立讯精密2024年报合并归母净利润是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "立讯精密",
+          "code": "002475",
+          "year": 2024,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "13365651026.16",
+          "page": 8,
+          "sha": "e436b5ab1775cfa05aacb4a16dd8e5c6b89e926ed18a7a55a86728bab6fcb1da",
+          "raw": "13, 365, 651, 026.16",
+          "raw_unit": "元",
+          "row": "归属于上市公司股东的净利润（元）",
+          "column": "2024 年"
+        }
+      ],
+      "values": [
+        "133.66"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-015"
+  },
+  {
+    "category": "分类路由",
+    "question": "美的集团2024年报合并归母净利润是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "美的集团",
+          "code": "000333",
+          "year": 2024,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "38537237000",
+          "page": 9,
+          "sha": "b17a9b9b84bca1d2a4e4a3cadc5dd5ba5c85e3f1fd2d758acd3315b5b040ecd9",
+          "raw": "38,537,237",
+          "raw_unit": "千元",
+          "row": "归属于上市公司股东的净利润（千元）",
+          "column": "2024 年"
+        }
+      ],
+      "values": [
+        "385.37"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-016"
+  },
+  {
+    "category": "分类路由",
+    "question": "贵州茅台2024年报合并归母净利润是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "贵州茅台",
+          "code": "600519",
+          "year": 2024,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "86228146421.62",
+          "page": 64,
+          "sha": "5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30",
+          "raw": "86, 228, 146, 421. 62",
+          "raw_unit": "元",
+          "row": "1. 归属于母公司股东的净利润（净亏损以“-”号填列）",
+          "column": "2024 年度"
+        }
+      ],
+      "values": [
+        "862.28"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-017"
+  },
+  {
+    "category": "分类路由",
+    "question": "长江电力2024年报合并归母净利润是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "长江电力",
+          "code": "600900",
+          "year": 2024,
+          "period": "FY",
+          "metric": "attributable_net_profit",
+          "yuan": "32496172808.65",
+          "page": 5,
+          "sha": "556767ca1f7c06bb679c827aa6522ff9927d2a63dc2ab64b57194fdc57192048",
+          "raw": "32,496,172,808.65",
+          "raw_unit": "元",
+          "row": "归属于上市公司股东的净利润",
+          "column": "2024年"
+        }
+      ],
+      "values": [
+        "324.96"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-018"
+  },
+  {
+    "category": "分类路由",
+    "question": "三一重工2025年报合并总资产是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "三一重工",
+          "code": "600031",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "173299138000",
+          "page": 86,
+          "sha": "d3f470600ec7d03ff9eb6257a74d1a07486406e02beb55b1f2bab5aaabb173e5",
+          "raw": "173,299,138",
+          "raw_unit": "千元",
+          "row": "资产总计",
+          "column": "2025 年 12 月 31 日"
+        }
+      ],
+      "values": [
+        "1732.99"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-019"
+  },
+  {
+    "category": "分类路由",
+    "question": "中国神华2025年报合并总资产是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国神华",
+          "code": "601088",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "627761000000",
+          "page": 148,
+          "sha": "7068df1231922b8a2fcfd0336d9ae6550dabf7c7edc152d680089df8cc126bd2",
+          "raw": "627,761",
+          "raw_unit": "百万元",
+          "row": "资产总计",
+          "column": "2025年\n12月31日"
+        }
+      ],
+      "values": [
+        "6277.61"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-020"
+  },
+  {
+    "category": "分类路由",
+    "question": "伊利股份2025年报合并总资产是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "伊利股份",
+          "code": "600887",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "152098516632.34",
+          "page": 82,
+          "sha": "d17b8c541c42f65d092317093eb0cfbb5aeed4f44eafa2d2f6182041cdcdbaac",
+          "raw": "152, 098, 516, 632. 34",
+          "raw_unit": "元",
+          "row": "资产总计",
+          "column": "2025 年 12 月 31 日"
+        }
+      ],
+      "values": [
+        "1520.99"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-021"
+  },
+  {
+    "category": "分类路由",
+    "question": "宁德时代2025年报合并总资产是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "宁德时代",
+          "code": "300750",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "974827544000",
+          "page": 11,
+          "sha": "c15272977147dee7e6935a38ea0e4fd6855370aabb106f54cfe20f7cf6048ec9",
+          "raw": "974,827,544",
+          "raw_unit": "千元",
+          "row": "资产总额",
+          "column": "2025 年末"
+        }
+      ],
+      "values": [
+        "9748.28"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-022"
+  },
+  {
+    "category": "分类路由",
+    "question": "比亚迪2025年报合并总资产是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "比亚迪",
+          "code": "002594",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "883729883000.00",
+          "page": 11,
+          "sha": "710d8b2e08e37ba521f1c4071d2c3e2369d3cadabc21a45073215d9f72138b0b",
+          "raw": "883, 729, 883, 000. 00",
+          "raw_unit": "元",
+          "row": "总资产（元）",
+          "column": "2025 年末"
+        }
+      ],
+      "values": [
+        "8837.30"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-023"
+  },
+  {
+    "category": "分类路由",
+    "question": "立讯精密2025年报合并总资产是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "立讯精密",
+          "code": "002475",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "306537675786.42",
+          "page": 8,
+          "sha": "957556c331a237cc3235b63659e884c7e1e877b6460f06d5039159f1598e4e46",
+          "raw": "306,537,675,786.42",
+          "raw_unit": "元",
+          "row": "总资产（元）",
+          "column": "2025 年末"
+        }
+      ],
+      "values": [
+        "3065.38"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-024"
+  },
+  {
+    "category": "分类路由",
+    "question": "美的集团2025年报合并总资产是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "美的集团",
+          "code": "000333",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "608791766000",
+          "page": 132,
+          "sha": "16f95f70527db59dcf2736f276a9479cf7ee917e5f71e4f6cbbe83acbad9f4b6",
+          "raw": "608,791,766",
+          "raw_unit": "千元",
+          "row": "资产总计",
+          "column": "2025 年 12 月 31 日\n合并"
+        }
+      ],
+      "values": [
+        "6087.92"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-025"
+  },
+  {
+    "category": "分类路由",
+    "question": "贵州茅台2025年报合并总资产是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "贵州茅台",
+          "code": "600519",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "303834844021.44",
+          "page": 57,
+          "sha": "474905deeaf0f875fc0a1b097a626c0c7852c427faadc5d7fc7816cbf45ea288",
+          "raw": "303, 834, 844, 021. 44",
+          "raw_unit": "元",
+          "row": "资产总计",
+          "column": "2025 年 12 月 31 日"
+        }
+      ],
+      "values": [
+        "3038.35"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-026"
+  },
+  {
+    "category": "分类路由",
+    "question": "长江电力2025年报合并总资产是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "长江电力",
+          "code": "600900",
+          "year": 2025,
+          "period": "FY",
+          "metric": "total_assets",
+          "yuan": "559208340046.84",
+          "page": 81,
+          "sha": "aa0cdb92e3aad81b1e6454594a64cacbcfeb9013b10dd31f47a93a94e7a70f91",
+          "raw": "559,208,340,046.84",
+          "raw_unit": "元",
+          "row": "资产总计",
+          "column": "2025年12月31日"
+        }
+      ],
+      "values": [
+        "5592.08"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-027"
+  },
+  {
+    "category": "分类路由",
+    "question": "三一重工2023年报合并经营活动产生的现金流量净额是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "三一重工",
+          "code": "600031",
+          "year": 2023,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "5708220000",
+          "page": 98,
+          "sha": "4cab0da4413e97becc91cac969d4cd19dc0fb87d8645d750424e1bdf600ebee9",
+          "raw": "5,708,220",
+          "raw_unit": "千元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2023年度"
+        }
+      ],
+      "values": [
+        "57.08"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-028"
+  },
+  {
+    "category": "分类路由",
+    "question": "中国神华2023年报合并经营活动产生的现金流量净额是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国神华",
+          "code": "601088",
+          "year": 2023,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "89687000000",
+          "page": 142,
+          "sha": "451aaacb1779c2572807a0f25985d8c18db355c2b40f3eef0a673210c9820bf9",
+          "raw": "89,687",
+          "raw_unit": "百万元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2023年度"
+        }
+      ],
+      "values": [
+        "896.87"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-029"
+  },
+  {
+    "category": "分类路由",
+    "question": "伊利股份2023年报合并经营活动产生的现金流量净额是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "伊利股份",
+          "code": "600887",
+          "year": 2023,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "18290357650.56",
+          "page": 91,
+          "sha": "d56b0be917eb89a07f092a3ecf1c269aea9f1698c51b648a53f69a0759ef44fe",
+          "raw": "18,290,357,650.56",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2023年度"
+        }
+      ],
+      "values": [
+        "182.90"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-030"
+  },
+  {
+    "category": "分类路由",
+    "question": "宁德时代2023年报合并经营活动产生的现金流量净额是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "宁德时代",
+          "code": "300750",
+          "year": 2023,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "92826124400.00",
+          "page": 124,
+          "sha": "6081f0377617dddb82f900569d6458c278a7ab26697b34c87684188eac083471",
+          "raw": "9,282,612.44",
+          "raw_unit": "万元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2023 年度"
+        }
+      ],
+      "values": [
+        "928.26"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-031"
+  },
+  {
+    "category": "分类路由",
+    "question": "比亚迪2023年报合并经营活动产生的现金流量净额是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "比亚迪",
+          "code": "002594",
+          "year": 2023,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "169725025000.00",
+          "page": 11,
+          "sha": "959b00a12055470a63962303d90557dca90e84d104d92025aeb70805aa7cc036",
+          "raw": "169, 725, 025, 000. 00",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额（元）",
+          "column": "2023 年"
+        }
+      ],
+      "values": [
+        "1697.25"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-032"
+  },
+  {
+    "category": "分类路由",
+    "question": "立讯精密2023年报合并经营活动产生的现金流量净额是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "立讯精密",
+          "code": "002475",
+          "year": 2023,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "27605060411.16",
+          "page": 125,
+          "sha": "631d4d331124b052a1c0bf9b5e2414f53866ec9c595fd8d8c9047c8dd24f6b66",
+          "raw": "27, 605, 060, 411. 16",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2023 年度"
+        }
+      ],
+      "values": [
+        "276.05"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-033"
+  },
+  {
+    "category": "分类路由",
+    "question": "美的集团2023年报合并经营活动产生的现金流量净额是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "美的集团",
+          "code": "000333",
+          "year": 2023,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "57902611000",
+          "page": 163,
+          "sha": "22f4915d91ada74a37eab8d074aef4c15420f3b1a8b5f5bd5777c00f97d58b86",
+          "raw": "57,902,611",
+          "raw_unit": "千元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2023年度合并"
+        }
+      ],
+      "values": [
+        "579.03"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-034"
+  },
+  {
+    "category": "分类路由",
+    "question": "贵州茅台2023年报合并经营活动产生的现金流量净额是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "贵州茅台",
+          "code": "600519",
+          "year": 2023,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "66593247721.09",
+          "page": 5,
+          "sha": "2125ff97a452ea79b0d784e2432f7d224b6aecc330b644b593477d69e22f4ed1",
+          "raw": "66,593,247,721.09",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2023年"
+        }
+      ],
+      "values": [
+        "665.93"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-035"
+  },
+  {
+    "category": "分类路由",
+    "question": "长江电力2023年报合并经营活动产生的现金流量净额是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "长江电力",
+          "code": "600900",
+          "year": 2023,
+          "period": "FY",
+          "metric": "operating_cash_flow",
+          "yuan": "64718720441.75",
+          "page": 96,
+          "sha": "a32aa92211f533bef9bd426a29158060d6bed4a31fca6c9f6805fd8659c90d38",
+          "raw": "64, 718, 720, 441.75",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2023年度"
+        }
+      ],
+      "values": [
+        "647.19"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-036"
+  },
+  {
+    "category": "分类路由",
+    "question": "三一重工2024年报合并营业收入是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "三一重工",
+          "code": "600031",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "77773391000",
+          "page": 94,
+          "sha": "09b21df2cef24fd85b4efa625579138241ae1de4fa7ad4f2c9fcef0c694a0d1a",
+          "raw": "77, 773, 391",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024 年度"
+        }
+      ],
+      "values": [
+        "777.73"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-037"
+  },
+  {
+    "category": "分类路由",
+    "question": "中国神华2024年报合并营业收入是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国神华",
+          "code": "601088",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "338375000000",
+          "page": 142,
+          "sha": "4b3a8db26ae2fb07083966fadea0f92535cfbe6d0791c3318c6511113b138e8f",
+          "raw": "338,375",
+          "raw_unit": "百万元",
+          "row": "一、营业收入",
+          "column": "2024年度"
+        }
+      ],
+      "values": [
+        "3383.75"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-038"
+  },
+  {
+    "category": "分类路由",
+    "question": "伊利股份2024年报合并营业收入是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "伊利股份",
+          "code": "600887",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "115393310976.69",
+          "page": 91,
+          "sha": "a82a81e52f52da3cd1b7f38ded08625dc18e3d4522b15d3ef76bf921e54c1f43",
+          "raw": "115, 393, 310, 976. 69",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024 年度"
+        }
+      ],
+      "values": [
+        "1153.93"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-039"
+  },
+  {
+    "category": "分类路由",
+    "question": "宁德时代2024年报合并营业收入是多少亿元？保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "宁德时代",
+          "code": "300750",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "362012554000",
+          "page": 119,
+          "sha": "b4f1713d7b821eb076c102711d177fe942ccc2bc8dd171ae5d7a95799a65b0ad",
+          "raw": "362,012,554",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024 年度"
+        }
+      ],
+      "values": [
+        "3620.13"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "route-040"
+  }
+]

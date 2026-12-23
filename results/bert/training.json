@@ -1,0 +1,7237 @@
+{
+  "model": "bert-base-chinese",
+  "config": {
+    "optimizer": "AdamW",
+    "lr": 2e-05,
+    "max_length": 128,
+    "batch_size": 8,
+    "accumulation": 2,
+    "epochs": 5,
+    "patience": 2,
+    "device": "cuda",
+    "torch": "2.7.1+cu128",
+    "data": "29373f0c15e1e78ea17691f1b7890fe984fdb7a0042029a048821ebd9668d314",
+    "reviewed": 0
+  },
+  "seeds": [
+    42,
+    2026,
+    3407
+  ],
+  "selected": 3407,
+  "mean_f1": 0.9253434007724626,
+  "sd_f1": 0.04447388138719191,
+  "results": [
+    {
+      "seed": 42,
+      "params": {
+        "optimizer": "AdamW",
+        "lr": 2e-05,
+        "max_length": 128,
+        "batch_size": 8,
+        "accumulation": 2,
+        "epochs": 5,
+        "patience": 2,
+        "device": "cuda",
+        "torch": "2.7.1+cu128",
+        "data": "29373f0c15e1e78ea17691f1b7890fe984fdb7a0042029a048821ebd9668d314",
+        "reviewed": 0
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 1.262288743622449,
+          "validation_loss": 0.5773142837342762,
+          "f1": 0.9080897224747363,
+          "accuracy": 0.9095238095238095
+        },
+        {
+          "epoch": 2,
+          "loss": 0.09182309520487883,
+          "validation_loss": 0.12518142731416793,
+          "f1": 0.9662067023373698,
+          "accuracy": 0.9666666666666667
+        },
+        {
+          "epoch": 3,
+          "loss": 0.008110949457908164,
+          "validation_loss": 0.1928351870871016,
+          "f1": 0.9510204081632654,
+          "accuracy": 0.9523809523809523
+        },
+        {
+          "epoch": 4,
+          "loss": 0.004214368547712053,
+          "validation_loss": 0.17726253572230538,
+          "f1": 0.9463582042986687,
+          "accuracy": 0.9476190476190476
+        }
+      ],
+      "started": 1797260010.170058,
+      "validation": {
+        "loss": 0.12518142731416793,
+        "accuracy": 0.9666666666666667,
+        "f1": 0.9662067023373698,
+        "report": {
+          "基础查询": {
+            "precision": 0.8108108108108109,
+            "recall": 1.0,
+            "f1-score": 0.8955223880597015,
+            "support": 30.0
+          },
+          "比较排名": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 30.0
+          },
+          "数值计算": {
+            "precision": 1.0,
+            "recall": 0.7666666666666667,
+            "f1-score": 0.8679245283018868,
+            "support": 30.0
+          },
+          "趋势分析": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 30.0
+          },
+          "原文检索": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 30.0
+          },
+          "经营分析": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 30.0
+          },
+          "财务概念": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 30.0
+          },
+          "accuracy": 0.9666666666666667,
+          "macro avg": {
+            "precision": 0.9729729729729729,
+            "recall": 0.9666666666666667,
+            "f1-score": 0.9662067023373698,
+            "support": 210.0
+          },
+          "weighted avg": {
+            "precision": 0.9729729729729729,
+            "recall": 0.9666666666666667,
+            "f1-score": 0.9662067023373698,
+            "support": 210.0
+          }
+        },
+        "matrix": [
+          [
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            30,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            7,
+            0,
+            23,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            30,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            30,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            30,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            30
+          ]
+        ],
+        "predictions": [
+          {
+            "id": "i0-14-0",
+            "prediction": 0,
+            "confidence": 0.9902111887931824
+          },
+          {
+            "id": "i0-14-1",
+            "prediction": 0,
+            "confidence": 0.9900859594345093
+          },
+          {
+            "id": "i0-14-2",
+            "prediction": 0,
+            "confidence": 0.9891908168792725
+          },
+          {
+            "id": "i0-14-3",
+            "prediction": 0,
+            "confidence": 0.9905051589012146
+          },
+          {
+            "id": "i0-14-4",
+            "prediction": 0,
+            "confidence": 0.9900782108306885
+          },
+          {
+            "id": "i0-14-5",
+            "prediction": 0,
+            "confidence": 0.9904329776763916
+          },
+          {
+            "id": "i0-14-6",
+            "prediction": 0,
+            "confidence": 0.9900993704795837
+          },
+          {
+            "id": "i0-14-7",
+            "prediction": 0,
+            "confidence": 0.9896366000175476
+          },
+          {
+            "id": "i0-14-8",
+            "prediction": 0,
+            "confidence": 0.9902385473251343
+          },
+          {
+            "id": "i0-14-9",
+            "prediction": 0,
+            "confidence": 0.9897247552871704
+          },
+          {
+            "id": "i0-15-0",
+            "prediction": 0,
+            "confidence": 0.976758599281311
+          },
+          {
+            "id": "i0-15-1",
+            "prediction": 0,
+            "confidence": 0.9781834483146667
+          },
+          {
+            "id": "i0-15-2",
+            "prediction": 0,
+            "confidence": 0.9632466435432434
+          },
+          {
+            "id": "i0-15-3",
+            "prediction": 0,
+            "confidence": 0.9564638733863831
+          },
+          {
+            "id": "i0-15-4",
+            "prediction": 0,
+            "confidence": 0.9770482778549194
+          },
+          {
+            "id": "i0-15-5",
+            "prediction": 0,
+            "confidence": 0.9605126976966858
+          },
+          {
+            "id": "i0-15-6",
+            "prediction": 0,
+            "confidence": 0.9811127185821533
+          },
+          {
+            "id": "i0-15-7",
+            "prediction": 0,
+            "confidence": 0.9814558029174805
+          },
+          {
+            "id": "i0-15-8",
+            "prediction": 0,
+            "confidence": 0.979019045829773
+          },
+          {
+            "id": "i0-15-9",
+            "prediction": 0,
+            "confidence": 0.971094012260437
+          },
+          {
+            "id": "i0-16-0",
+            "prediction": 0,
+            "confidence": 0.9908246397972107
+          },
+          {
+            "id": "i0-16-1",
+            "prediction": 0,
+            "confidence": 0.9909721612930298
+          },
+          {
+            "id": "i0-16-2",
+            "prediction": 0,
+            "confidence": 0.989944577217102
+          },
+          {
+            "id": "i0-16-3",
+            "prediction": 0,
+            "confidence": 0.9910101890563965
+          },
+          {
+            "id": "i0-16-4",
+            "prediction": 0,
+            "confidence": 0.9911220073699951
+          },
+          {
+            "id": "i0-16-5",
+            "prediction": 0,
+            "confidence": 0.9890207648277283
+          },
+          {
+            "id": "i0-16-6",
+            "prediction": 0,
+            "confidence": 0.9912806153297424
+          },
+          {
+            "id": "i0-16-7",
+            "prediction": 0,
+            "confidence": 0.9904899597167969
+          },
+          {
+            "id": "i0-16-8",
+            "prediction": 0,
+            "confidence": 0.9899271726608276
+          },
+          {
+            "id": "i0-16-9",
+            "prediction": 0,
+            "confidence": 0.9901216626167297
+          },
+          {
+            "id": "i1-14-0",
+            "prediction": 1,
+            "confidence": 0.9908767342567444
+          },
+          {
+            "id": "i1-14-1",
+            "prediction": 1,
+            "confidence": 0.9907545447349548
+          },
+          {
+            "id": "i1-14-2",
+            "prediction": 1,
+            "confidence": 0.9910497665405273
+          },
+          {
+            "id": "i1-14-3",
+            "prediction": 1,
+            "confidence": 0.9887232780456543
+          },
+          {
+            "id": "i1-14-4",
+            "prediction": 1,
+            "confidence": 0.9893516898155212
+          },
+          {
+            "id": "i1-14-5",
+            "prediction": 1,
+            "confidence": 0.990262508392334
+          },
+          {
+            "id": "i1-14-6",
+            "prediction": 1,
+            "confidence": 0.9908109903335571
+          },
+          {
+            "id": "i1-14-7",
+            "prediction": 1,
+            "confidence": 0.9910995364189148
+          },
+          {
+            "id": "i1-14-8",
+            "prediction": 1,
+            "confidence": 0.9910249710083008
+          },
+          {
+            "id": "i1-14-9",
+            "prediction": 1,
+            "confidence": 0.9910775423049927
+          },
+          {
+            "id": "i1-15-0",
+            "prediction": 1,
+            "confidence": 0.9881100654602051
+          },
+          {
+            "id": "i1-15-1",
+            "prediction": 1,
+            "confidence": 0.9877285957336426
+          },
+          {
+            "id": "i1-15-2",
+            "prediction": 1,
+            "confidence": 0.9882413744926453
+          },
+          {
+            "id": "i1-15-3",
+            "prediction": 1,
+            "confidence": 0.9889571070671082
+          },
+          {
+            "id": "i1-15-4",
+            "prediction": 1,
+            "confidence": 0.9884842038154602
+          },
+          {
+            "id": "i1-15-5",
+            "prediction": 1,
+            "confidence": 0.9881030917167664
+          },
+          {
+            "id": "i1-15-6",
+            "prediction": 1,
+            "confidence": 0.987244188785553
+          },
+          {
+            "id": "i1-15-7",
+            "prediction": 1,
+            "confidence": 0.9881165027618408
+          },
+          {
+            "id": "i1-15-8",
+            "prediction": 1,
+            "confidence": 0.9886621832847595
+          },
+          {
+            "id": "i1-15-9",
+            "prediction": 1,
+            "confidence": 0.9885548949241638
+          },
+          {
+            "id": "i1-16-0",
+            "prediction": 1,
+            "confidence": 0.689440131187439
+          },
+          {
+            "id": "i1-16-1",
+            "prediction": 1,
+            "confidence": 0.8608773946762085
+          },
+          {
+            "id": "i1-16-2",
+            "prediction": 1,
+            "confidence": 0.5278719067573547
+          },
+          {
+            "id": "i1-16-3",
+            "prediction": 1,
+            "confidence": 0.8073135018348694
+          },
+          {
+            "id": "i1-16-4",
+            "prediction": 1,
+            "confidence": 0.81792151927948
+          },
+          {
+            "id": "i1-16-5",
+            "prediction": 1,
+            "confidence": 0.8311012387275696
+          },
+          {
+            "id": "i1-16-6",
+            "prediction": 1,
+            "confidence": 0.8281461000442505
+          },
+          {
+            "id": "i1-16-7",
+            "prediction": 1,
+            "confidence": 0.8710514903068542
+          },
+          {
+            "id": "i1-16-8",
+            "prediction": 1,
+            "confidence": 0.9116957187652588
+          },
+          {
+            "id": "i1-16-9",
+            "prediction": 1,
+            "confidence": 0.7899842858314514
+          },
+          {
+            "id": "i2-14-0",
+            "prediction": 2,
+            "confidence": 0.9749539494514465
+          },
+          {
+            "id": "i2-14-1",
+            "prediction": 2,
+            "confidence": 0.9756752252578735
+          },
+          {
+            "id": "i2-14-2",
+            "prediction": 2,
+            "confidence": 0.9849313497543335
+          },
+          {
+            "id": "i2-14-3",
+            "prediction": 2,
+            "confidence": 0.9838706254959106
+          },
+          {
+            "id": "i2-14-4",
+            "prediction": 2,
+            "confidence": 0.978339433670044
+          },
+          {
+            "id": "i2-14-5",
+            "prediction": 2,
+            "confidence": 0.9803855419158936
+          },
+          {
+            "id": "i2-14-6",
+            "prediction": 2,
+            "confidence": 0.9797917008399963
+          },
+          {
+            "id": "i2-14-7",
+            "prediction": 2,
+            "confidence": 0.9868409633636475
+          },
+          {
+            "id": "i2-14-8",
+            "prediction": 2,
+            "confidence": 0.9816569089889526
+          },
+          {
+            "id": "i2-14-9",
+            "prediction": 2,
+            "confidence": 0.9780552983283997
+          },
+          {
+            "id": "i2-15-0",
+            "prediction": 2,
+            "confidence": 0.5664573907852173
+          },
+          {
+            "id": "i2-15-1",
+            "prediction": 0,
+            "confidence": 0.7156150341033936
+          },
+          {
+            "id": "i2-15-2",
+            "prediction": 0,
+            "confidence": 0.9829661846160889
+          },
+          {
+            "id": "i2-15-3",
+            "prediction": 2,
+            "confidence": 0.6745133399963379
+          },
+          {
+            "id": "i2-15-4",
+            "prediction": 0,
+            "confidence": 0.9070823788642883
+          },
+          {
+            "id": "i2-15-5",
+            "prediction": 0,
+            "confidence": 0.7489664554595947
+          },
+          {
+            "id": "i2-15-6",
+            "prediction": 0,
+            "confidence": 0.8729771971702576
+          },
+          {
+            "id": "i2-15-7",
+            "prediction": 0,
+            "confidence": 0.8845255970954895
+          },
+          {
+            "id": "i2-15-8",
+            "prediction": 0,
+            "confidence": 0.9553464651107788
+          },
+          {
+            "id": "i2-15-9",
+            "prediction": 2,
+            "confidence": 0.5922324657440186
+          },
+          {
+            "id": "i2-16-0",
+            "prediction": 2,
+            "confidence": 0.9783074855804443
+          },
+          {
+            "id": "i2-16-1",
+            "prediction": 2,
+            "confidence": 0.9559990763664246
+          },
+          {
+            "id": "i2-16-2",
+            "prediction": 2,
+            "confidence": 0.8823114633560181
+          },
+          {
+            "id": "i2-16-3",
+            "prediction": 2,
+            "confidence": 0.9777717590332031
+          },
+          {
+            "id": "i2-16-4",
+            "prediction": 2,
+            "confidence": 0.9652811884880066
+          },
+          {
+            "id": "i2-16-5",
+            "prediction": 2,
+            "confidence": 0.9718170166015625
+          },
+          {
+            "id": "i2-16-6",
+            "prediction": 2,
+            "confidence": 0.9793202877044678
+          },
+          {
+            "id": "i2-16-7",
+            "prediction": 2,
+            "confidence": 0.9661884903907776
+          },
+          {
+            "id": "i2-16-8",
+            "prediction": 2,
+            "confidence": 0.9808090925216675
+          },
+          {
+            "id": "i2-16-9",
+            "prediction": 2,
+            "confidence": 0.9753398299217224
+          },
+          {
+            "id": "i3-14-0",
+            "prediction": 3,
+            "confidence": 0.9778470993041992
+          },
+          {
+            "id": "i3-14-1",
+            "prediction": 3,
+            "confidence": 0.9819307923316956
+          },
+          {
+            "id": "i3-14-2",
+            "prediction": 3,
+            "confidence": 0.9800595641136169
+          },
+          {
+            "id": "i3-14-3",
+            "prediction": 3,
+            "confidence": 0.9828434586524963
+          },
+          {
+            "id": "i3-14-4",
+            "prediction": 3,
+            "confidence": 0.9824428558349609
+          },
+          {
+            "id": "i3-14-5",
+            "prediction": 3,
+            "confidence": 0.9835216999053955
+          },
+          {
+            "id": "i3-14-6",
+            "prediction": 3,
+            "confidence": 0.9802881479263306
+          },
+          {
+            "id": "i3-14-7",
+            "prediction": 3,
+            "confidence": 0.9765422344207764
+          },
+          {
+            "id": "i3-14-8",
+            "prediction": 3,
+            "confidence": 0.9825536608695984
+          },
+          {
+            "id": "i3-14-9",
+            "prediction": 3,
+            "confidence": 0.9838547110557556
+          },
+          {
+            "id": "i3-15-0",
+            "prediction": 3,
+            "confidence": 0.9808053970336914
+          },
+          {
+            "id": "i3-15-1",
+            "prediction": 3,
+            "confidence": 0.9820271134376526
+          },
+          {
+            "id": "i3-15-2",
+            "prediction": 3,
+            "confidence": 0.983805239200592
+          },
+          {
+            "id": "i3-15-3",
+            "prediction": 3,
+            "confidence": 0.9825892448425293
+          },
+          {
+            "id": "i3-15-4",
+            "prediction": 3,
+            "confidence": 0.9862849712371826
+          },
+          {
+            "id": "i3-15-5",
+            "prediction": 3,
+            "confidence": 0.9852136969566345
+          },
+          {
+            "id": "i3-15-6",
+            "prediction": 3,
+            "confidence": 0.9832550287246704
+          },
+          {
+            "id": "i3-15-7",
+            "prediction": 3,
+            "confidence": 0.9808634519577026
+          },
+          {
+            "id": "i3-15-8",
+            "prediction": 3,
+            "confidence": 0.9868661761283875
+          },
+          {
+            "id": "i3-15-9",
+            "prediction": 3,
+            "confidence": 0.9828481674194336
+          },
+          {
+            "id": "i3-16-0",
+            "prediction": 3,
+            "confidence": 0.9693082571029663
+          },
+          {
+            "id": "i3-16-1",
+            "prediction": 3,
+            "confidence": 0.971416711807251
+          },
+          {
+            "id": "i3-16-2",
+            "prediction": 3,
+            "confidence": 0.9770175218582153
+          },
+          {
+            "id": "i3-16-3",
+            "prediction": 3,
+            "confidence": 0.981532871723175
+          },
+          {
+            "id": "i3-16-4",
+            "prediction": 3,
+            "confidence": 0.9785616397857666
+          },
+          {
+            "id": "i3-16-5",
+            "prediction": 3,
+            "confidence": 0.9788099527359009
+          },
+          {
+            "id": "i3-16-6",
+            "prediction": 3,
+            "confidence": 0.9740908145904541
+          },
+          {
+            "id": "i3-16-7",
+            "prediction": 3,
+            "confidence": 0.9830663204193115
+          },
+          {
+            "id": "i3-16-8",
+            "prediction": 3,
+            "confidence": 0.9845376014709473
+          },
+          {
+            "id": "i3-16-9",
+            "prediction": 3,
+            "confidence": 0.9826921224594116
+          },
+          {
+            "id": "i4-14-0",
+            "prediction": 4,
+            "confidence": 0.9866918921470642
+          },
+          {
+            "id": "i4-14-1",
+            "prediction": 4,
+            "confidence": 0.9877097606658936
+          },
+          {
+            "id": "i4-14-2",
+            "prediction": 4,
+            "confidence": 0.9886214137077332
+          },
+          {
+            "id": "i4-14-3",
+            "prediction": 4,
+            "confidence": 0.9882752895355225
+          },
+          {
+            "id": "i4-14-4",
+            "prediction": 4,
+            "confidence": 0.9852333664894104
+          },
+          {
+            "id": "i4-14-5",
+            "prediction": 4,
+            "confidence": 0.9872766137123108
+          },
+          {
+            "id": "i4-14-6",
+            "prediction": 4,
+            "confidence": 0.9875319600105286
+          },
+          {
+            "id": "i4-14-7",
+            "prediction": 4,
+            "confidence": 0.9887642860412598
+          },
+          {
+            "id": "i4-14-8",
+            "prediction": 4,
+            "confidence": 0.9881536364555359
+          },
+          {
+            "id": "i4-14-9",
+            "prediction": 4,
+            "confidence": 0.9878486394882202
+          },
+          {
+            "id": "i4-15-0",
+            "prediction": 4,
+            "confidence": 0.9823563694953918
+          },
+          {
+            "id": "i4-15-1",
+            "prediction": 4,
+            "confidence": 0.9838310480117798
+          },
+          {
+            "id": "i4-15-2",
+            "prediction": 4,
+            "confidence": 0.9849269390106201
+          },
+          {
+            "id": "i4-15-3",
+            "prediction": 4,
+            "confidence": 0.9853857755661011
+          },
+          {
+            "id": "i4-15-4",
+            "prediction": 4,
+            "confidence": 0.9853709936141968
+          },
+          {
+            "id": "i4-15-5",
+            "prediction": 4,
+            "confidence": 0.9814241528511047
+          },
+          {
+            "id": "i4-15-6",
+            "prediction": 4,
+            "confidence": 0.9854363799095154
+          },
+          {
+            "id": "i4-15-7",
+            "prediction": 4,
+            "confidence": 0.9847272634506226
+          },
+          {
+            "id": "i4-15-8",
+            "prediction": 4,
+            "confidence": 0.9861944913864136
+          },
+          {
+            "id": "i4-15-9",
+            "prediction": 4,
+            "confidence": 0.9856487512588501
+          },
+          {
+            "id": "i4-16-0",
+            "prediction": 4,
+            "confidence": 0.9893907904624939
+          },
+          {
+            "id": "i4-16-1",
+            "prediction": 4,
+            "confidence": 0.9898383617401123
+          },
+          {
+            "id": "i4-16-2",
+            "prediction": 4,
+            "confidence": 0.9893282055854797
+          },
+          {
+            "id": "i4-16-3",
+            "prediction": 4,
+            "confidence": 0.9901845455169678
+          },
+          {
+            "id": "i4-16-4",
+            "prediction": 4,
+            "confidence": 0.9890941977500916
+          },
+          {
+            "id": "i4-16-5",
+            "prediction": 4,
+            "confidence": 0.9901907444000244
+          },
+          {
+            "id": "i4-16-6",
+            "prediction": 4,
+            "confidence": 0.9898674488067627
+          },
+          {
+            "id": "i4-16-7",
+            "prediction": 4,
+            "confidence": 0.9898567199707031
+          },
+          {
+            "id": "i4-16-8",
+            "prediction": 4,
+            "confidence": 0.9895408749580383
+          },
+          {
+            "id": "i4-16-9",
+            "prediction": 4,
+            "confidence": 0.9898788928985596
+          },
+          {
+            "id": "i5-14-0",
+            "prediction": 5,
+            "confidence": 0.9605121612548828
+          },
+          {
+            "id": "i5-14-1",
+            "prediction": 5,
+            "confidence": 0.9695132970809937
+          },
+          {
+            "id": "i5-14-2",
+            "prediction": 5,
+            "confidence": 0.9741820693016052
+          },
+          {
+            "id": "i5-14-3",
+            "prediction": 5,
+            "confidence": 0.9645506143569946
+          },
+          {
+            "id": "i5-14-4",
+            "prediction": 5,
+            "confidence": 0.9384098649024963
+          },
+          {
+            "id": "i5-14-5",
+            "prediction": 5,
+            "confidence": 0.9650388360023499
+          },
+          {
+            "id": "i5-14-6",
+            "prediction": 5,
+            "confidence": 0.9635168313980103
+          },
+          {
+            "id": "i5-14-7",
+            "prediction": 5,
+            "confidence": 0.9679637551307678
+          },
+          {
+            "id": "i5-14-8",
+            "prediction": 5,
+            "confidence": 0.9596448540687561
+          },
+          {
+            "id": "i5-14-9",
+            "prediction": 5,
+            "confidence": 0.9698013663291931
+          },
+          {
+            "id": "i5-15-0",
+            "prediction": 5,
+            "confidence": 0.9856115579605103
+          },
+          {
+            "id": "i5-15-1",
+            "prediction": 5,
+            "confidence": 0.9836720824241638
+          },
+          {
+            "id": "i5-15-2",
+            "prediction": 5,
+            "confidence": 0.9829230308532715
+          },
+          {
+            "id": "i5-15-3",
+            "prediction": 5,
+            "confidence": 0.9821227788925171
+          },
+          {
+            "id": "i5-15-4",
+            "prediction": 5,
+            "confidence": 0.9831422567367554
+          },
+          {
+            "id": "i5-15-5",
+            "prediction": 5,
+            "confidence": 0.9867280125617981
+          },
+          {
+            "id": "i5-15-6",
+            "prediction": 5,
+            "confidence": 0.9834439754486084
+          },
+          {
+            "id": "i5-15-7",
+            "prediction": 5,
+            "confidence": 0.9819035530090332
+          },
+          {
+            "id": "i5-15-8",
+            "prediction": 5,
+            "confidence": 0.9843690395355225
+          },
+          {
+            "id": "i5-15-9",
+            "prediction": 5,
+            "confidence": 0.9861132502555847
+          },
+          {
+            "id": "i5-16-0",
+            "prediction": 5,
+            "confidence": 0.9863789081573486
+          },
+          {
+            "id": "i5-16-1",
+            "prediction": 5,
+            "confidence": 0.9890090823173523
+          },
+          {
+            "id": "i5-16-2",
+            "prediction": 5,
+            "confidence": 0.9884548187255859
+          },
+          {
+            "id": "i5-16-3",
+            "prediction": 5,
+            "confidence": 0.9892082810401917
+          },
+          {
+            "id": "i5-16-4",
+            "prediction": 5,
+            "confidence": 0.982935905456543
+          },
+          {
+            "id": "i5-16-5",
+            "prediction": 5,
+            "confidence": 0.9889657497406006
+          },
+          {
+            "id": "i5-16-6",
+            "prediction": 5,
+            "confidence": 0.98678058385849
+          },
+          {
+            "id": "i5-16-7",
+            "prediction": 5,
+            "confidence": 0.9908632636070251
+          },
+          {
+            "id": "i5-16-8",
+            "prediction": 5,
+            "confidence": 0.9892248511314392
+          },
+          {
+            "id": "i5-16-9",
+            "prediction": 5,
+            "confidence": 0.9891157746315002
+          },
+          {
+            "id": "i6-14-0",
+            "prediction": 6,
+            "confidence": 0.9608772397041321
+          },
+          {
+            "id": "i6-14-1",
+            "prediction": 6,
+            "confidence": 0.9657341241836548
+          },
+          {
+            "id": "i6-14-2",
+            "prediction": 6,
+            "confidence": 0.9686397314071655
+          },
+          {
+            "id": "i6-14-3",
+            "prediction": 6,
+            "confidence": 0.970740020275116
+          },
+          {
+            "id": "i6-14-4",
+            "prediction": 6,
+            "confidence": 0.9671089053153992
+          },
+          {
+            "id": "i6-14-5",
+            "prediction": 6,
+            "confidence": 0.9641348123550415
+          },
+          {
+            "id": "i6-14-6",
+            "prediction": 6,
+            "confidence": 0.9634312987327576
+          },
+          {
+            "id": "i6-14-7",
+            "prediction": 6,
+            "confidence": 0.9735087156295776
+          },
+          {
+            "id": "i6-14-8",
+            "prediction": 6,
+            "confidence": 0.9652642607688904
+          },
+          {
+            "id": "i6-14-9",
+            "prediction": 6,
+            "confidence": 0.9710423946380615
+          },
+          {
+            "id": "i6-15-0",
+            "prediction": 6,
+            "confidence": 0.9642675518989563
+          },
+          {
+            "id": "i6-15-1",
+            "prediction": 6,
+            "confidence": 0.9649738073348999
+          },
+          {
+            "id": "i6-15-2",
+            "prediction": 6,
+            "confidence": 0.953377366065979
+          },
+          {
+            "id": "i6-15-3",
+            "prediction": 6,
+            "confidence": 0.950503408908844
+          },
+          {
+            "id": "i6-15-4",
+            "prediction": 6,
+            "confidence": 0.9585754871368408
+          },
+          {
+            "id": "i6-15-5",
+            "prediction": 6,
+            "confidence": 0.963813841342926
+          },
+          {
+            "id": "i6-15-6",
+            "prediction": 6,
+            "confidence": 0.9625086188316345
+          },
+          {
+            "id": "i6-15-7",
+            "prediction": 6,
+            "confidence": 0.9648894667625427
+          },
+          {
+            "id": "i6-15-8",
+            "prediction": 6,
+            "confidence": 0.9509504437446594
+          },
+          {
+            "id": "i6-15-9",
+            "prediction": 6,
+            "confidence": 0.9583532810211182
+          },
+          {
+            "id": "i6-16-0",
+            "prediction": 6,
+            "confidence": 0.9652079939842224
+          },
+          {
+            "id": "i6-16-1",
+            "prediction": 6,
+            "confidence": 0.9597086310386658
+          },
+          {
+            "id": "i6-16-2",
+            "prediction": 6,
+            "confidence": 0.9649113416671753
+          },
+          {
+            "id": "i6-16-3",
+            "prediction": 6,
+            "confidence": 0.9485582113265991
+          },
+          {
+            "id": "i6-16-4",
+            "prediction": 6,
+            "confidence": 0.9635733962059021
+          },
+          {
+            "id": "i6-16-5",
+            "prediction": 6,
+            "confidence": 0.9545963406562805
+          },
+          {
+            "id": "i6-16-6",
+            "prediction": 6,
+            "confidence": 0.9612459540367126
+          },
+          {
+            "id": "i6-16-7",
+            "prediction": 6,
+            "confidence": 0.9622494578361511
+          },
+          {
+            "id": "i6-16-8",
+            "prediction": 6,
+            "confidence": 0.970353364944458
+          },
+          {
+            "id": "i6-16-9",
+            "prediction": 6,
+            "confidence": 0.9680795669555664
+          }
+        ]
+      },
+      "test": {
+        "loss": 0.1889314556405658,
+        "accuracy": 0.9523809523809523,
+        "f1": 0.9510204081632653,
+        "report": {
+          "基础查询": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 30.0
+          },
+          "比较排名": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 30.0
+          },
+          "数值计算": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 30.0
+          },
+          "趋势分析": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 30.0
+          },
+          "原文检索": {
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.8,
+            "support": 30.0
+          },
+          "经营分析": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 30.0
+          },
+          "财务概念": {
+            "precision": 0.75,
+            "recall": 1.0,
+            "f1-score": 0.8571428571428571,
+            "support": 30.0
+          },
+          "accuracy": 0.9523809523809523,
+          "macro avg": {
+            "precision": 0.9642857142857143,
+            "recall": 0.9523809523809524,
+            "f1-score": 0.9510204081632653,
+            "support": 210.0
+          },
+          "weighted avg": {
+            "precision": 0.9642857142857143,
+            "recall": 0.9523809523809523,
+            "f1-score": 0.9510204081632654,
+            "support": 210.0
+          }
+        },
+        "matrix": [
+          [
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            30,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            30,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            30,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            20,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            30,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            30
+          ]
+        ],
+        "predictions": [
+          {
+            "id": "i0-17-0",
+            "prediction": 0,
+            "confidence": 0.9912671446800232
+          },
+          {
+            "id": "i0-17-1",
+            "prediction": 0,
+            "confidence": 0.9913841485977173
+          },
+          {
+            "id": "i0-17-2",
+            "prediction": 0,
+            "confidence": 0.9907044768333435
+          },
+          {
+            "id": "i0-17-3",
+            "prediction": 0,
+            "confidence": 0.99134361743927
+          },
+          {
+            "id": "i0-17-4",
+            "prediction": 0,
+            "confidence": 0.991373598575592
+          },
+          {
+            "id": "i0-17-5",
+            "prediction": 0,
+            "confidence": 0.9909707307815552
+          },
+          {
+            "id": "i0-17-6",
+            "prediction": 0,
+            "confidence": 0.9913219809532166
+          },
+          {
+            "id": "i0-17-7",
+            "prediction": 0,
+            "confidence": 0.9908362627029419
+          },
+          {
+            "id": "i0-17-8",
+            "prediction": 0,
+            "confidence": 0.9908393025398254
+          },
+          {
+            "id": "i0-17-9",
+            "prediction": 0,
+            "confidence": 0.9912278652191162
+          },
+          {
+            "id": "i0-18-0",
+            "prediction": 0,
+            "confidence": 0.9817368984222412
+          },
+          {
+            "id": "i0-18-1",
+            "prediction": 0,
+            "confidence": 0.9873126149177551
+          },
+          {
+            "id": "i0-18-2",
+            "prediction": 0,
+            "confidence": 0.9825954437255859
+          },
+          {
+            "id": "i0-18-3",
+            "prediction": 0,
+            "confidence": 0.98567134141922
+          },
+          {
+            "id": "i0-18-4",
+            "prediction": 0,
+            "confidence": 0.9872598648071289
+          },
+          {
+            "id": "i0-18-5",
+            "prediction": 0,
+            "confidence": 0.9812358617782593
+          },
+          {
+            "id": "i0-18-6",
+            "prediction": 0,
+            "confidence": 0.9857131242752075
+          },
+          {
+            "id": "i0-18-7",
+            "prediction": 0,
+            "confidence": 0.9820064902305603
+          },
+          {
+            "id": "i0-18-8",
+            "prediction": 0,
+            "confidence": 0.9777005314826965
+          },
+          {
+            "id": "i0-18-9",
+            "prediction": 0,
+            "confidence": 0.9841033220291138
+          },
+          {
+            "id": "i0-19-0",
+            "prediction": 0,
+            "confidence": 0.8109051585197449
+          },
+          {
+            "id": "i0-19-1",
+            "prediction": 0,
+            "confidence": 0.7033884525299072
+          },
+          {
+            "id": "i0-19-2",
+            "prediction": 0,
+            "confidence": 0.7275311350822449
+          },
+          {
+            "id": "i0-19-3",
+            "prediction": 0,
+            "confidence": 0.8676420450210571
+          },
+          {
+            "id": "i0-19-4",
+            "prediction": 0,
+            "confidence": 0.7803178429603577
+          },
+          {
+            "id": "i0-19-5",
+            "prediction": 0,
+            "confidence": 0.6560091376304626
+          },
+          {
+            "id": "i0-19-6",
+            "prediction": 0,
+            "confidence": 0.7659037113189697
+          },
+          {
+            "id": "i0-19-7",
+            "prediction": 0,
+            "confidence": 0.7082864046096802
+          },
+          {
+            "id": "i0-19-8",
+            "prediction": 0,
+            "confidence": 0.725039541721344
+          },
+          {
+            "id": "i0-19-9",
+            "prediction": 0,
+            "confidence": 0.5571399927139282
+          },
+          {
+            "id": "i1-17-0",
+            "prediction": 1,
+            "confidence": 0.9760165810585022
+          },
+          {
+            "id": "i1-17-1",
+            "prediction": 1,
+            "confidence": 0.9805710911750793
+          },
+          {
+            "id": "i1-17-2",
+            "prediction": 1,
+            "confidence": 0.9720954298973083
+          },
+          {
+            "id": "i1-17-3",
+            "prediction": 1,
+            "confidence": 0.9643247723579407
+          },
+          {
+            "id": "i1-17-4",
+            "prediction": 1,
+            "confidence": 0.9789049029350281
+          },
+          {
+            "id": "i1-17-5",
+            "prediction": 1,
+            "confidence": 0.9604709148406982
+          },
+          {
+            "id": "i1-17-6",
+            "prediction": 1,
+            "confidence": 0.9745307564735413
+          },
+          {
+            "id": "i1-17-7",
+            "prediction": 1,
+            "confidence": 0.9741687178611755
+          },
+          {
+            "id": "i1-17-8",
+            "prediction": 1,
+            "confidence": 0.9748021364212036
+          },
+          {
+            "id": "i1-17-9",
+            "prediction": 1,
+            "confidence": 0.982742428779602
+          },
+          {
+            "id": "i1-18-0",
+            "prediction": 1,
+            "confidence": 0.9460622072219849
+          },
+          {
+            "id": "i1-18-1",
+            "prediction": 1,
+            "confidence": 0.9564608931541443
+          },
+          {
+            "id": "i1-18-2",
+            "prediction": 1,
+            "confidence": 0.9313082098960876
+          },
+          {
+            "id": "i1-18-3",
+            "prediction": 1,
+            "confidence": 0.9420667290687561
+          },
+          {
+            "id": "i1-18-4",
+            "prediction": 1,
+            "confidence": 0.944462776184082
+          },
+          {
+            "id": "i1-18-5",
+            "prediction": 1,
+            "confidence": 0.9581911563873291
+          },
+          {
+            "id": "i1-18-6",
+            "prediction": 1,
+            "confidence": 0.952023983001709
+          },
+          {
+            "id": "i1-18-7",
+            "prediction": 1,
+            "confidence": 0.9430109858512878
+          },
+          {
+            "id": "i1-18-8",
+            "prediction": 1,
+            "confidence": 0.9544592499732971
+          },
+          {
+            "id": "i1-18-9",
+            "prediction": 1,
+            "confidence": 0.9392754435539246
+          },
+          {
+            "id": "i1-19-0",
+            "prediction": 1,
+            "confidence": 0.9879701137542725
+          },
+          {
+            "id": "i1-19-1",
+            "prediction": 1,
+            "confidence": 0.9870137572288513
+          },
+          {
+            "id": "i1-19-2",
+            "prediction": 1,
+            "confidence": 0.9891995191574097
+          },
+          {
+            "id": "i1-19-3",
+            "prediction": 1,
+            "confidence": 0.9890028238296509
+          },
+          {
+            "id": "i1-19-4",
+            "prediction": 1,
+            "confidence": 0.9882814288139343
+          },
+          {
+            "id": "i1-19-5",
+            "prediction": 1,
+            "confidence": 0.9882071614265442
+          },
+          {
+            "id": "i1-19-6",
+            "prediction": 1,
+            "confidence": 0.9872199296951294
+          },
+          {
+            "id": "i1-19-7",
+            "prediction": 1,
+            "confidence": 0.9870380163192749
+          },
+          {
+            "id": "i1-19-8",
+            "prediction": 1,
+            "confidence": 0.987978458404541
+          },
+          {
+            "id": "i1-19-9",
+            "prediction": 1,
+            "confidence": 0.9866695404052734
+          },
+          {
+            "id": "i2-17-0",
+            "prediction": 2,
+            "confidence": 0.9653792381286621
+          },
+          {
+            "id": "i2-17-1",
+            "prediction": 2,
+            "confidence": 0.9805389642715454
+          },
+          {
+            "id": "i2-17-2",
+            "prediction": 2,
+            "confidence": 0.9767617583274841
+          },
+          {
+            "id": "i2-17-3",
+            "prediction": 2,
+            "confidence": 0.9800840616226196
+          },
+          {
+            "id": "i2-17-4",
+            "prediction": 2,
+            "confidence": 0.9804372191429138
+          },
+          {
+            "id": "i2-17-5",
+            "prediction": 2,
+            "confidence": 0.9735221862792969
+          },
+          {
+            "id": "i2-17-6",
+            "prediction": 2,
+            "confidence": 0.954934298992157
+          },
+          {
+            "id": "i2-17-7",
+            "prediction": 2,
+            "confidence": 0.9798839092254639
+          },
+          {
+            "id": "i2-17-8",
+            "prediction": 2,
+            "confidence": 0.9825440049171448
+          },
+          {
+            "id": "i2-17-9",
+            "prediction": 2,
+            "confidence": 0.9795191884040833
+          },
+          {
+            "id": "i2-18-0",
+            "prediction": 2,
+            "confidence": 0.9744377136230469
+          },
+          {
+            "id": "i2-18-1",
+            "prediction": 2,
+            "confidence": 0.9749664068222046
+          },
+          {
+            "id": "i2-18-2",
+            "prediction": 2,
+            "confidence": 0.9623115062713623
+          },
+          {
+            "id": "i2-18-3",
+            "prediction": 2,
+            "confidence": 0.9725693464279175
+          },
+          {
+            "id": "i2-18-4",
+            "prediction": 2,
+            "confidence": 0.9711484313011169
+          },
+          {
+            "id": "i2-18-5",
+            "prediction": 2,
+            "confidence": 0.9615868926048279
+          },
+          {
+            "id": "i2-18-6",
+            "prediction": 2,
+            "confidence": 0.973704993724823
+          },
+          {
+            "id": "i2-18-7",
+            "prediction": 2,
+            "confidence": 0.9726209044456482
+          },
+          {
+            "id": "i2-18-8",
+            "prediction": 2,
+            "confidence": 0.9711385369300842
+          },
+          {
+            "id": "i2-18-9",
+            "prediction": 2,
+            "confidence": 0.971814751625061
+          },
+          {
+            "id": "i2-19-0",
+            "prediction": 2,
+            "confidence": 0.9864675402641296
+          },
+          {
+            "id": "i2-19-1",
+            "prediction": 2,
+            "confidence": 0.985595703125
+          },
+          {
+            "id": "i2-19-2",
+            "prediction": 2,
+            "confidence": 0.9872281551361084
+          },
+          {
+            "id": "i2-19-3",
+            "prediction": 2,
+            "confidence": 0.986075222492218
+          },
+          {
+            "id": "i2-19-4",
+            "prediction": 2,
+            "confidence": 0.9863135814666748
+          },
+          {
+            "id": "i2-19-5",
+            "prediction": 2,
+            "confidence": 0.9819614291191101
+          },
+          {
+            "id": "i2-19-6",
+            "prediction": 2,
+            "confidence": 0.9858399629592896
+          },
+          {
+            "id": "i2-19-7",
+            "prediction": 2,
+            "confidence": 0.9846307635307312
+          },
+          {
+            "id": "i2-19-8",
+            "prediction": 2,
+            "confidence": 0.9871446490287781
+          },
+          {
+            "id": "i2-19-9",
+            "prediction": 2,
+            "confidence": 0.9864028096199036
+          },
+          {
+            "id": "i3-17-0",
+            "prediction": 3,
+            "confidence": 0.9366288185119629
+          },
+          {
+            "id": "i3-17-1",
+            "prediction": 3,
+            "confidence": 0.9268196225166321
+          },
+          {
+            "id": "i3-17-2",
+            "prediction": 3,
+            "confidence": 0.9553203582763672
+          },
+          {
+            "id": "i3-17-3",
+            "prediction": 3,
+            "confidence": 0.9517372250556946
+          },
+          {
+            "id": "i3-17-4",
+            "prediction": 3,
+            "confidence": 0.9439635872840881
+          },
+          {
+            "id": "i3-17-5",
+            "prediction": 3,
+            "confidence": 0.9515591859817505
+          },
+          {
+            "id": "i3-17-6",
+            "prediction": 3,
+            "confidence": 0.9676607251167297
+          },
+          {
+            "id": "i3-17-7",
+            "prediction": 3,
+            "confidence": 0.9619284868240356
+          },
+          {
+            "id": "i3-17-8",
+            "prediction": 3,
+            "confidence": 0.9605196118354797
+          },
+          {
+            "id": "i3-17-9",
+            "prediction": 3,
+            "confidence": 0.9626043438911438
+          },
+          {
+            "id": "i3-18-0",
+            "prediction": 3,
+            "confidence": 0.9740327000617981
+          },
+          {
+            "id": "i3-18-1",
+            "prediction": 3,
+            "confidence": 0.9567298293113708
+          },
+          {
+            "id": "i3-18-2",
+            "prediction": 3,
+            "confidence": 0.8502671122550964
+          },
+          {
+            "id": "i3-18-3",
+            "prediction": 3,
+            "confidence": 0.9508457183837891
+          },
+          {
+            "id": "i3-18-4",
+            "prediction": 3,
+            "confidence": 0.9263495206832886
+          },
+          {
+            "id": "i3-18-5",
+            "prediction": 3,
+            "confidence": 0.838442862033844
+          },
+          {
+            "id": "i3-18-6",
+            "prediction": 3,
+            "confidence": 0.8867747187614441
+          },
+          {
+            "id": "i3-18-7",
+            "prediction": 3,
+            "confidence": 0.9011474847793579
+          },
+          {
+            "id": "i3-18-8",
+            "prediction": 3,
+            "confidence": 0.9012264609336853
+          },
+          {
+            "id": "i3-18-9",
+            "prediction": 3,
+            "confidence": 0.9456520676612854
+          },
+          {
+            "id": "i3-19-0",
+            "prediction": 3,
+            "confidence": 0.9895017743110657
+          },
+          {
+            "id": "i3-19-1",
+            "prediction": 3,
+            "confidence": 0.987840473651886
+          },
+          {
+            "id": "i3-19-2",
+            "prediction": 3,
+            "confidence": 0.9895703792572021
+          },
+          {
+            "id": "i3-19-3",
+            "prediction": 3,
+            "confidence": 0.9879856705665588
+          },
+          {
+            "id": "i3-19-4",
+            "prediction": 3,
+            "confidence": 0.9877052307128906
+          },
+          {
+            "id": "i3-19-5",
+            "prediction": 3,
+            "confidence": 0.9896536469459534
+          },
+          {
+            "id": "i3-19-6",
+            "prediction": 3,
+            "confidence": 0.9895724654197693
+          },
+          {
+            "id": "i3-19-7",
+            "prediction": 3,
+            "confidence": 0.9895257949829102
+          },
+          {
+            "id": "i3-19-8",
+            "prediction": 3,
+            "confidence": 0.9876854419708252
+          },
+          {
+            "id": "i3-19-9",
+            "prediction": 3,
+            "confidence": 0.9891594052314758
+          },
+          {
+            "id": "i4-17-0",
+            "prediction": 4,
+            "confidence": 0.9881396293640137
+          },
+          {
+            "id": "i4-17-1",
+            "prediction": 4,
+            "confidence": 0.9881640672683716
+          },
+          {
+            "id": "i4-17-2",
+            "prediction": 4,
+            "confidence": 0.9881600141525269
+          },
+          {
+            "id": "i4-17-3",
+            "prediction": 4,
+            "confidence": 0.9884908199310303
+          },
+          {
+            "id": "i4-17-4",
+            "prediction": 4,
+            "confidence": 0.9894004464149475
+          },
+          {
+            "id": "i4-17-5",
+            "prediction": 4,
+            "confidence": 0.9884632229804993
+          },
+          {
+            "id": "i4-17-6",
+            "prediction": 4,
+            "confidence": 0.989321231842041
+          },
+          {
+            "id": "i4-17-7",
+            "prediction": 4,
+            "confidence": 0.9888373613357544
+          },
+          {
+            "id": "i4-17-8",
+            "prediction": 4,
+            "confidence": 0.9890182018280029
+          },
+          {
+            "id": "i4-17-9",
+            "prediction": 4,
+            "confidence": 0.9889851808547974
+          },
+          {
+            "id": "i4-18-0",
+            "prediction": 4,
+            "confidence": 0.9897998571395874
+          },
+          {
+            "id": "i4-18-1",
+            "prediction": 4,
+            "confidence": 0.9890404343605042
+          },
+          {
+            "id": "i4-18-2",
+            "prediction": 4,
+            "confidence": 0.9890812635421753
+          },
+          {
+            "id": "i4-18-3",
+            "prediction": 4,
+            "confidence": 0.9878536462783813
+          },
+          {
+            "id": "i4-18-4",
+            "prediction": 4,
+            "confidence": 0.9902207851409912
+          },
+          {
+            "id": "i4-18-5",
+            "prediction": 4,
+            "confidence": 0.9875500798225403
+          },
+          {
+            "id": "i4-18-6",
+            "prediction": 4,
+            "confidence": 0.9894327521324158
+          },
+          {
+            "id": "i4-18-7",
+            "prediction": 4,
+            "confidence": 0.9896981120109558
+          },
+          {
+            "id": "i4-18-8",
+            "prediction": 4,
+            "confidence": 0.9898539185523987
+          },
+          {
+            "id": "i4-18-9",
+            "prediction": 4,
+            "confidence": 0.9886565208435059
+          },
+          {
+            "id": "i4-19-0",
+            "prediction": 6,
+            "confidence": 0.8856673240661621
+          },
+          {
+            "id": "i4-19-1",
+            "prediction": 6,
+            "confidence": 0.9320590496063232
+          },
+          {
+            "id": "i4-19-2",
+            "prediction": 6,
+            "confidence": 0.9254687428474426
+          },
+          {
+            "id": "i4-19-3",
+            "prediction": 6,
+            "confidence": 0.8942359089851379
+          },
+          {
+            "id": "i4-19-4",
+            "prediction": 6,
+            "confidence": 0.9413841962814331
+          },
+          {
+            "id": "i4-19-5",
+            "prediction": 6,
+            "confidence": 0.9227092266082764
+          },
+          {
+            "id": "i4-19-6",
+            "prediction": 6,
+            "confidence": 0.8977033495903015
+          },
+          {
+            "id": "i4-19-7",
+            "prediction": 6,
+            "confidence": 0.9008277654647827
+          },
+          {
+            "id": "i4-19-8",
+            "prediction": 6,
+            "confidence": 0.9303736686706543
+          },
+          {
+            "id": "i4-19-9",
+            "prediction": 6,
+            "confidence": 0.853844165802002
+          },
+          {
+            "id": "i5-17-0",
+            "prediction": 5,
+            "confidence": 0.9926753640174866
+          },
+          {
+            "id": "i5-17-1",
+            "prediction": 5,
+            "confidence": 0.9922537207603455
+          },
+          {
+            "id": "i5-17-2",
+            "prediction": 5,
+            "confidence": 0.9926193356513977
+          },
+          {
+            "id": "i5-17-3",
+            "prediction": 5,
+            "confidence": 0.9927244782447815
+          },
+          {
+            "id": "i5-17-4",
+            "prediction": 5,
+            "confidence": 0.9928783774375916
+          },
+          {
+            "id": "i5-17-5",
+            "prediction": 5,
+            "confidence": 0.9926907420158386
+          },
+          {
+            "id": "i5-17-6",
+            "prediction": 5,
+            "confidence": 0.9927440881729126
+          },
+          {
+            "id": "i5-17-7",
+            "prediction": 5,
+            "confidence": 0.9927189350128174
+          },
+          {
+            "id": "i5-17-8",
+            "prediction": 5,
+            "confidence": 0.9925732612609863
+          },
+          {
+            "id": "i5-17-9",
+            "prediction": 5,
+            "confidence": 0.9926223754882812
+          },
+          {
+            "id": "i5-18-0",
+            "prediction": 5,
+            "confidence": 0.9800692796707153
+          },
+          {
+            "id": "i5-18-1",
+            "prediction": 5,
+            "confidence": 0.9852356910705566
+          },
+          {
+            "id": "i5-18-2",
+            "prediction": 5,
+            "confidence": 0.9830716252326965
+          },
+          {
+            "id": "i5-18-3",
+            "prediction": 5,
+            "confidence": 0.9822986125946045
+          },
+          {
+            "id": "i5-18-4",
+            "prediction": 5,
+            "confidence": 0.9714801907539368
+          },
+          {
+            "id": "i5-18-5",
+            "prediction": 5,
+            "confidence": 0.9855395555496216
+          },
+          {
+            "id": "i5-18-6",
+            "prediction": 5,
+            "confidence": 0.9865100979804993
+          },
+          {
+            "id": "i5-18-7",
+            "prediction": 5,
+            "confidence": 0.9867895245552063
+          },
+          {
+            "id": "i5-18-8",
+            "prediction": 5,
+            "confidence": 0.9869158267974854
+          },
+          {
+            "id": "i5-18-9",
+            "prediction": 5,
+            "confidence": 0.9829999208450317
+          },
+          {
+            "id": "i5-19-0",
+            "prediction": 5,
+            "confidence": 0.9405848383903503
+          },
+          {
+            "id": "i5-19-1",
+            "prediction": 5,
+            "confidence": 0.9815861582756042
+          },
+          {
+            "id": "i5-19-2",
+            "prediction": 5,
+            "confidence": 0.9856842756271362
+          },
+          {
+            "id": "i5-19-3",
+            "prediction": 5,
+            "confidence": 0.950717568397522
+          },
+          {
+            "id": "i5-19-4",
+            "prediction": 5,
+            "confidence": 0.9803935289382935
+          },
+          {
+            "id": "i5-19-5",
+            "prediction": 5,
+            "confidence": 0.9838108420372009
+          },
+          {
+            "id": "i5-19-6",
+            "prediction": 5,
+            "confidence": 0.9870500564575195
+          },
+          {
+            "id": "i5-19-7",
+            "prediction": 5,
+            "confidence": 0.9885830879211426
+          },
+          {
+            "id": "i5-19-8",
+            "prediction": 5,
+            "confidence": 0.9760231971740723
+          },
+          {
+            "id": "i5-19-9",
+            "prediction": 5,
+            "confidence": 0.9826714396476746
+          },
+          {
+            "id": "i6-17-0",
+            "prediction": 6,
+            "confidence": 0.9796149134635925
+          },
+          {
+            "id": "i6-17-1",
+            "prediction": 6,
+            "confidence": 0.9767253994941711
+          },
+          {
+            "id": "i6-17-2",
+            "prediction": 6,
+            "confidence": 0.9779608845710754
+          },
+          {
+            "id": "i6-17-3",
+            "prediction": 6,
+            "confidence": 0.9777567386627197
+          },
+          {
+            "id": "i6-17-4",
+            "prediction": 6,
+            "confidence": 0.977016031742096
+          },
+          {
+            "id": "i6-17-5",
+            "prediction": 6,
+            "confidence": 0.9765119552612305
+          },
+          {
+            "id": "i6-17-6",
+            "prediction": 6,
+            "confidence": 0.9781386256217957
+          },
+          {
+            "id": "i6-17-7",
+            "prediction": 6,
+            "confidence": 0.9795154929161072
+          },
+          {
+            "id": "i6-17-8",
+            "prediction": 6,
+            "confidence": 0.9784854650497437
+          },
+          {
+            "id": "i6-17-9",
+            "prediction": 6,
+            "confidence": 0.9787275195121765
+          },
+          {
+            "id": "i6-18-0",
+            "prediction": 6,
+            "confidence": 0.9748250246047974
+          },
+          {
+            "id": "i6-18-1",
+            "prediction": 6,
+            "confidence": 0.9762299060821533
+          },
+          {
+            "id": "i6-18-2",
+            "prediction": 6,
+            "confidence": 0.9729665517807007
+          },
+          {
+            "id": "i6-18-3",
+            "prediction": 6,
+            "confidence": 0.9723105430603027
+          },
+          {
+            "id": "i6-18-4",
+            "prediction": 6,
+            "confidence": 0.9724485874176025
+          },
+          {
+            "id": "i6-18-5",
+            "prediction": 6,
+            "confidence": 0.9769361615180969
+          },
+          {
+            "id": "i6-18-6",
+            "prediction": 6,
+            "confidence": 0.9758327007293701
+          },
+          {
+            "id": "i6-18-7",
+            "prediction": 6,
+            "confidence": 0.9772575497627258
+          },
+          {
+            "id": "i6-18-8",
+            "prediction": 6,
+            "confidence": 0.9773387312889099
+          },
+          {
+            "id": "i6-18-9",
+            "prediction": 6,
+            "confidence": 0.972952663898468
+          },
+          {
+            "id": "i6-19-0",
+            "prediction": 6,
+            "confidence": 0.9803948402404785
+          },
+          {
+            "id": "i6-19-1",
+            "prediction": 6,
+            "confidence": 0.9796722531318665
+          },
+          {
+            "id": "i6-19-2",
+            "prediction": 6,
+            "confidence": 0.9814119935035706
+          },
+          {
+            "id": "i6-19-3",
+            "prediction": 6,
+            "confidence": 0.9790399074554443
+          },
+          {
+            "id": "i6-19-4",
+            "prediction": 6,
+            "confidence": 0.9811692833900452
+          },
+          {
+            "id": "i6-19-5",
+            "prediction": 6,
+            "confidence": 0.9808945059776306
+          },
+          {
+            "id": "i6-19-6",
+            "prediction": 6,
+            "confidence": 0.9819971919059753
+          },
+          {
+            "id": "i6-19-7",
+            "prediction": 6,
+            "confidence": 0.9816269278526306
+          },
+          {
+            "id": "i6-19-8",
+            "prediction": 6,
+            "confidence": 0.9802937507629395
+          },
+          {
+            "id": "i6-19-9",
+            "prediction": 6,
+            "confidence": 0.9823725819587708
+          }
+        ]
+      },
+      "seconds": 28.945427417755127
+    },
+    {
+      "seed": 2026,
+      "params": {
+        "optimizer": "AdamW",
+        "lr": 2e-05,
+        "max_length": 128,
+        "batch_size": 8,
+        "accumulation": 2,
+        "epochs": 5,
+        "patience": 2,
+        "device": "cuda",
+        "torch": "2.7.1+cu128",
+        "data": "29373f0c15e1e78ea17691f1b7890fe984fdb7a0042029a048821ebd9668d314",
+        "reviewed": 0
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 1.2277742346938776,
+          "validation_loss": 0.4943454333714076,
+          "f1": 0.9206864564007421,
+          "accuracy": 0.9238095238095239
+        },
+        {
+          "epoch": 2,
+          "loss": 0.07871943882533482,
+          "validation_loss": 0.07533043816330887,
+          "f1": 0.976023976023976,
+          "accuracy": 0.9761904761904762
+        },
+        {
+          "epoch": 3,
+          "loss": 0.0069279573401626274,
+          "validation_loss": 0.08742350280905763,
+          "f1": 0.9662067023373698,
+          "accuracy": 0.9666666666666667
+        },
+        {
+          "epoch": 4,
+          "loss": 0.0037802715690768494,
+          "validation_loss": 0.09253273589004363,
+          "f1": 0.9662067023373698,
+          "accuracy": 0.9666666666666667
+        }
+      ],
+      "started": 1797260039.3962195,
+      "validation": {
+        "loss": 0.07533043816330887,
+        "accuracy": 0.9761904761904762,
+        "f1": 0.976023976023976,
+        "report": {
+          "基础查询": {
+            "precision": 0.8571428571428571,
+            "recall": 1.0,
+            "f1-score": 0.9230769230769231,
+            "support": 30.0
+          },
+          "比较排名": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 30.0
+          },
+          "数值计算": {
+            "precision": 1.0,
+            "recall": 0.8333333333333334,
+            "f1-score": 0.9090909090909091,
+            "support": 30.0
+          },
+          "趋势分析": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 30.0
+          },
+          "原文检索": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 30.0
+          },
+          "经营分析": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 30.0
+          },
+          "财务概念": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 30.0
+          },
+          "accuracy": 0.9761904761904762,
+          "macro avg": {
+            "precision": 0.979591836734694,
+            "recall": 0.9761904761904763,
+            "f1-score": 0.976023976023976,
+            "support": 210.0
+          },
+          "weighted avg": {
+            "precision": 0.979591836734694,
+            "recall": 0.9761904761904762,
+            "f1-score": 0.976023976023976,
+            "support": 210.0
+          }
+        },
+        "matrix": [
+          [
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            30,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            30,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            30,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            30,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            30
+          ]
+        ],
+        "predictions": [
+          {
+            "id": "i0-14-0",
+            "prediction": 0,
+            "confidence": 0.9773653149604797
+          },
+          {
+            "id": "i0-14-1",
+            "prediction": 0,
+            "confidence": 0.9778395891189575
+          },
+          {
+            "id": "i0-14-2",
+            "prediction": 0,
+            "confidence": 0.9755131006240845
+          },
+          {
+            "id": "i0-14-3",
+            "prediction": 0,
+            "confidence": 0.9842999577522278
+          },
+          {
+            "id": "i0-14-4",
+            "prediction": 0,
+            "confidence": 0.9427525997161865
+          },
+          {
+            "id": "i0-14-5",
+            "prediction": 0,
+            "confidence": 0.9865942001342773
+          },
+          {
+            "id": "i0-14-6",
+            "prediction": 0,
+            "confidence": 0.9727590680122375
+          },
+          {
+            "id": "i0-14-7",
+            "prediction": 0,
+            "confidence": 0.9698532819747925
+          },
+          {
+            "id": "i0-14-8",
+            "prediction": 0,
+            "confidence": 0.9790208339691162
+          },
+          {
+            "id": "i0-14-9",
+            "prediction": 0,
+            "confidence": 0.9762427806854248
+          },
+          {
+            "id": "i0-15-0",
+            "prediction": 0,
+            "confidence": 0.9817913770675659
+          },
+          {
+            "id": "i0-15-1",
+            "prediction": 0,
+            "confidence": 0.9648336172103882
+          },
+          {
+            "id": "i0-15-2",
+            "prediction": 0,
+            "confidence": 0.5866982340812683
+          },
+          {
+            "id": "i0-15-3",
+            "prediction": 0,
+            "confidence": 0.7896976470947266
+          },
+          {
+            "id": "i0-15-4",
+            "prediction": 0,
+            "confidence": 0.8554478287696838
+          },
+          {
+            "id": "i0-15-5",
+            "prediction": 0,
+            "confidence": 0.901140034198761
+          },
+          {
+            "id": "i0-15-6",
+            "prediction": 0,
+            "confidence": 0.9425147175788879
+          },
+          {
+            "id": "i0-15-7",
+            "prediction": 0,
+            "confidence": 0.8615050911903381
+          },
+          {
+            "id": "i0-15-8",
+            "prediction": 0,
+            "confidence": 0.945536196231842
+          },
+          {
+            "id": "i0-15-9",
+            "prediction": 0,
+            "confidence": 0.9307469129562378
+          },
+          {
+            "id": "i0-16-0",
+            "prediction": 0,
+            "confidence": 0.9929967522621155
+          },
+          {
+            "id": "i0-16-1",
+            "prediction": 0,
+            "confidence": 0.9898952841758728
+          },
+          {
+            "id": "i0-16-2",
+            "prediction": 0,
+            "confidence": 0.9867945313453674
+          },
+          {
+            "id": "i0-16-3",
+            "prediction": 0,
+            "confidence": 0.9791315793991089
+          },
+          {
+            "id": "i0-16-4",
+            "prediction": 0,
+            "confidence": 0.9850621223449707
+          },
+          {
+            "id": "i0-16-5",
+            "prediction": 0,
+            "confidence": 0.9910880327224731
+          },
+          {
+            "id": "i0-16-6",
+            "prediction": 0,
+            "confidence": 0.9853691458702087
+          },
+          {
+            "id": "i0-16-7",
+            "prediction": 0,
+            "confidence": 0.9846818447113037
+          },
+          {
+            "id": "i0-16-8",
+            "prediction": 0,
+            "confidence": 0.9892298579216003
+          },
+          {
+            "id": "i0-16-9",
+            "prediction": 0,
+            "confidence": 0.9663426280021667
+          },
+          {
+            "id": "i1-14-0",
+            "prediction": 1,
+            "confidence": 0.9901509284973145
+          },
+          {
+            "id": "i1-14-1",
+            "prediction": 1,
+            "confidence": 0.9906354546546936
+          },
+          {
+            "id": "i1-14-2",
+            "prediction": 1,
+            "confidence": 0.9906219840049744
+          },
+          {
+            "id": "i1-14-3",
+            "prediction": 1,
+            "confidence": 0.9900904893875122
+          },
+          {
+            "id": "i1-14-4",
+            "prediction": 1,
+            "confidence": 0.9906666874885559
+          },
+          {
+            "id": "i1-14-5",
+            "prediction": 1,
+            "confidence": 0.9899433851242065
+          },
+          {
+            "id": "i1-14-6",
+            "prediction": 1,
+            "confidence": 0.9904208183288574
+          },
+          {
+            "id": "i1-14-7",
+            "prediction": 1,
+            "confidence": 0.9908525347709656
+          },
+          {
+            "id": "i1-14-8",
+            "prediction": 1,
+            "confidence": 0.990575909614563
+          },
+          {
+            "id": "i1-14-9",
+            "prediction": 1,
+            "confidence": 0.9907873272895813
+          },
+          {
+            "id": "i1-15-0",
+            "prediction": 1,
+            "confidence": 0.9895969033241272
+          },
+          {
+            "id": "i1-15-1",
+            "prediction": 1,
+            "confidence": 0.9889898300170898
+          },
+          {
+            "id": "i1-15-2",
+            "prediction": 1,
+            "confidence": 0.9897060394287109
+          },
+          {
+            "id": "i1-15-3",
+            "prediction": 1,
+            "confidence": 0.9893653392791748
+          },
+          {
+            "id": "i1-15-4",
+            "prediction": 1,
+            "confidence": 0.989244818687439
+          },
+          {
+            "id": "i1-15-5",
+            "prediction": 1,
+            "confidence": 0.9897451996803284
+          },
+          {
+            "id": "i1-15-6",
+            "prediction": 1,
+            "confidence": 0.987987220287323
+          },
+          {
+            "id": "i1-15-7",
+            "prediction": 1,
+            "confidence": 0.9892128705978394
+          },
+          {
+            "id": "i1-15-8",
+            "prediction": 1,
+            "confidence": 0.9897712469100952
+          },
+          {
+            "id": "i1-15-9",
+            "prediction": 1,
+            "confidence": 0.989935576915741
+          },
+          {
+            "id": "i1-16-0",
+            "prediction": 1,
+            "confidence": 0.8586650490760803
+          },
+          {
+            "id": "i1-16-1",
+            "prediction": 1,
+            "confidence": 0.9430289268493652
+          },
+          {
+            "id": "i1-16-2",
+            "prediction": 1,
+            "confidence": 0.9009490609169006
+          },
+          {
+            "id": "i1-16-3",
+            "prediction": 1,
+            "confidence": 0.9043490290641785
+          },
+          {
+            "id": "i1-16-4",
+            "prediction": 1,
+            "confidence": 0.8939381241798401
+          },
+          {
+            "id": "i1-16-5",
+            "prediction": 1,
+            "confidence": 0.9241717457771301
+          },
+          {
+            "id": "i1-16-6",
+            "prediction": 1,
+            "confidence": 0.8979056477546692
+          },
+          {
+            "id": "i1-16-7",
+            "prediction": 1,
+            "confidence": 0.8991294503211975
+          },
+          {
+            "id": "i1-16-8",
+            "prediction": 1,
+            "confidence": 0.8881018757820129
+          },
+          {
+            "id": "i1-16-9",
+            "prediction": 1,
+            "confidence": 0.9061548709869385
+          },
+          {
+            "id": "i2-14-0",
+            "prediction": 2,
+            "confidence": 0.9873732924461365
+          },
+          {
+            "id": "i2-14-1",
+            "prediction": 2,
+            "confidence": 0.9851537942886353
+          },
+          {
+            "id": "i2-14-2",
+            "prediction": 2,
+            "confidence": 0.985950767993927
+          },
+          {
+            "id": "i2-14-3",
+            "prediction": 2,
+            "confidence": 0.9860643148422241
+          },
+          {
+            "id": "i2-14-4",
+            "prediction": 2,
+            "confidence": 0.9833354949951172
+          },
+          {
+            "id": "i2-14-5",
+            "prediction": 2,
+            "confidence": 0.9857498407363892
+          },
+          {
+            "id": "i2-14-6",
+            "prediction": 2,
+            "confidence": 0.9862161874771118
+          },
+          {
+            "id": "i2-14-7",
+            "prediction": 2,
+            "confidence": 0.9878381490707397
+          },
+          {
+            "id": "i2-14-8",
+            "prediction": 2,
+            "confidence": 0.9853498935699463
+          },
+          {
+            "id": "i2-14-9",
+            "prediction": 2,
+            "confidence": 0.9847612380981445
+          },
+          {
+            "id": "i2-15-0",
+            "prediction": 0,
+            "confidence": 0.8280447721481323
+          },
+          {
+            "id": "i2-15-1",
+            "prediction": 0,
+            "confidence": 0.7979902029037476
+          },
+          {
+            "id": "i2-15-2",
+            "prediction": 2,
+            "confidence": 0.584850549697876
+          },
+          {
+            "id": "i2-15-3",
+            "prediction": 2,
+            "confidence": 0.9360806345939636
+          },
+          {
+            "id": "i2-15-4",
+            "prediction": 2,
+            "confidence": 0.8811987638473511
+          },
+          {
+            "id": "i2-15-5",
+            "prediction": 0,
+            "confidence": 0.7176827192306519
+          },
+          {
+            "id": "i2-15-6",
+            "prediction": 0,
+            "confidence": 0.820741593837738
+          },
+          {
+            "id": "i2-15-7",
+            "prediction": 2,
+            "confidence": 0.8648893237113953
+          },
+          {
+            "id": "i2-15-8",
+            "prediction": 0,
+            "confidence": 0.8133838176727295
+          },
+          {
+            "id": "i2-15-9",
+            "prediction": 2,
+            "confidence": 0.5950876474380493
+          },
+          {
+            "id": "i2-16-0",
+            "prediction": 2,
+            "confidence": 0.9430662393569946
+          },
+          {
+            "id": "i2-16-1",
+            "prediction": 2,
+            "confidence": 0.9146389365196228
+          },
+          {
+            "id": "i2-16-2",
+            "prediction": 2,
+            "confidence": 0.8984266519546509
+          },
+          {
+            "id": "i2-16-3",
+            "prediction": 2,
+            "confidence": 0.9553983807563782
+          },
+          {
+            "id": "i2-16-4",
+            "prediction": 2,
+            "confidence": 0.8975457549095154
+          },
+          {
+            "id": "i2-16-5",
+            "prediction": 2,
+            "confidence": 0.9633620381355286
+          },
+          {
+            "id": "i2-16-6",
+            "prediction": 2,
+            "confidence": 0.9686300158500671
+          },
+          {
+            "id": "i2-16-7",
+            "prediction": 2,
+            "confidence": 0.9336186051368713
+          },
+          {
+            "id": "i2-16-8",
+            "prediction": 2,
+            "confidence": 0.9308537244796753
+          },
+          {
+            "id": "i2-16-9",
+            "prediction": 2,
+            "confidence": 0.9697757959365845
+          },
+          {
+            "id": "i3-14-0",
+            "prediction": 3,
+            "confidence": 0.9873567819595337
+          },
+          {
+            "id": "i3-14-1",
+            "prediction": 3,
+            "confidence": 0.9893572926521301
+          },
+          {
+            "id": "i3-14-2",
+            "prediction": 3,
+            "confidence": 0.9877598881721497
+          },
+          {
+            "id": "i3-14-3",
+            "prediction": 3,
+            "confidence": 0.989346981048584
+          },
+          {
+            "id": "i3-14-4",
+            "prediction": 3,
+            "confidence": 0.9886177182197571
+          },
+          {
+            "id": "i3-14-5",
+            "prediction": 3,
+            "confidence": 0.9884617328643799
+          },
+          {
+            "id": "i3-14-6",
+            "prediction": 3,
+            "confidence": 0.9886643290519714
+          },
+          {
+            "id": "i3-14-7",
+            "prediction": 3,
+            "confidence": 0.982254683971405
+          },
+          {
+            "id": "i3-14-8",
+            "prediction": 3,
+            "confidence": 0.9881041646003723
+          },
+          {
+            "id": "i3-14-9",
+            "prediction": 3,
+            "confidence": 0.988740861415863
+          },
+          {
+            "id": "i3-15-0",
+            "prediction": 3,
+            "confidence": 0.9783155918121338
+          },
+          {
+            "id": "i3-15-1",
+            "prediction": 3,
+            "confidence": 0.9823577404022217
+          },
+          {
+            "id": "i3-15-2",
+            "prediction": 3,
+            "confidence": 0.987204372882843
+          },
+          {
+            "id": "i3-15-3",
+            "prediction": 3,
+            "confidence": 0.9849770069122314
+          },
+          {
+            "id": "i3-15-4",
+            "prediction": 3,
+            "confidence": 0.9853633642196655
+          },
+          {
+            "id": "i3-15-5",
+            "prediction": 3,
+            "confidence": 0.9836005568504333
+          },
+          {
+            "id": "i3-15-6",
+            "prediction": 3,
+            "confidence": 0.986386775970459
+          },
+          {
+            "id": "i3-15-7",
+            "prediction": 3,
+            "confidence": 0.9812353849411011
+          },
+          {
+            "id": "i3-15-8",
+            "prediction": 3,
+            "confidence": 0.9879181981086731
+          },
+          {
+            "id": "i3-15-9",
+            "prediction": 3,
+            "confidence": 0.9853408932685852
+          },
+          {
+            "id": "i3-16-0",
+            "prediction": 3,
+            "confidence": 0.8738746643066406
+          },
+          {
+            "id": "i3-16-1",
+            "prediction": 3,
+            "confidence": 0.9716846346855164
+          },
+          {
+            "id": "i3-16-2",
+            "prediction": 3,
+            "confidence": 0.9683414101600647
+          },
+          {
+            "id": "i3-16-3",
+            "prediction": 3,
+            "confidence": 0.9683012962341309
+          },
+          {
+            "id": "i3-16-4",
+            "prediction": 3,
+            "confidence": 0.9747581481933594
+          },
+          {
+            "id": "i3-16-5",
+            "prediction": 3,
+            "confidence": 0.9201347231864929
+          },
+          {
+            "id": "i3-16-6",
+            "prediction": 3,
+            "confidence": 0.9613409042358398
+          },
+          {
+            "id": "i3-16-7",
+            "prediction": 3,
+            "confidence": 0.9765571355819702
+          },
+          {
+            "id": "i3-16-8",
+            "prediction": 3,
+            "confidence": 0.9734011888504028
+          },
+          {
+            "id": "i3-16-9",
+            "prediction": 3,
+            "confidence": 0.9673328399658203
+          },
+          {
+            "id": "i4-14-0",
+            "prediction": 4,
+            "confidence": 0.9928037524223328
+          },
+          {
+            "id": "i4-14-1",
+            "prediction": 4,
+            "confidence": 0.9928634762763977
+          },
+          {
+            "id": "i4-14-2",
+            "prediction": 4,
+            "confidence": 0.9929383397102356
+          },
+          {
+            "id": "i4-14-3",
+            "prediction": 4,
+            "confidence": 0.9927579164505005
+          },
+          {
+            "id": "i4-14-4",
+            "prediction": 4,
+            "confidence": 0.9926695823669434
+          },
+          {
+            "id": "i4-14-5",
+            "prediction": 4,
+            "confidence": 0.9927853345870972
+          },
+          {
+            "id": "i4-14-6",
+            "prediction": 4,
+            "confidence": 0.9929307699203491
+          },
+          {
+            "id": "i4-14-7",
+            "prediction": 4,
+            "confidence": 0.9929337501525879
+          },
+          {
+            "id": "i4-14-8",
+            "prediction": 4,
+            "confidence": 0.9927369952201843
+          },
+          {
+            "id": "i4-14-9",
+            "prediction": 4,
+            "confidence": 0.9927534461021423
+          },
+          {
+            "id": "i4-15-0",
+            "prediction": 4,
+            "confidence": 0.991114616394043
+          },
+          {
+            "id": "i4-15-1",
+            "prediction": 4,
+            "confidence": 0.9912131428718567
+          },
+          {
+            "id": "i4-15-2",
+            "prediction": 4,
+            "confidence": 0.9914507269859314
+          },
+          {
+            "id": "i4-15-3",
+            "prediction": 4,
+            "confidence": 0.9918021559715271
+          },
+          {
+            "id": "i4-15-4",
+            "prediction": 4,
+            "confidence": 0.9910584092140198
+          },
+          {
+            "id": "i4-15-5",
+            "prediction": 4,
+            "confidence": 0.9905335903167725
+          },
+          {
+            "id": "i4-15-6",
+            "prediction": 4,
+            "confidence": 0.992284893989563
+          },
+          {
+            "id": "i4-15-7",
+            "prediction": 4,
+            "confidence": 0.9919209480285645
+          },
+          {
+            "id": "i4-15-8",
+            "prediction": 4,
+            "confidence": 0.9913288354873657
+          },
+          {
+            "id": "i4-15-9",
+            "prediction": 4,
+            "confidence": 0.9909660816192627
+          },
+          {
+            "id": "i4-16-0",
+            "prediction": 4,
+            "confidence": 0.9928714632987976
+          },
+          {
+            "id": "i4-16-1",
+            "prediction": 4,
+            "confidence": 0.9933090209960938
+          },
+          {
+            "id": "i4-16-2",
+            "prediction": 4,
+            "confidence": 0.9927842617034912
+          },
+          {
+            "id": "i4-16-3",
+            "prediction": 4,
+            "confidence": 0.9931967258453369
+          },
+          {
+            "id": "i4-16-4",
+            "prediction": 4,
+            "confidence": 0.9928392171859741
+          },
+          {
+            "id": "i4-16-5",
+            "prediction": 4,
+            "confidence": 0.9924975037574768
+          },
+          {
+            "id": "i4-16-6",
+            "prediction": 4,
+            "confidence": 0.9932476282119751
+          },
+          {
+            "id": "i4-16-7",
+            "prediction": 4,
+            "confidence": 0.9930103421211243
+          },
+          {
+            "id": "i4-16-8",
+            "prediction": 4,
+            "confidence": 0.9931311011314392
+          },
+          {
+            "id": "i4-16-9",
+            "prediction": 4,
+            "confidence": 0.9929987192153931
+          },
+          {
+            "id": "i5-14-0",
+            "prediction": 5,
+            "confidence": 0.980076253414154
+          },
+          {
+            "id": "i5-14-1",
+            "prediction": 5,
+            "confidence": 0.9805012941360474
+          },
+          {
+            "id": "i5-14-2",
+            "prediction": 5,
+            "confidence": 0.9876536726951599
+          },
+          {
+            "id": "i5-14-3",
+            "prediction": 5,
+            "confidence": 0.9804548621177673
+          },
+          {
+            "id": "i5-14-4",
+            "prediction": 5,
+            "confidence": 0.9717888832092285
+          },
+          {
+            "id": "i5-14-5",
+            "prediction": 5,
+            "confidence": 0.9855910539627075
+          },
+          {
+            "id": "i5-14-6",
+            "prediction": 5,
+            "confidence": 0.981016218662262
+          },
+          {
+            "id": "i5-14-7",
+            "prediction": 5,
+            "confidence": 0.9854462146759033
+          },
+          {
+            "id": "i5-14-8",
+            "prediction": 5,
+            "confidence": 0.9784430265426636
+          },
+          {
+            "id": "i5-14-9",
+            "prediction": 5,
+            "confidence": 0.98359215259552
+          },
+          {
+            "id": "i5-15-0",
+            "prediction": 5,
+            "confidence": 0.9902377724647522
+          },
+          {
+            "id": "i5-15-1",
+            "prediction": 5,
+            "confidence": 0.9869011044502258
+          },
+          {
+            "id": "i5-15-2",
+            "prediction": 5,
+            "confidence": 0.9883700609207153
+          },
+          {
+            "id": "i5-15-3",
+            "prediction": 5,
+            "confidence": 0.9866695404052734
+          },
+          {
+            "id": "i5-15-4",
+            "prediction": 5,
+            "confidence": 0.9862031936645508
+          },
+          {
+            "id": "i5-15-5",
+            "prediction": 5,
+            "confidence": 0.9904953241348267
+          },
+          {
+            "id": "i5-15-6",
+            "prediction": 5,
+            "confidence": 0.9885093569755554
+          },
+          {
+            "id": "i5-15-7",
+            "prediction": 5,
+            "confidence": 0.9886072278022766
+          },
+          {
+            "id": "i5-15-8",
+            "prediction": 5,
+            "confidence": 0.98965984582901
+          },
+          {
+            "id": "i5-15-9",
+            "prediction": 5,
+            "confidence": 0.9917638301849365
+          },
+          {
+            "id": "i5-16-0",
+            "prediction": 5,
+            "confidence": 0.9938032627105713
+          },
+          {
+            "id": "i5-16-1",
+            "prediction": 5,
+            "confidence": 0.9940721392631531
+          },
+          {
+            "id": "i5-16-2",
+            "prediction": 5,
+            "confidence": 0.9942328333854675
+          },
+          {
+            "id": "i5-16-3",
+            "prediction": 5,
+            "confidence": 0.9937589168548584
+          },
+          {
+            "id": "i5-16-4",
+            "prediction": 5,
+            "confidence": 0.9935868978500366
+          },
+          {
+            "id": "i5-16-5",
+            "prediction": 5,
+            "confidence": 0.993650496006012
+          },
+          {
+            "id": "i5-16-6",
+            "prediction": 5,
+            "confidence": 0.9933298230171204
+          },
+          {
+            "id": "i5-16-7",
+            "prediction": 5,
+            "confidence": 0.9944460391998291
+          },
+          {
+            "id": "i5-16-8",
+            "prediction": 5,
+            "confidence": 0.9941092729568481
+          },
+          {
+            "id": "i5-16-9",
+            "prediction": 5,
+            "confidence": 0.9941575527191162
+          },
+          {
+            "id": "i6-14-0",
+            "prediction": 6,
+            "confidence": 0.9901053309440613
+          },
+          {
+            "id": "i6-14-1",
+            "prediction": 6,
+            "confidence": 0.9896508455276489
+          },
+          {
+            "id": "i6-14-2",
+            "prediction": 6,
+            "confidence": 0.9853447079658508
+          },
+          {
+            "id": "i6-14-3",
+            "prediction": 6,
+            "confidence": 0.974519670009613
+          },
+          {
+            "id": "i6-14-4",
+            "prediction": 6,
+            "confidence": 0.9903138279914856
+          },
+          {
+            "id": "i6-14-5",
+            "prediction": 6,
+            "confidence": 0.9880688786506653
+          },
+          {
+            "id": "i6-14-6",
+            "prediction": 6,
+            "confidence": 0.9909013509750366
+          },
+          {
+            "id": "i6-14-7",
+            "prediction": 6,
+            "confidence": 0.9884688258171082
+          },
+          {
+            "id": "i6-14-8",
+            "prediction": 6,
+            "confidence": 0.9823864698410034
+          },
+          {
+            "id": "i6-14-9",
+            "prediction": 6,
+            "confidence": 0.9912420511245728
+          },
+          {
+            "id": "i6-15-0",
+            "prediction": 6,
+            "confidence": 0.9808366298675537
+          },
+          {
+            "id": "i6-15-1",
+            "prediction": 6,
+            "confidence": 0.9693686366081238
+          },
+          {
+            "id": "i6-15-2",
+            "prediction": 6,
+            "confidence": 0.9608904123306274
+          },
+          {
+            "id": "i6-15-3",
+            "prediction": 6,
+            "confidence": 0.9559471011161804
+          },
+          {
+            "id": "i6-15-4",
+            "prediction": 6,
+            "confidence": 0.971738874912262
+          },
+          {
+            "id": "i6-15-5",
+            "prediction": 6,
+            "confidence": 0.9803447127342224
+          },
+          {
+            "id": "i6-15-6",
+            "prediction": 6,
+            "confidence": 0.9394598603248596
+          },
+          {
+            "id": "i6-15-7",
+            "prediction": 6,
+            "confidence": 0.9790269136428833
+          },
+          {
+            "id": "i6-15-8",
+            "prediction": 6,
+            "confidence": 0.9647084474563599
+          },
+          {
+            "id": "i6-15-9",
+            "prediction": 6,
+            "confidence": 0.9663442373275757
+          },
+          {
+            "id": "i6-16-0",
+            "prediction": 6,
+            "confidence": 0.9881085753440857
+          },
+          {
+            "id": "i6-16-1",
+            "prediction": 6,
+            "confidence": 0.9788801074028015
+          },
+          {
+            "id": "i6-16-2",
+            "prediction": 6,
+            "confidence": 0.9866083860397339
+          },
+          {
+            "id": "i6-16-3",
+            "prediction": 6,
+            "confidence": 0.9823468923568726
+          },
+          {
+            "id": "i6-16-4",
+            "prediction": 6,
+            "confidence": 0.9862122535705566
+          },
+          {
+            "id": "i6-16-5",
+            "prediction": 6,
+            "confidence": 0.9876647591590881
+          },
+          {
+            "id": "i6-16-6",
+            "prediction": 6,
+            "confidence": 0.9827404022216797
+          },
+          {
+            "id": "i6-16-7",
+            "prediction": 6,
+            "confidence": 0.9874704480171204
+          },
+          {
+            "id": "i6-16-8",
+            "prediction": 6,
+            "confidence": 0.989072859287262
+          },
+          {
+            "id": "i6-16-9",
+            "prediction": 6,
+            "confidence": 0.9870333671569824
+          }
+        ]
+      },
+      "test": {
+        "loss": 0.09956965373740309,
+        "accuracy": 0.9523809523809523,
+        "f1": 0.9510204081632653,
+        "report": {
+          "基础查询": {
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.8,
+            "support": 30.0
+          },
+          "比较排名": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 30.0
+          },
+          "数值计算": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 30.0
+          },
+          "趋势分析": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 30.0
+          },
+          "原文检索": {
+            "precision": 0.75,
+            "recall": 1.0,
+            "f1-score": 0.8571428571428571,
+            "support": 30.0
+          },
+          "经营分析": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 30.0
+          },
+          "财务概念": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 30.0
+          },
+          "accuracy": 0.9523809523809523,
+          "macro avg": {
+            "precision": 0.9642857142857143,
+            "recall": 0.9523809523809523,
+            "f1-score": 0.9510204081632653,
+            "support": 210.0
+          },
+          "weighted avg": {
+            "precision": 0.9642857142857143,
+            "recall": 0.9523809523809523,
+            "f1-score": 0.9510204081632654,
+            "support": 210.0
+          }
+        },
+        "matrix": [
+          [
+            20,
+            0,
+            0,
+            0,
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            30,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            30,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            30,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            30,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            30,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            30
+          ]
+        ],
+        "predictions": [
+          {
+            "id": "i0-17-0",
+            "prediction": 0,
+            "confidence": 0.9929429888725281
+          },
+          {
+            "id": "i0-17-1",
+            "prediction": 0,
+            "confidence": 0.9923874139785767
+          },
+          {
+            "id": "i0-17-2",
+            "prediction": 0,
+            "confidence": 0.9918699264526367
+          },
+          {
+            "id": "i0-17-3",
+            "prediction": 0,
+            "confidence": 0.9928609728813171
+          },
+          {
+            "id": "i0-17-4",
+            "prediction": 0,
+            "confidence": 0.9929705262184143
+          },
+          {
+            "id": "i0-17-5",
+            "prediction": 0,
+            "confidence": 0.9927833080291748
+          },
+          {
+            "id": "i0-17-6",
+            "prediction": 0,
+            "confidence": 0.9928176403045654
+          },
+          {
+            "id": "i0-17-7",
+            "prediction": 0,
+            "confidence": 0.9925498962402344
+          },
+          {
+            "id": "i0-17-8",
+            "prediction": 0,
+            "confidence": 0.992466151714325
+          },
+          {
+            "id": "i0-17-9",
+            "prediction": 0,
+            "confidence": 0.9930931329727173
+          },
+          {
+            "id": "i0-18-0",
+            "prediction": 0,
+            "confidence": 0.9900654554367065
+          },
+          {
+            "id": "i0-18-1",
+            "prediction": 0,
+            "confidence": 0.9779982566833496
+          },
+          {
+            "id": "i0-18-2",
+            "prediction": 0,
+            "confidence": 0.9705596566200256
+          },
+          {
+            "id": "i0-18-3",
+            "prediction": 0,
+            "confidence": 0.9802480340003967
+          },
+          {
+            "id": "i0-18-4",
+            "prediction": 0,
+            "confidence": 0.9810957312583923
+          },
+          {
+            "id": "i0-18-5",
+            "prediction": 0,
+            "confidence": 0.9840838313102722
+          },
+          {
+            "id": "i0-18-6",
+            "prediction": 0,
+            "confidence": 0.9791942238807678
+          },
+          {
+            "id": "i0-18-7",
+            "prediction": 0,
+            "confidence": 0.9842349886894226
+          },
+          {
+            "id": "i0-18-8",
+            "prediction": 0,
+            "confidence": 0.9207536578178406
+          },
+          {
+            "id": "i0-18-9",
+            "prediction": 0,
+            "confidence": 0.8777531385421753
+          },
+          {
+            "id": "i0-19-0",
+            "prediction": 4,
+            "confidence": 0.5982745289802551
+          },
+          {
+            "id": "i0-19-1",
+            "prediction": 4,
+            "confidence": 0.7709562182426453
+          },
+          {
+            "id": "i0-19-2",
+            "prediction": 4,
+            "confidence": 0.5641759037971497
+          },
+          {
+            "id": "i0-19-3",
+            "prediction": 4,
+            "confidence": 0.6513899564743042
+          },
+          {
+            "id": "i0-19-4",
+            "prediction": 4,
+            "confidence": 0.5617037415504456
+          },
+          {
+            "id": "i0-19-5",
+            "prediction": 4,
+            "confidence": 0.913616955280304
+          },
+          {
+            "id": "i0-19-6",
+            "prediction": 4,
+            "confidence": 0.774036705493927
+          },
+          {
+            "id": "i0-19-7",
+            "prediction": 4,
+            "confidence": 0.6299266815185547
+          },
+          {
+            "id": "i0-19-8",
+            "prediction": 4,
+            "confidence": 0.7259472608566284
+          },
+          {
+            "id": "i0-19-9",
+            "prediction": 4,
+            "confidence": 0.6890367865562439
+          },
+          {
+            "id": "i1-17-0",
+            "prediction": 1,
+            "confidence": 0.9770495295524597
+          },
+          {
+            "id": "i1-17-1",
+            "prediction": 1,
+            "confidence": 0.982176661491394
+          },
+          {
+            "id": "i1-17-2",
+            "prediction": 1,
+            "confidence": 0.9746271371841431
+          },
+          {
+            "id": "i1-17-3",
+            "prediction": 1,
+            "confidence": 0.9675241708755493
+          },
+          {
+            "id": "i1-17-4",
+            "prediction": 1,
+            "confidence": 0.9728866219520569
+          },
+          {
+            "id": "i1-17-5",
+            "prediction": 1,
+            "confidence": 0.9705175161361694
+          },
+          {
+            "id": "i1-17-6",
+            "prediction": 1,
+            "confidence": 0.9723631739616394
+          },
+          {
+            "id": "i1-17-7",
+            "prediction": 1,
+            "confidence": 0.9729158878326416
+          },
+          {
+            "id": "i1-17-8",
+            "prediction": 1,
+            "confidence": 0.9719183444976807
+          },
+          {
+            "id": "i1-17-9",
+            "prediction": 1,
+            "confidence": 0.9803833365440369
+          },
+          {
+            "id": "i1-18-0",
+            "prediction": 1,
+            "confidence": 0.9646494388580322
+          },
+          {
+            "id": "i1-18-1",
+            "prediction": 1,
+            "confidence": 0.9615273475646973
+          },
+          {
+            "id": "i1-18-2",
+            "prediction": 1,
+            "confidence": 0.9628664255142212
+          },
+          {
+            "id": "i1-18-3",
+            "prediction": 1,
+            "confidence": 0.9537885189056396
+          },
+          {
+            "id": "i1-18-4",
+            "prediction": 1,
+            "confidence": 0.9635453820228577
+          },
+          {
+            "id": "i1-18-5",
+            "prediction": 1,
+            "confidence": 0.9750176072120667
+          },
+          {
+            "id": "i1-18-6",
+            "prediction": 1,
+            "confidence": 0.957158625125885
+          },
+          {
+            "id": "i1-18-7",
+            "prediction": 1,
+            "confidence": 0.962476372718811
+          },
+          {
+            "id": "i1-18-8",
+            "prediction": 1,
+            "confidence": 0.9660150408744812
+          },
+          {
+            "id": "i1-18-9",
+            "prediction": 1,
+            "confidence": 0.9540285468101501
+          },
+          {
+            "id": "i1-19-0",
+            "prediction": 1,
+            "confidence": 0.9895356297492981
+          },
+          {
+            "id": "i1-19-1",
+            "prediction": 1,
+            "confidence": 0.9893535375595093
+          },
+          {
+            "id": "i1-19-2",
+            "prediction": 1,
+            "confidence": 0.9905781745910645
+          },
+          {
+            "id": "i1-19-3",
+            "prediction": 1,
+            "confidence": 0.9897811412811279
+          },
+          {
+            "id": "i1-19-4",
+            "prediction": 1,
+            "confidence": 0.9898951649665833
+          },
+          {
+            "id": "i1-19-5",
+            "prediction": 1,
+            "confidence": 0.9897052645683289
+          },
+          {
+            "id": "i1-19-6",
+            "prediction": 1,
+            "confidence": 0.9900604486465454
+          },
+          {
+            "id": "i1-19-7",
+            "prediction": 1,
+            "confidence": 0.989557683467865
+          },
+          {
+            "id": "i1-19-8",
+            "prediction": 1,
+            "confidence": 0.9894264936447144
+          },
+          {
+            "id": "i1-19-9",
+            "prediction": 1,
+            "confidence": 0.9889400601387024
+          },
+          {
+            "id": "i2-17-0",
+            "prediction": 2,
+            "confidence": 0.9684829711914062
+          },
+          {
+            "id": "i2-17-1",
+            "prediction": 2,
+            "confidence": 0.9857556223869324
+          },
+          {
+            "id": "i2-17-2",
+            "prediction": 2,
+            "confidence": 0.9787262678146362
+          },
+          {
+            "id": "i2-17-3",
+            "prediction": 2,
+            "confidence": 0.9803691506385803
+          },
+          {
+            "id": "i2-17-4",
+            "prediction": 2,
+            "confidence": 0.9844672679901123
+          },
+          {
+            "id": "i2-17-5",
+            "prediction": 2,
+            "confidence": 0.9707574248313904
+          },
+          {
+            "id": "i2-17-6",
+            "prediction": 2,
+            "confidence": 0.9616398215293884
+          },
+          {
+            "id": "i2-17-7",
+            "prediction": 2,
+            "confidence": 0.9829421043395996
+          },
+          {
+            "id": "i2-17-8",
+            "prediction": 2,
+            "confidence": 0.9825263023376465
+          },
+          {
+            "id": "i2-17-9",
+            "prediction": 2,
+            "confidence": 0.9817894101142883
+          },
+          {
+            "id": "i2-18-0",
+            "prediction": 2,
+            "confidence": 0.9817682504653931
+          },
+          {
+            "id": "i2-18-1",
+            "prediction": 2,
+            "confidence": 0.9766404628753662
+          },
+          {
+            "id": "i2-18-2",
+            "prediction": 2,
+            "confidence": 0.9704121947288513
+          },
+          {
+            "id": "i2-18-3",
+            "prediction": 2,
+            "confidence": 0.9821574687957764
+          },
+          {
+            "id": "i2-18-4",
+            "prediction": 2,
+            "confidence": 0.9774306416511536
+          },
+          {
+            "id": "i2-18-5",
+            "prediction": 2,
+            "confidence": 0.971359372138977
+          },
+          {
+            "id": "i2-18-6",
+            "prediction": 2,
+            "confidence": 0.9797888398170471
+          },
+          {
+            "id": "i2-18-7",
+            "prediction": 2,
+            "confidence": 0.9812016487121582
+          },
+          {
+            "id": "i2-18-8",
+            "prediction": 2,
+            "confidence": 0.9797307848930359
+          },
+          {
+            "id": "i2-18-9",
+            "prediction": 2,
+            "confidence": 0.9793457984924316
+          },
+          {
+            "id": "i2-19-0",
+            "prediction": 2,
+            "confidence": 0.9882170557975769
+          },
+          {
+            "id": "i2-19-1",
+            "prediction": 2,
+            "confidence": 0.9880600571632385
+          },
+          {
+            "id": "i2-19-2",
+            "prediction": 2,
+            "confidence": 0.9886029958724976
+          },
+          {
+            "id": "i2-19-3",
+            "prediction": 2,
+            "confidence": 0.9886154532432556
+          },
+          {
+            "id": "i2-19-4",
+            "prediction": 2,
+            "confidence": 0.987934947013855
+          },
+          {
+            "id": "i2-19-5",
+            "prediction": 2,
+            "confidence": 0.9864997863769531
+          },
+          {
+            "id": "i2-19-6",
+            "prediction": 2,
+            "confidence": 0.9879664778709412
+          },
+          {
+            "id": "i2-19-7",
+            "prediction": 2,
+            "confidence": 0.9870484471321106
+          },
+          {
+            "id": "i2-19-8",
+            "prediction": 2,
+            "confidence": 0.988534152507782
+          },
+          {
+            "id": "i2-19-9",
+            "prediction": 2,
+            "confidence": 0.9887097477912903
+          },
+          {
+            "id": "i3-17-0",
+            "prediction": 3,
+            "confidence": 0.974427342414856
+          },
+          {
+            "id": "i3-17-1",
+            "prediction": 3,
+            "confidence": 0.967128336429596
+          },
+          {
+            "id": "i3-17-2",
+            "prediction": 3,
+            "confidence": 0.9761107563972473
+          },
+          {
+            "id": "i3-17-3",
+            "prediction": 3,
+            "confidence": 0.9765799641609192
+          },
+          {
+            "id": "i3-17-4",
+            "prediction": 3,
+            "confidence": 0.9761356115341187
+          },
+          {
+            "id": "i3-17-5",
+            "prediction": 3,
+            "confidence": 0.9770107865333557
+          },
+          {
+            "id": "i3-17-6",
+            "prediction": 3,
+            "confidence": 0.9755109548568726
+          },
+          {
+            "id": "i3-17-7",
+            "prediction": 3,
+            "confidence": 0.9744226932525635
+          },
+          {
+            "id": "i3-17-8",
+            "prediction": 3,
+            "confidence": 0.97216796875
+          },
+          {
+            "id": "i3-17-9",
+            "prediction": 3,
+            "confidence": 0.9765883684158325
+          },
+          {
+            "id": "i3-18-0",
+            "prediction": 3,
+            "confidence": 0.9502401351928711
+          },
+          {
+            "id": "i3-18-1",
+            "prediction": 3,
+            "confidence": 0.9335343241691589
+          },
+          {
+            "id": "i3-18-2",
+            "prediction": 3,
+            "confidence": 0.8075385689735413
+          },
+          {
+            "id": "i3-18-3",
+            "prediction": 3,
+            "confidence": 0.9225845336914062
+          },
+          {
+            "id": "i3-18-4",
+            "prediction": 3,
+            "confidence": 0.8798146843910217
+          },
+          {
+            "id": "i3-18-5",
+            "prediction": 3,
+            "confidence": 0.7212134599685669
+          },
+          {
+            "id": "i3-18-6",
+            "prediction": 3,
+            "confidence": 0.819652259349823
+          },
+          {
+            "id": "i3-18-7",
+            "prediction": 3,
+            "confidence": 0.8776076436042786
+          },
+          {
+            "id": "i3-18-8",
+            "prediction": 3,
+            "confidence": 0.8648993968963623
+          },
+          {
+            "id": "i3-18-9",
+            "prediction": 3,
+            "confidence": 0.8326804637908936
+          },
+          {
+            "id": "i3-19-0",
+            "prediction": 3,
+            "confidence": 0.9882702827453613
+          },
+          {
+            "id": "i3-19-1",
+            "prediction": 3,
+            "confidence": 0.9875681400299072
+          },
+          {
+            "id": "i3-19-2",
+            "prediction": 3,
+            "confidence": 0.9867070317268372
+          },
+          {
+            "id": "i3-19-3",
+            "prediction": 3,
+            "confidence": 0.9869450926780701
+          },
+          {
+            "id": "i3-19-4",
+            "prediction": 3,
+            "confidence": 0.9882578253746033
+          },
+          {
+            "id": "i3-19-5",
+            "prediction": 3,
+            "confidence": 0.9880915880203247
+          },
+          {
+            "id": "i3-19-6",
+            "prediction": 3,
+            "confidence": 0.9884719848632812
+          },
+          {
+            "id": "i3-19-7",
+            "prediction": 3,
+            "confidence": 0.9879762530326843
+          },
+          {
+            "id": "i3-19-8",
+            "prediction": 3,
+            "confidence": 0.9874322414398193
+          },
+          {
+            "id": "i3-19-9",
+            "prediction": 3,
+            "confidence": 0.9884374737739563
+          },
+          {
+            "id": "i4-17-0",
+            "prediction": 4,
+            "confidence": 0.9932119846343994
+          },
+          {
+            "id": "i4-17-1",
+            "prediction": 4,
+            "confidence": 0.993459165096283
+          },
+          {
+            "id": "i4-17-2",
+            "prediction": 4,
+            "confidence": 0.9933297038078308
+          },
+          {
+            "id": "i4-17-3",
+            "prediction": 4,
+            "confidence": 0.9931768178939819
+          },
+          {
+            "id": "i4-17-4",
+            "prediction": 4,
+            "confidence": 0.9934654831886292
+          },
+          {
+            "id": "i4-17-5",
+            "prediction": 4,
+            "confidence": 0.9932668209075928
+          },
+          {
+            "id": "i4-17-6",
+            "prediction": 4,
+            "confidence": 0.993195652961731
+          },
+          {
+            "id": "i4-17-7",
+            "prediction": 4,
+            "confidence": 0.9932789206504822
+          },
+          {
+            "id": "i4-17-8",
+            "prediction": 4,
+            "confidence": 0.9931569695472717
+          },
+          {
+            "id": "i4-17-9",
+            "prediction": 4,
+            "confidence": 0.993228018283844
+          },
+          {
+            "id": "i4-18-0",
+            "prediction": 4,
+            "confidence": 0.9921036958694458
+          },
+          {
+            "id": "i4-18-1",
+            "prediction": 4,
+            "confidence": 0.9898143410682678
+          },
+          {
+            "id": "i4-18-2",
+            "prediction": 4,
+            "confidence": 0.9917740225791931
+          },
+          {
+            "id": "i4-18-3",
+            "prediction": 4,
+            "confidence": 0.9925017356872559
+          },
+          {
+            "id": "i4-18-4",
+            "prediction": 4,
+            "confidence": 0.9918671250343323
+          },
+          {
+            "id": "i4-18-5",
+            "prediction": 4,
+            "confidence": 0.9924081563949585
+          },
+          {
+            "id": "i4-18-6",
+            "prediction": 4,
+            "confidence": 0.9905517101287842
+          },
+          {
+            "id": "i4-18-7",
+            "prediction": 4,
+            "confidence": 0.992048442363739
+          },
+          {
+            "id": "i4-18-8",
+            "prediction": 4,
+            "confidence": 0.9911593794822693
+          },
+          {
+            "id": "i4-18-9",
+            "prediction": 4,
+            "confidence": 0.9917225241661072
+          },
+          {
+            "id": "i4-19-0",
+            "prediction": 4,
+            "confidence": 0.948303759098053
+          },
+          {
+            "id": "i4-19-1",
+            "prediction": 4,
+            "confidence": 0.9439131617546082
+          },
+          {
+            "id": "i4-19-2",
+            "prediction": 4,
+            "confidence": 0.9504014253616333
+          },
+          {
+            "id": "i4-19-3",
+            "prediction": 4,
+            "confidence": 0.9558425545692444
+          },
+          {
+            "id": "i4-19-4",
+            "prediction": 4,
+            "confidence": 0.9258347153663635
+          },
+          {
+            "id": "i4-19-5",
+            "prediction": 4,
+            "confidence": 0.9193798303604126
+          },
+          {
+            "id": "i4-19-6",
+            "prediction": 4,
+            "confidence": 0.9523770809173584
+          },
+          {
+            "id": "i4-19-7",
+            "prediction": 4,
+            "confidence": 0.9615422487258911
+          },
+          {
+            "id": "i4-19-8",
+            "prediction": 4,
+            "confidence": 0.9212352633476257
+          },
+          {
+            "id": "i4-19-9",
+            "prediction": 4,
+            "confidence": 0.9572098255157471
+          },
+          {
+            "id": "i5-17-0",
+            "prediction": 5,
+            "confidence": 0.994491457939148
+          },
+          {
+            "id": "i5-17-1",
+            "prediction": 5,
+            "confidence": 0.9945610165596008
+          },
+          {
+            "id": "i5-17-2",
+            "prediction": 5,
+            "confidence": 0.9945085644721985
+          },
+          {
+            "id": "i5-17-3",
+            "prediction": 5,
+            "confidence": 0.9945452213287354
+          },
+          {
+            "id": "i5-17-4",
+            "prediction": 5,
+            "confidence": 0.9946804642677307
+          },
+          {
+            "id": "i5-17-5",
+            "prediction": 5,
+            "confidence": 0.9945645332336426
+          },
+          {
+            "id": "i5-17-6",
+            "prediction": 5,
+            "confidence": 0.994642972946167
+          },
+          {
+            "id": "i5-17-7",
+            "prediction": 5,
+            "confidence": 0.99457848072052
+          },
+          {
+            "id": "i5-17-8",
+            "prediction": 5,
+            "confidence": 0.9945599436759949
+          },
+          {
+            "id": "i5-17-9",
+            "prediction": 5,
+            "confidence": 0.9945908784866333
+          },
+          {
+            "id": "i5-18-0",
+            "prediction": 5,
+            "confidence": 0.9911794066429138
+          },
+          {
+            "id": "i5-18-1",
+            "prediction": 5,
+            "confidence": 0.9895448088645935
+          },
+          {
+            "id": "i5-18-2",
+            "prediction": 5,
+            "confidence": 0.9895970225334167
+          },
+          {
+            "id": "i5-18-3",
+            "prediction": 5,
+            "confidence": 0.9884189963340759
+          },
+          {
+            "id": "i5-18-4",
+            "prediction": 5,
+            "confidence": 0.9765241146087646
+          },
+          {
+            "id": "i5-18-5",
+            "prediction": 5,
+            "confidence": 0.9910643100738525
+          },
+          {
+            "id": "i5-18-6",
+            "prediction": 5,
+            "confidence": 0.9904953241348267
+          },
+          {
+            "id": "i5-18-7",
+            "prediction": 5,
+            "confidence": 0.9907716512680054
+          },
+          {
+            "id": "i5-18-8",
+            "prediction": 5,
+            "confidence": 0.9904428124427795
+          },
+          {
+            "id": "i5-18-9",
+            "prediction": 5,
+            "confidence": 0.9920964241027832
+          },
+          {
+            "id": "i5-19-0",
+            "prediction": 5,
+            "confidence": 0.945875346660614
+          },
+          {
+            "id": "i5-19-1",
+            "prediction": 5,
+            "confidence": 0.9709472060203552
+          },
+          {
+            "id": "i5-19-2",
+            "prediction": 5,
+            "confidence": 0.9783784747123718
+          },
+          {
+            "id": "i5-19-3",
+            "prediction": 5,
+            "confidence": 0.9383392333984375
+          },
+          {
+            "id": "i5-19-4",
+            "prediction": 5,
+            "confidence": 0.9786579608917236
+          },
+          {
+            "id": "i5-19-5",
+            "prediction": 5,
+            "confidence": 0.9791290760040283
+          },
+          {
+            "id": "i5-19-6",
+            "prediction": 5,
+            "confidence": 0.984572172164917
+          },
+          {
+            "id": "i5-19-7",
+            "prediction": 5,
+            "confidence": 0.9875997304916382
+          },
+          {
+            "id": "i5-19-8",
+            "prediction": 5,
+            "confidence": 0.975227415561676
+          },
+          {
+            "id": "i5-19-9",
+            "prediction": 5,
+            "confidence": 0.9813186526298523
+          },
+          {
+            "id": "i6-17-0",
+            "prediction": 6,
+            "confidence": 0.992775559425354
+          },
+          {
+            "id": "i6-17-1",
+            "prediction": 6,
+            "confidence": 0.9929244518280029
+          },
+          {
+            "id": "i6-17-2",
+            "prediction": 6,
+            "confidence": 0.9930526614189148
+          },
+          {
+            "id": "i6-17-3",
+            "prediction": 6,
+            "confidence": 0.9933735132217407
+          },
+          {
+            "id": "i6-17-4",
+            "prediction": 6,
+            "confidence": 0.9927356243133545
+          },
+          {
+            "id": "i6-17-5",
+            "prediction": 6,
+            "confidence": 0.9933711290359497
+          },
+          {
+            "id": "i6-17-6",
+            "prediction": 6,
+            "confidence": 0.9932481050491333
+          },
+          {
+            "id": "i6-17-7",
+            "prediction": 6,
+            "confidence": 0.9933618307113647
+          },
+          {
+            "id": "i6-17-8",
+            "prediction": 6,
+            "confidence": 0.9933832287788391
+          },
+          {
+            "id": "i6-17-9",
+            "prediction": 6,
+            "confidence": 0.9932584762573242
+          },
+          {
+            "id": "i6-18-0",
+            "prediction": 6,
+            "confidence": 0.9930383563041687
+          },
+          {
+            "id": "i6-18-1",
+            "prediction": 6,
+            "confidence": 0.9936572909355164
+          },
+          {
+            "id": "i6-18-2",
+            "prediction": 6,
+            "confidence": 0.9938808679580688
+          },
+          {
+            "id": "i6-18-3",
+            "prediction": 6,
+            "confidence": 0.9936849474906921
+          },
+          {
+            "id": "i6-18-4",
+            "prediction": 6,
+            "confidence": 0.9937686920166016
+          },
+          {
+            "id": "i6-18-5",
+            "prediction": 6,
+            "confidence": 0.993522584438324
+          },
+          {
+            "id": "i6-18-6",
+            "prediction": 6,
+            "confidence": 0.9937625527381897
+          },
+          {
+            "id": "i6-18-7",
+            "prediction": 6,
+            "confidence": 0.9936398863792419
+          },
+          {
+            "id": "i6-18-8",
+            "prediction": 6,
+            "confidence": 0.9936699271202087
+          },
+          {
+            "id": "i6-18-9",
+            "prediction": 6,
+            "confidence": 0.9936326146125793
+          },
+          {
+            "id": "i6-19-0",
+            "prediction": 6,
+            "confidence": 0.9936063289642334
+          },
+          {
+            "id": "i6-19-1",
+            "prediction": 6,
+            "confidence": 0.9937538504600525
+          },
+          {
+            "id": "i6-19-2",
+            "prediction": 6,
+            "confidence": 0.9934055805206299
+          },
+          {
+            "id": "i6-19-3",
+            "prediction": 6,
+            "confidence": 0.9938737154006958
+          },
+          {
+            "id": "i6-19-4",
+            "prediction": 6,
+            "confidence": 0.993467390537262
+          },
+          {
+            "id": "i6-19-5",
+            "prediction": 6,
+            "confidence": 0.9937300682067871
+          },
+          {
+            "id": "i6-19-6",
+            "prediction": 6,
+            "confidence": 0.9934950470924377
+          },
+          {
+            "id": "i6-19-7",
+            "prediction": 6,
+            "confidence": 0.9931249618530273
+          },
+          {
+            "id": "i6-19-8",
+            "prediction": 6,
+            "confidence": 0.9934665560722351
+          },
+          {
+            "id": "i6-19-9",
+            "prediction": 6,
+            "confidence": 0.9935544729232788
+          }
+        ]
+      },
+      "seconds": 27.803364515304565
+    },
+    {
+      "seed": 3407,
+      "params": {
+        "optimizer": "AdamW",
+        "lr": 2e-05,
+        "max_length": 128,
+        "batch_size": 8,
+        "accumulation": 2,
+        "epochs": 5,
+        "patience": 2,
+        "device": "cuda",
+        "torch": "2.7.1+cu128",
+        "data": "29373f0c15e1e78ea17691f1b7890fe984fdb7a0042029a048821ebd9668d314",
+        "reviewed": 0
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 1.201148457429847,
+          "validation_loss": 0.3656164927142007,
+          "f1": 1.0,
+          "accuracy": 1.0
+        },
+        {
+          "epoch": 2,
+          "loss": 0.06260282555404975,
+          "validation_loss": 0.07832323416535343,
+          "f1": 0.9761187927445734,
+          "accuracy": 0.9761904761904762
+        },
+        {
+          "epoch": 3,
+          "loss": 0.007120404924665179,
+          "validation_loss": 0.05755818715496432,
+          "f1": 0.9713669950738917,
+          "accuracy": 0.9714285714285714
+        }
+      ],
+      "started": 1797260067.5062602,
+      "validation": {
+        "loss": 0.3656164927142007,
+        "accuracy": 1.0,
+        "f1": 1.0,
+        "report": {
+          "基础查询": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 30.0
+          },
+          "比较排名": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 30.0
+          },
+          "数值计算": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 30.0
+          },
+          "趋势分析": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 30.0
+          },
+          "原文检索": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 30.0
+          },
+          "经营分析": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 30.0
+          },
+          "财务概念": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 30.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 210.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 210.0
+          }
+        },
+        "matrix": [
+          [
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            30,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            30,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            30,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            30,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            30,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            30
+          ]
+        ],
+        "predictions": [
+          {
+            "id": "i0-14-0",
+            "prediction": 0,
+            "confidence": 0.7371209263801575
+          },
+          {
+            "id": "i0-14-1",
+            "prediction": 0,
+            "confidence": 0.6884737610816956
+          },
+          {
+            "id": "i0-14-2",
+            "prediction": 0,
+            "confidence": 0.7265138626098633
+          },
+          {
+            "id": "i0-14-3",
+            "prediction": 0,
+            "confidence": 0.6993057131767273
+          },
+          {
+            "id": "i0-14-4",
+            "prediction": 0,
+            "confidence": 0.7261444330215454
+          },
+          {
+            "id": "i0-14-5",
+            "prediction": 0,
+            "confidence": 0.7905832529067993
+          },
+          {
+            "id": "i0-14-6",
+            "prediction": 0,
+            "confidence": 0.7103708386421204
+          },
+          {
+            "id": "i0-14-7",
+            "prediction": 0,
+            "confidence": 0.6926186680793762
+          },
+          {
+            "id": "i0-14-8",
+            "prediction": 0,
+            "confidence": 0.7560270428657532
+          },
+          {
+            "id": "i0-14-9",
+            "prediction": 0,
+            "confidence": 0.718711256980896
+          },
+          {
+            "id": "i0-15-0",
+            "prediction": 0,
+            "confidence": 0.8219364881515503
+          },
+          {
+            "id": "i0-15-1",
+            "prediction": 0,
+            "confidence": 0.7557156085968018
+          },
+          {
+            "id": "i0-15-2",
+            "prediction": 0,
+            "confidence": 0.6893610954284668
+          },
+          {
+            "id": "i0-15-3",
+            "prediction": 0,
+            "confidence": 0.5496163964271545
+          },
+          {
+            "id": "i0-15-4",
+            "prediction": 0,
+            "confidence": 0.7131417393684387
+          },
+          {
+            "id": "i0-15-5",
+            "prediction": 0,
+            "confidence": 0.7711458802223206
+          },
+          {
+            "id": "i0-15-6",
+            "prediction": 0,
+            "confidence": 0.5292598605155945
+          },
+          {
+            "id": "i0-15-7",
+            "prediction": 0,
+            "confidence": 0.7188382148742676
+          },
+          {
+            "id": "i0-15-8",
+            "prediction": 0,
+            "confidence": 0.7739102840423584
+          },
+          {
+            "id": "i0-15-9",
+            "prediction": 0,
+            "confidence": 0.7715489268302917
+          },
+          {
+            "id": "i0-16-0",
+            "prediction": 0,
+            "confidence": 0.5654096603393555
+          },
+          {
+            "id": "i0-16-1",
+            "prediction": 0,
+            "confidence": 0.5525714159011841
+          },
+          {
+            "id": "i0-16-2",
+            "prediction": 0,
+            "confidence": 0.6235408186912537
+          },
+          {
+            "id": "i0-16-3",
+            "prediction": 0,
+            "confidence": 0.5324074625968933
+          },
+          {
+            "id": "i0-16-4",
+            "prediction": 0,
+            "confidence": 0.5640721321105957
+          },
+          {
+            "id": "i0-16-5",
+            "prediction": 0,
+            "confidence": 0.5919193029403687
+          },
+          {
+            "id": "i0-16-6",
+            "prediction": 0,
+            "confidence": 0.435260534286499
+          },
+          {
+            "id": "i0-16-7",
+            "prediction": 0,
+            "confidence": 0.5808274745941162
+          },
+          {
+            "id": "i0-16-8",
+            "prediction": 0,
+            "confidence": 0.5488713383674622
+          },
+          {
+            "id": "i0-16-9",
+            "prediction": 0,
+            "confidence": 0.5795159935951233
+          },
+          {
+            "id": "i1-14-0",
+            "prediction": 1,
+            "confidence": 0.8165366053581238
+          },
+          {
+            "id": "i1-14-1",
+            "prediction": 1,
+            "confidence": 0.8179859519004822
+          },
+          {
+            "id": "i1-14-2",
+            "prediction": 1,
+            "confidence": 0.8227950930595398
+          },
+          {
+            "id": "i1-14-3",
+            "prediction": 1,
+            "confidence": 0.8187556862831116
+          },
+          {
+            "id": "i1-14-4",
+            "prediction": 1,
+            "confidence": 0.7709481120109558
+          },
+          {
+            "id": "i1-14-5",
+            "prediction": 1,
+            "confidence": 0.804968535900116
+          },
+          {
+            "id": "i1-14-6",
+            "prediction": 1,
+            "confidence": 0.8252065181732178
+          },
+          {
+            "id": "i1-14-7",
+            "prediction": 1,
+            "confidence": 0.7834067344665527
+          },
+          {
+            "id": "i1-14-8",
+            "prediction": 1,
+            "confidence": 0.8176988363265991
+          },
+          {
+            "id": "i1-14-9",
+            "prediction": 1,
+            "confidence": 0.8428985476493835
+          },
+          {
+            "id": "i1-15-0",
+            "prediction": 1,
+            "confidence": 0.5972497463226318
+          },
+          {
+            "id": "i1-15-1",
+            "prediction": 1,
+            "confidence": 0.5803285837173462
+          },
+          {
+            "id": "i1-15-2",
+            "prediction": 1,
+            "confidence": 0.6081244945526123
+          },
+          {
+            "id": "i1-15-3",
+            "prediction": 1,
+            "confidence": 0.5805684328079224
+          },
+          {
+            "id": "i1-15-4",
+            "prediction": 1,
+            "confidence": 0.6226175427436829
+          },
+          {
+            "id": "i1-15-5",
+            "prediction": 1,
+            "confidence": 0.6073090434074402
+          },
+          {
+            "id": "i1-15-6",
+            "prediction": 1,
+            "confidence": 0.5632245540618896
+          },
+          {
+            "id": "i1-15-7",
+            "prediction": 1,
+            "confidence": 0.5911125540733337
+          },
+          {
+            "id": "i1-15-8",
+            "prediction": 1,
+            "confidence": 0.6235780715942383
+          },
+          {
+            "id": "i1-15-9",
+            "prediction": 1,
+            "confidence": 0.6589940190315247
+          },
+          {
+            "id": "i1-16-0",
+            "prediction": 1,
+            "confidence": 0.5294204354286194
+          },
+          {
+            "id": "i1-16-1",
+            "prediction": 1,
+            "confidence": 0.5533329844474792
+          },
+          {
+            "id": "i1-16-2",
+            "prediction": 1,
+            "confidence": 0.45942309498786926
+          },
+          {
+            "id": "i1-16-3",
+            "prediction": 1,
+            "confidence": 0.5606940984725952
+          },
+          {
+            "id": "i1-16-4",
+            "prediction": 1,
+            "confidence": 0.5317106246948242
+          },
+          {
+            "id": "i1-16-5",
+            "prediction": 1,
+            "confidence": 0.5357133746147156
+          },
+          {
+            "id": "i1-16-6",
+            "prediction": 1,
+            "confidence": 0.5559996962547302
+          },
+          {
+            "id": "i1-16-7",
+            "prediction": 1,
+            "confidence": 0.45811569690704346
+          },
+          {
+            "id": "i1-16-8",
+            "prediction": 1,
+            "confidence": 0.5593811869621277
+          },
+          {
+            "id": "i1-16-9",
+            "prediction": 1,
+            "confidence": 0.4330044090747833
+          },
+          {
+            "id": "i2-14-0",
+            "prediction": 2,
+            "confidence": 0.6893507838249207
+          },
+          {
+            "id": "i2-14-1",
+            "prediction": 2,
+            "confidence": 0.7123676538467407
+          },
+          {
+            "id": "i2-14-2",
+            "prediction": 2,
+            "confidence": 0.6940701603889465
+          },
+          {
+            "id": "i2-14-3",
+            "prediction": 2,
+            "confidence": 0.6939446330070496
+          },
+          {
+            "id": "i2-14-4",
+            "prediction": 2,
+            "confidence": 0.7052293419837952
+          },
+          {
+            "id": "i2-14-5",
+            "prediction": 2,
+            "confidence": 0.7240765690803528
+          },
+          {
+            "id": "i2-14-6",
+            "prediction": 2,
+            "confidence": 0.6934857964515686
+          },
+          {
+            "id": "i2-14-7",
+            "prediction": 2,
+            "confidence": 0.7064550518989563
+          },
+          {
+            "id": "i2-14-8",
+            "prediction": 2,
+            "confidence": 0.7018873691558838
+          },
+          {
+            "id": "i2-14-9",
+            "prediction": 2,
+            "confidence": 0.6672862768173218
+          },
+          {
+            "id": "i2-15-0",
+            "prediction": 2,
+            "confidence": 0.7679993510246277
+          },
+          {
+            "id": "i2-15-1",
+            "prediction": 2,
+            "confidence": 0.7802515625953674
+          },
+          {
+            "id": "i2-15-2",
+            "prediction": 2,
+            "confidence": 0.7352398633956909
+          },
+          {
+            "id": "i2-15-3",
+            "prediction": 2,
+            "confidence": 0.7929127812385559
+          },
+          {
+            "id": "i2-15-4",
+            "prediction": 2,
+            "confidence": 0.7402611374855042
+          },
+          {
+            "id": "i2-15-5",
+            "prediction": 2,
+            "confidence": 0.7765040993690491
+          },
+          {
+            "id": "i2-15-6",
+            "prediction": 2,
+            "confidence": 0.7751147150993347
+          },
+          {
+            "id": "i2-15-7",
+            "prediction": 2,
+            "confidence": 0.7494300603866577
+          },
+          {
+            "id": "i2-15-8",
+            "prediction": 2,
+            "confidence": 0.752312958240509
+          },
+          {
+            "id": "i2-15-9",
+            "prediction": 2,
+            "confidence": 0.7777323722839355
+          },
+          {
+            "id": "i2-16-0",
+            "prediction": 2,
+            "confidence": 0.4567122161388397
+          },
+          {
+            "id": "i2-16-1",
+            "prediction": 2,
+            "confidence": 0.4970230460166931
+          },
+          {
+            "id": "i2-16-2",
+            "prediction": 2,
+            "confidence": 0.3808279037475586
+          },
+          {
+            "id": "i2-16-3",
+            "prediction": 2,
+            "confidence": 0.5737831592559814
+          },
+          {
+            "id": "i2-16-4",
+            "prediction": 2,
+            "confidence": 0.3706643283367157
+          },
+          {
+            "id": "i2-16-5",
+            "prediction": 2,
+            "confidence": 0.46192944049835205
+          },
+          {
+            "id": "i2-16-6",
+            "prediction": 2,
+            "confidence": 0.6192432045936584
+          },
+          {
+            "id": "i2-16-7",
+            "prediction": 2,
+            "confidence": 0.49293801188468933
+          },
+          {
+            "id": "i2-16-8",
+            "prediction": 2,
+            "confidence": 0.611521303653717
+          },
+          {
+            "id": "i2-16-9",
+            "prediction": 2,
+            "confidence": 0.331041157245636
+          },
+          {
+            "id": "i3-14-0",
+            "prediction": 3,
+            "confidence": 0.8110480308532715
+          },
+          {
+            "id": "i3-14-1",
+            "prediction": 3,
+            "confidence": 0.8216668367385864
+          },
+          {
+            "id": "i3-14-2",
+            "prediction": 3,
+            "confidence": 0.7699832320213318
+          },
+          {
+            "id": "i3-14-3",
+            "prediction": 3,
+            "confidence": 0.8164699077606201
+          },
+          {
+            "id": "i3-14-4",
+            "prediction": 3,
+            "confidence": 0.8005369305610657
+          },
+          {
+            "id": "i3-14-5",
+            "prediction": 3,
+            "confidence": 0.8301005959510803
+          },
+          {
+            "id": "i3-14-6",
+            "prediction": 3,
+            "confidence": 0.8068529963493347
+          },
+          {
+            "id": "i3-14-7",
+            "prediction": 3,
+            "confidence": 0.7822554707527161
+          },
+          {
+            "id": "i3-14-8",
+            "prediction": 3,
+            "confidence": 0.7984746098518372
+          },
+          {
+            "id": "i3-14-9",
+            "prediction": 3,
+            "confidence": 0.8003395795822144
+          },
+          {
+            "id": "i3-15-0",
+            "prediction": 3,
+            "confidence": 0.6087930798530579
+          },
+          {
+            "id": "i3-15-1",
+            "prediction": 3,
+            "confidence": 0.6241633296012878
+          },
+          {
+            "id": "i3-15-2",
+            "prediction": 3,
+            "confidence": 0.7023937702178955
+          },
+          {
+            "id": "i3-15-3",
+            "prediction": 3,
+            "confidence": 0.661114513874054
+          },
+          {
+            "id": "i3-15-4",
+            "prediction": 3,
+            "confidence": 0.7329837679862976
+          },
+          {
+            "id": "i3-15-5",
+            "prediction": 3,
+            "confidence": 0.667945146560669
+          },
+          {
+            "id": "i3-15-6",
+            "prediction": 3,
+            "confidence": 0.6753705739974976
+          },
+          {
+            "id": "i3-15-7",
+            "prediction": 3,
+            "confidence": 0.6212878823280334
+          },
+          {
+            "id": "i3-15-8",
+            "prediction": 3,
+            "confidence": 0.7072447538375854
+          },
+          {
+            "id": "i3-15-9",
+            "prediction": 3,
+            "confidence": 0.6549224853515625
+          },
+          {
+            "id": "i3-16-0",
+            "prediction": 3,
+            "confidence": 0.5780044794082642
+          },
+          {
+            "id": "i3-16-1",
+            "prediction": 3,
+            "confidence": 0.7319848537445068
+          },
+          {
+            "id": "i3-16-2",
+            "prediction": 3,
+            "confidence": 0.6733622550964355
+          },
+          {
+            "id": "i3-16-3",
+            "prediction": 3,
+            "confidence": 0.7777695059776306
+          },
+          {
+            "id": "i3-16-4",
+            "prediction": 3,
+            "confidence": 0.6298471093177795
+          },
+          {
+            "id": "i3-16-5",
+            "prediction": 3,
+            "confidence": 0.6775829195976257
+          },
+          {
+            "id": "i3-16-6",
+            "prediction": 3,
+            "confidence": 0.6931247115135193
+          },
+          {
+            "id": "i3-16-7",
+            "prediction": 3,
+            "confidence": 0.7461346387863159
+          },
+          {
+            "id": "i3-16-8",
+            "prediction": 3,
+            "confidence": 0.7312831282615662
+          },
+          {
+            "id": "i3-16-9",
+            "prediction": 3,
+            "confidence": 0.6633149981498718
+          },
+          {
+            "id": "i4-14-0",
+            "prediction": 4,
+            "confidence": 0.7693910002708435
+          },
+          {
+            "id": "i4-14-1",
+            "prediction": 4,
+            "confidence": 0.7881527543067932
+          },
+          {
+            "id": "i4-14-2",
+            "prediction": 4,
+            "confidence": 0.8017995357513428
+          },
+          {
+            "id": "i4-14-3",
+            "prediction": 4,
+            "confidence": 0.7984906435012817
+          },
+          {
+            "id": "i4-14-4",
+            "prediction": 4,
+            "confidence": 0.7732129096984863
+          },
+          {
+            "id": "i4-14-5",
+            "prediction": 4,
+            "confidence": 0.7844042181968689
+          },
+          {
+            "id": "i4-14-6",
+            "prediction": 4,
+            "confidence": 0.7866215705871582
+          },
+          {
+            "id": "i4-14-7",
+            "prediction": 4,
+            "confidence": 0.8070986270904541
+          },
+          {
+            "id": "i4-14-8",
+            "prediction": 4,
+            "confidence": 0.8125908970832825
+          },
+          {
+            "id": "i4-14-9",
+            "prediction": 4,
+            "confidence": 0.7762219905853271
+          },
+          {
+            "id": "i4-15-0",
+            "prediction": 4,
+            "confidence": 0.7513343095779419
+          },
+          {
+            "id": "i4-15-1",
+            "prediction": 4,
+            "confidence": 0.7673674821853638
+          },
+          {
+            "id": "i4-15-2",
+            "prediction": 4,
+            "confidence": 0.7508922815322876
+          },
+          {
+            "id": "i4-15-3",
+            "prediction": 4,
+            "confidence": 0.77211594581604
+          },
+          {
+            "id": "i4-15-4",
+            "prediction": 4,
+            "confidence": 0.750313401222229
+          },
+          {
+            "id": "i4-15-5",
+            "prediction": 4,
+            "confidence": 0.7367294430732727
+          },
+          {
+            "id": "i4-15-6",
+            "prediction": 4,
+            "confidence": 0.7713732123374939
+          },
+          {
+            "id": "i4-15-7",
+            "prediction": 4,
+            "confidence": 0.7584324479103088
+          },
+          {
+            "id": "i4-15-8",
+            "prediction": 4,
+            "confidence": 0.7735395431518555
+          },
+          {
+            "id": "i4-15-9",
+            "prediction": 4,
+            "confidence": 0.7336142659187317
+          },
+          {
+            "id": "i4-16-0",
+            "prediction": 4,
+            "confidence": 0.8059039115905762
+          },
+          {
+            "id": "i4-16-1",
+            "prediction": 4,
+            "confidence": 0.7912687659263611
+          },
+          {
+            "id": "i4-16-2",
+            "prediction": 4,
+            "confidence": 0.8089800477027893
+          },
+          {
+            "id": "i4-16-3",
+            "prediction": 4,
+            "confidence": 0.7923286557197571
+          },
+          {
+            "id": "i4-16-4",
+            "prediction": 4,
+            "confidence": 0.7741933465003967
+          },
+          {
+            "id": "i4-16-5",
+            "prediction": 4,
+            "confidence": 0.8177276849746704
+          },
+          {
+            "id": "i4-16-6",
+            "prediction": 4,
+            "confidence": 0.8022187948226929
+          },
+          {
+            "id": "i4-16-7",
+            "prediction": 4,
+            "confidence": 0.7873941659927368
+          },
+          {
+            "id": "i4-16-8",
+            "prediction": 4,
+            "confidence": 0.7834000587463379
+          },
+          {
+            "id": "i4-16-9",
+            "prediction": 4,
+            "confidence": 0.7829586267471313
+          },
+          {
+            "id": "i5-14-0",
+            "prediction": 5,
+            "confidence": 0.5403352379798889
+          },
+          {
+            "id": "i5-14-1",
+            "prediction": 5,
+            "confidence": 0.5490301251411438
+          },
+          {
+            "id": "i5-14-2",
+            "prediction": 5,
+            "confidence": 0.545868992805481
+          },
+          {
+            "id": "i5-14-3",
+            "prediction": 5,
+            "confidence": 0.4839908480644226
+          },
+          {
+            "id": "i5-14-4",
+            "prediction": 5,
+            "confidence": 0.5410304069519043
+          },
+          {
+            "id": "i5-14-5",
+            "prediction": 5,
+            "confidence": 0.4988725185394287
+          },
+          {
+            "id": "i5-14-6",
+            "prediction": 5,
+            "confidence": 0.5179538130760193
+          },
+          {
+            "id": "i5-14-7",
+            "prediction": 5,
+            "confidence": 0.5772149562835693
+          },
+          {
+            "id": "i5-14-8",
+            "prediction": 5,
+            "confidence": 0.5320390462875366
+          },
+          {
+            "id": "i5-14-9",
+            "prediction": 5,
+            "confidence": 0.520911455154419
+          },
+          {
+            "id": "i5-15-0",
+            "prediction": 5,
+            "confidence": 0.8298859000205994
+          },
+          {
+            "id": "i5-15-1",
+            "prediction": 5,
+            "confidence": 0.8344705700874329
+          },
+          {
+            "id": "i5-15-2",
+            "prediction": 5,
+            "confidence": 0.8429543375968933
+          },
+          {
+            "id": "i5-15-3",
+            "prediction": 5,
+            "confidence": 0.8252742886543274
+          },
+          {
+            "id": "i5-15-4",
+            "prediction": 5,
+            "confidence": 0.8328132629394531
+          },
+          {
+            "id": "i5-15-5",
+            "prediction": 5,
+            "confidence": 0.8048619627952576
+          },
+          {
+            "id": "i5-15-6",
+            "prediction": 5,
+            "confidence": 0.8314206004142761
+          },
+          {
+            "id": "i5-15-7",
+            "prediction": 5,
+            "confidence": 0.8385666012763977
+          },
+          {
+            "id": "i5-15-8",
+            "prediction": 5,
+            "confidence": 0.8358119130134583
+          },
+          {
+            "id": "i5-15-9",
+            "prediction": 5,
+            "confidence": 0.8327954411506653
+          },
+          {
+            "id": "i5-16-0",
+            "prediction": 5,
+            "confidence": 0.8585628271102905
+          },
+          {
+            "id": "i5-16-1",
+            "prediction": 5,
+            "confidence": 0.8759168386459351
+          },
+          {
+            "id": "i5-16-2",
+            "prediction": 5,
+            "confidence": 0.8856684565544128
+          },
+          {
+            "id": "i5-16-3",
+            "prediction": 5,
+            "confidence": 0.879209041595459
+          },
+          {
+            "id": "i5-16-4",
+            "prediction": 5,
+            "confidence": 0.8253148794174194
+          },
+          {
+            "id": "i5-16-5",
+            "prediction": 5,
+            "confidence": 0.8943038582801819
+          },
+          {
+            "id": "i5-16-6",
+            "prediction": 5,
+            "confidence": 0.8343108296394348
+          },
+          {
+            "id": "i5-16-7",
+            "prediction": 5,
+            "confidence": 0.8881762623786926
+          },
+          {
+            "id": "i5-16-8",
+            "prediction": 5,
+            "confidence": 0.8697413206100464
+          },
+          {
+            "id": "i5-16-9",
+            "prediction": 5,
+            "confidence": 0.8775740265846252
+          },
+          {
+            "id": "i6-14-0",
+            "prediction": 6,
+            "confidence": 0.7731667757034302
+          },
+          {
+            "id": "i6-14-1",
+            "prediction": 6,
+            "confidence": 0.7349794507026672
+          },
+          {
+            "id": "i6-14-2",
+            "prediction": 6,
+            "confidence": 0.5337681174278259
+          },
+          {
+            "id": "i6-14-3",
+            "prediction": 6,
+            "confidence": 0.5697003602981567
+          },
+          {
+            "id": "i6-14-4",
+            "prediction": 6,
+            "confidence": 0.7518422603607178
+          },
+          {
+            "id": "i6-14-5",
+            "prediction": 6,
+            "confidence": 0.7429386377334595
+          },
+          {
+            "id": "i6-14-6",
+            "prediction": 6,
+            "confidence": 0.7130309343338013
+          },
+          {
+            "id": "i6-14-7",
+            "prediction": 6,
+            "confidence": 0.6874179244041443
+          },
+          {
+            "id": "i6-14-8",
+            "prediction": 6,
+            "confidence": 0.7231100797653198
+          },
+          {
+            "id": "i6-14-9",
+            "prediction": 6,
+            "confidence": 0.7336543798446655
+          },
+          {
+            "id": "i6-15-0",
+            "prediction": 6,
+            "confidence": 0.6888931393623352
+          },
+          {
+            "id": "i6-15-1",
+            "prediction": 6,
+            "confidence": 0.6762799024581909
+          },
+          {
+            "id": "i6-15-2",
+            "prediction": 6,
+            "confidence": 0.7157986760139465
+          },
+          {
+            "id": "i6-15-3",
+            "prediction": 6,
+            "confidence": 0.6622052192687988
+          },
+          {
+            "id": "i6-15-4",
+            "prediction": 6,
+            "confidence": 0.6580223441123962
+          },
+          {
+            "id": "i6-15-5",
+            "prediction": 6,
+            "confidence": 0.740558385848999
+          },
+          {
+            "id": "i6-15-6",
+            "prediction": 6,
+            "confidence": 0.48674026131629944
+          },
+          {
+            "id": "i6-15-7",
+            "prediction": 6,
+            "confidence": 0.6913951635360718
+          },
+          {
+            "id": "i6-15-8",
+            "prediction": 6,
+            "confidence": 0.6759316921234131
+          },
+          {
+            "id": "i6-15-9",
+            "prediction": 6,
+            "confidence": 0.702309250831604
+          },
+          {
+            "id": "i6-16-0",
+            "prediction": 6,
+            "confidence": 0.8071469664573669
+          },
+          {
+            "id": "i6-16-1",
+            "prediction": 6,
+            "confidence": 0.8283399939537048
+          },
+          {
+            "id": "i6-16-2",
+            "prediction": 6,
+            "confidence": 0.8600954413414001
+          },
+          {
+            "id": "i6-16-3",
+            "prediction": 6,
+            "confidence": 0.84746915102005
+          },
+          {
+            "id": "i6-16-4",
+            "prediction": 6,
+            "confidence": 0.8172608613967896
+          },
+          {
+            "id": "i6-16-5",
+            "prediction": 6,
+            "confidence": 0.8394136428833008
+          },
+          {
+            "id": "i6-16-6",
+            "prediction": 6,
+            "confidence": 0.8493279218673706
+          },
+          {
+            "id": "i6-16-7",
+            "prediction": 6,
+            "confidence": 0.8551945686340332
+          },
+          {
+            "id": "i6-16-8",
+            "prediction": 6,
+            "confidence": 0.8608654737472534
+          },
+          {
+            "id": "i6-16-9",
+            "prediction": 6,
+            "confidence": 0.8563646078109741
+          }
+        ]
+      },
+      "test": {
+        "loss": 0.4971329734438942,
+        "accuracy": 0.8761904761904762,
+        "f1": 0.8739893859908571,
+        "report": {
+          "基础查询": {
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.8,
+            "support": 30.0
+          },
+          "比较排名": {
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1-score": 0.9473684210526315,
+            "support": 30.0
+          },
+          "数值计算": {
+            "precision": 1.0,
+            "recall": 0.8666666666666667,
+            "f1-score": 0.9285714285714286,
+            "support": 30.0
+          },
+          "趋势分析": {
+            "precision": 0.875,
+            "recall": 0.7,
+            "f1-score": 0.7777777777777778,
+            "support": 30.0
+          },
+          "原文检索": {
+            "precision": 0.75,
+            "recall": 1.0,
+            "f1-score": 0.8571428571428571,
+            "support": 30.0
+          },
+          "经营分析": {
+            "precision": 0.7692307692307693,
+            "recall": 1.0,
+            "f1-score": 0.8695652173913043,
+            "support": 30.0
+          },
+          "财务概念": {
+            "precision": 0.8823529411764706,
+            "recall": 1.0,
+            "f1-score": 0.9375,
+            "support": 30.0
+          },
+          "accuracy": 0.8761904761904762,
+          "macro avg": {
+            "precision": 0.8966548157724628,
+            "recall": 0.8761904761904763,
+            "f1-score": 0.8739893859908571,
+            "support": 210.0
+          },
+          "weighted avg": {
+            "precision": 0.8966548157724628,
+            "recall": 0.8761904761904762,
+            "f1-score": 0.8739893859908571,
+            "support": 210.0
+          }
+        },
+        "matrix": [
+          [
+            20,
+            0,
+            0,
+            0,
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            27,
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            26,
+            0,
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            0,
+            9,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            30,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            30,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            30
+          ]
+        ],
+        "predictions": [
+          {
+            "id": "i0-17-0",
+            "prediction": 0,
+            "confidence": 0.8215690851211548
+          },
+          {
+            "id": "i0-17-1",
+            "prediction": 0,
+            "confidence": 0.8172013163566589
+          },
+          {
+            "id": "i0-17-2",
+            "prediction": 0,
+            "confidence": 0.8060161471366882
+          },
+          {
+            "id": "i0-17-3",
+            "prediction": 0,
+            "confidence": 0.8126025199890137
+          },
+          {
+            "id": "i0-17-4",
+            "prediction": 0,
+            "confidence": 0.789850652217865
+          },
+          {
+            "id": "i0-17-5",
+            "prediction": 0,
+            "confidence": 0.8195222616195679
+          },
+          {
+            "id": "i0-17-6",
+            "prediction": 0,
+            "confidence": 0.8129989504814148
+          },
+          {
+            "id": "i0-17-7",
+            "prediction": 0,
+            "confidence": 0.7990970611572266
+          },
+          {
+            "id": "i0-17-8",
+            "prediction": 0,
+            "confidence": 0.8157733678817749
+          },
+          {
+            "id": "i0-17-9",
+            "prediction": 0,
+            "confidence": 0.8077616691589355
+          },
+          {
+            "id": "i0-18-0",
+            "prediction": 0,
+            "confidence": 0.7385661602020264
+          },
+          {
+            "id": "i0-18-1",
+            "prediction": 0,
+            "confidence": 0.5564599633216858
+          },
+          {
+            "id": "i0-18-2",
+            "prediction": 0,
+            "confidence": 0.580356240272522
+          },
+          {
+            "id": "i0-18-3",
+            "prediction": 0,
+            "confidence": 0.5213068127632141
+          },
+          {
+            "id": "i0-18-4",
+            "prediction": 0,
+            "confidence": 0.5369596481323242
+          },
+          {
+            "id": "i0-18-5",
+            "prediction": 0,
+            "confidence": 0.6145244836807251
+          },
+          {
+            "id": "i0-18-6",
+            "prediction": 0,
+            "confidence": 0.5157102346420288
+          },
+          {
+            "id": "i0-18-7",
+            "prediction": 0,
+            "confidence": 0.6775219440460205
+          },
+          {
+            "id": "i0-18-8",
+            "prediction": 0,
+            "confidence": 0.5489782094955444
+          },
+          {
+            "id": "i0-18-9",
+            "prediction": 0,
+            "confidence": 0.41985583305358887
+          },
+          {
+            "id": "i0-19-0",
+            "prediction": 4,
+            "confidence": 0.4815082252025604
+          },
+          {
+            "id": "i0-19-1",
+            "prediction": 4,
+            "confidence": 0.4642419219017029
+          },
+          {
+            "id": "i0-19-2",
+            "prediction": 4,
+            "confidence": 0.4592524468898773
+          },
+          {
+            "id": "i0-19-3",
+            "prediction": 4,
+            "confidence": 0.4316256046295166
+          },
+          {
+            "id": "i0-19-4",
+            "prediction": 4,
+            "confidence": 0.47045522928237915
+          },
+          {
+            "id": "i0-19-5",
+            "prediction": 4,
+            "confidence": 0.43856504559516907
+          },
+          {
+            "id": "i0-19-6",
+            "prediction": 4,
+            "confidence": 0.4265887439250946
+          },
+          {
+            "id": "i0-19-7",
+            "prediction": 4,
+            "confidence": 0.3629882037639618
+          },
+          {
+            "id": "i0-19-8",
+            "prediction": 4,
+            "confidence": 0.4873438775539398
+          },
+          {
+            "id": "i0-19-9",
+            "prediction": 4,
+            "confidence": 0.4646119475364685
+          },
+          {
+            "id": "i1-17-0",
+            "prediction": 3,
+            "confidence": 0.3403295576572418
+          },
+          {
+            "id": "i1-17-1",
+            "prediction": 1,
+            "confidence": 0.39073848724365234
+          },
+          {
+            "id": "i1-17-2",
+            "prediction": 1,
+            "confidence": 0.4077644348144531
+          },
+          {
+            "id": "i1-17-3",
+            "prediction": 3,
+            "confidence": 0.3264869153499603
+          },
+          {
+            "id": "i1-17-4",
+            "prediction": 1,
+            "confidence": 0.3466791808605194
+          },
+          {
+            "id": "i1-17-5",
+            "prediction": 1,
+            "confidence": 0.32349875569343567
+          },
+          {
+            "id": "i1-17-6",
+            "prediction": 1,
+            "confidence": 0.32124456763267517
+          },
+          {
+            "id": "i1-17-7",
+            "prediction": 1,
+            "confidence": 0.35415375232696533
+          },
+          {
+            "id": "i1-17-8",
+            "prediction": 3,
+            "confidence": 0.3481724262237549
+          },
+          {
+            "id": "i1-17-9",
+            "prediction": 1,
+            "confidence": 0.4957301616668701
+          },
+          {
+            "id": "i1-18-0",
+            "prediction": 1,
+            "confidence": 0.5932567119598389
+          },
+          {
+            "id": "i1-18-1",
+            "prediction": 1,
+            "confidence": 0.6303794980049133
+          },
+          {
+            "id": "i1-18-2",
+            "prediction": 1,
+            "confidence": 0.6419842839241028
+          },
+          {
+            "id": "i1-18-3",
+            "prediction": 1,
+            "confidence": 0.5803005695343018
+          },
+          {
+            "id": "i1-18-4",
+            "prediction": 1,
+            "confidence": 0.6238517165184021
+          },
+          {
+            "id": "i1-18-5",
+            "prediction": 1,
+            "confidence": 0.6480797529220581
+          },
+          {
+            "id": "i1-18-6",
+            "prediction": 1,
+            "confidence": 0.6094857454299927
+          },
+          {
+            "id": "i1-18-7",
+            "prediction": 1,
+            "confidence": 0.6059784889221191
+          },
+          {
+            "id": "i1-18-8",
+            "prediction": 1,
+            "confidence": 0.6052101850509644
+          },
+          {
+            "id": "i1-18-9",
+            "prediction": 1,
+            "confidence": 0.5733124613761902
+          },
+          {
+            "id": "i1-19-0",
+            "prediction": 1,
+            "confidence": 0.830782949924469
+          },
+          {
+            "id": "i1-19-1",
+            "prediction": 1,
+            "confidence": 0.8082411289215088
+          },
+          {
+            "id": "i1-19-2",
+            "prediction": 1,
+            "confidence": 0.8234991431236267
+          },
+          {
+            "id": "i1-19-3",
+            "prediction": 1,
+            "confidence": 0.8183323740959167
+          },
+          {
+            "id": "i1-19-4",
+            "prediction": 1,
+            "confidence": 0.8312426805496216
+          },
+          {
+            "id": "i1-19-5",
+            "prediction": 1,
+            "confidence": 0.8236930966377258
+          },
+          {
+            "id": "i1-19-6",
+            "prediction": 1,
+            "confidence": 0.7954359650611877
+          },
+          {
+            "id": "i1-19-7",
+            "prediction": 1,
+            "confidence": 0.795047402381897
+          },
+          {
+            "id": "i1-19-8",
+            "prediction": 1,
+            "confidence": 0.8364439606666565
+          },
+          {
+            "id": "i1-19-9",
+            "prediction": 1,
+            "confidence": 0.8079811930656433
+          },
+          {
+            "id": "i2-17-0",
+            "prediction": 2,
+            "confidence": 0.629113495349884
+          },
+          {
+            "id": "i2-17-1",
+            "prediction": 2,
+            "confidence": 0.7598891258239746
+          },
+          {
+            "id": "i2-17-2",
+            "prediction": 2,
+            "confidence": 0.6626973152160645
+          },
+          {
+            "id": "i2-17-3",
+            "prediction": 2,
+            "confidence": 0.6504194140434265
+          },
+          {
+            "id": "i2-17-4",
+            "prediction": 2,
+            "confidence": 0.7309574484825134
+          },
+          {
+            "id": "i2-17-5",
+            "prediction": 2,
+            "confidence": 0.6399450302124023
+          },
+          {
+            "id": "i2-17-6",
+            "prediction": 2,
+            "confidence": 0.5744510889053345
+          },
+          {
+            "id": "i2-17-7",
+            "prediction": 2,
+            "confidence": 0.719239354133606
+          },
+          {
+            "id": "i2-17-8",
+            "prediction": 2,
+            "confidence": 0.778979480266571
+          },
+          {
+            "id": "i2-17-9",
+            "prediction": 2,
+            "confidence": 0.7663296461105347
+          },
+          {
+            "id": "i2-18-0",
+            "prediction": 2,
+            "confidence": 0.37349674105644226
+          },
+          {
+            "id": "i2-18-1",
+            "prediction": 6,
+            "confidence": 0.39598479866981506
+          },
+          {
+            "id": "i2-18-2",
+            "prediction": 2,
+            "confidence": 0.3770477771759033
+          },
+          {
+            "id": "i2-18-3",
+            "prediction": 2,
+            "confidence": 0.415769100189209
+          },
+          {
+            "id": "i2-18-4",
+            "prediction": 6,
+            "confidence": 0.396150678396225
+          },
+          {
+            "id": "i2-18-5",
+            "prediction": 6,
+            "confidence": 0.4020654857158661
+          },
+          {
+            "id": "i2-18-6",
+            "prediction": 2,
+            "confidence": 0.4396294355392456
+          },
+          {
+            "id": "i2-18-7",
+            "prediction": 6,
+            "confidence": 0.4172000586986542
+          },
+          {
+            "id": "i2-18-8",
+            "prediction": 2,
+            "confidence": 0.45522579550743103
+          },
+          {
+            "id": "i2-18-9",
+            "prediction": 2,
+            "confidence": 0.37007957696914673
+          },
+          {
+            "id": "i2-19-0",
+            "prediction": 2,
+            "confidence": 0.6742038130760193
+          },
+          {
+            "id": "i2-19-1",
+            "prediction": 2,
+            "confidence": 0.6561497449874878
+          },
+          {
+            "id": "i2-19-2",
+            "prediction": 2,
+            "confidence": 0.654132604598999
+          },
+          {
+            "id": "i2-19-3",
+            "prediction": 2,
+            "confidence": 0.6849588751792908
+          },
+          {
+            "id": "i2-19-4",
+            "prediction": 2,
+            "confidence": 0.6573398113250732
+          },
+          {
+            "id": "i2-19-5",
+            "prediction": 2,
+            "confidence": 0.4521607756614685
+          },
+          {
+            "id": "i2-19-6",
+            "prediction": 2,
+            "confidence": 0.6691946983337402
+          },
+          {
+            "id": "i2-19-7",
+            "prediction": 2,
+            "confidence": 0.6053241491317749
+          },
+          {
+            "id": "i2-19-8",
+            "prediction": 2,
+            "confidence": 0.7156988978385925
+          },
+          {
+            "id": "i2-19-9",
+            "prediction": 2,
+            "confidence": 0.6047551035881042
+          },
+          {
+            "id": "i3-17-0",
+            "prediction": 3,
+            "confidence": 0.5460199117660522
+          },
+          {
+            "id": "i3-17-1",
+            "prediction": 3,
+            "confidence": 0.5800207257270813
+          },
+          {
+            "id": "i3-17-2",
+            "prediction": 3,
+            "confidence": 0.6187261939048767
+          },
+          {
+            "id": "i3-17-3",
+            "prediction": 3,
+            "confidence": 0.6325055956840515
+          },
+          {
+            "id": "i3-17-4",
+            "prediction": 3,
+            "confidence": 0.4688601791858673
+          },
+          {
+            "id": "i3-17-5",
+            "prediction": 3,
+            "confidence": 0.49029985070228577
+          },
+          {
+            "id": "i3-17-6",
+            "prediction": 3,
+            "confidence": 0.6244345307350159
+          },
+          {
+            "id": "i3-17-7",
+            "prediction": 3,
+            "confidence": 0.6026421785354614
+          },
+          {
+            "id": "i3-17-8",
+            "prediction": 3,
+            "confidence": 0.594244658946991
+          },
+          {
+            "id": "i3-17-9",
+            "prediction": 3,
+            "confidence": 0.5811019539833069
+          },
+          {
+            "id": "i3-18-0",
+            "prediction": 3,
+            "confidence": 0.49308252334594727
+          },
+          {
+            "id": "i3-18-1",
+            "prediction": 5,
+            "confidence": 0.4077238440513611
+          },
+          {
+            "id": "i3-18-2",
+            "prediction": 5,
+            "confidence": 0.640000581741333
+          },
+          {
+            "id": "i3-18-3",
+            "prediction": 5,
+            "confidence": 0.5356775522232056
+          },
+          {
+            "id": "i3-18-4",
+            "prediction": 5,
+            "confidence": 0.49744418263435364
+          },
+          {
+            "id": "i3-18-5",
+            "prediction": 5,
+            "confidence": 0.6597892642021179
+          },
+          {
+            "id": "i3-18-6",
+            "prediction": 5,
+            "confidence": 0.6372890472412109
+          },
+          {
+            "id": "i3-18-7",
+            "prediction": 5,
+            "confidence": 0.5780683159828186
+          },
+          {
+            "id": "i3-18-8",
+            "prediction": 5,
+            "confidence": 0.5678712129592896
+          },
+          {
+            "id": "i3-18-9",
+            "prediction": 5,
+            "confidence": 0.4485993981361389
+          },
+          {
+            "id": "i3-19-0",
+            "prediction": 3,
+            "confidence": 0.744815468788147
+          },
+          {
+            "id": "i3-19-1",
+            "prediction": 3,
+            "confidence": 0.7539109587669373
+          },
+          {
+            "id": "i3-19-2",
+            "prediction": 3,
+            "confidence": 0.704430103302002
+          },
+          {
+            "id": "i3-19-3",
+            "prediction": 3,
+            "confidence": 0.7275458574295044
+          },
+          {
+            "id": "i3-19-4",
+            "prediction": 3,
+            "confidence": 0.7544800639152527
+          },
+          {
+            "id": "i3-19-5",
+            "prediction": 3,
+            "confidence": 0.7825590968132019
+          },
+          {
+            "id": "i3-19-6",
+            "prediction": 3,
+            "confidence": 0.7687453031539917
+          },
+          {
+            "id": "i3-19-7",
+            "prediction": 3,
+            "confidence": 0.7591394782066345
+          },
+          {
+            "id": "i3-19-8",
+            "prediction": 3,
+            "confidence": 0.7136833071708679
+          },
+          {
+            "id": "i3-19-9",
+            "prediction": 3,
+            "confidence": 0.7653874754905701
+          },
+          {
+            "id": "i4-17-0",
+            "prediction": 4,
+            "confidence": 0.7288557887077332
+          },
+          {
+            "id": "i4-17-1",
+            "prediction": 4,
+            "confidence": 0.7587270736694336
+          },
+          {
+            "id": "i4-17-2",
+            "prediction": 4,
+            "confidence": 0.7540229558944702
+          },
+          {
+            "id": "i4-17-3",
+            "prediction": 4,
+            "confidence": 0.7560291886329651
+          },
+          {
+            "id": "i4-17-4",
+            "prediction": 4,
+            "confidence": 0.7929936051368713
+          },
+          {
+            "id": "i4-17-5",
+            "prediction": 4,
+            "confidence": 0.7662004232406616
+          },
+          {
+            "id": "i4-17-6",
+            "prediction": 4,
+            "confidence": 0.7467244267463684
+          },
+          {
+            "id": "i4-17-7",
+            "prediction": 4,
+            "confidence": 0.7307218909263611
+          },
+          {
+            "id": "i4-17-8",
+            "prediction": 4,
+            "confidence": 0.7300209403038025
+          },
+          {
+            "id": "i4-17-9",
+            "prediction": 4,
+            "confidence": 0.736100435256958
+          },
+          {
+            "id": "i4-18-0",
+            "prediction": 4,
+            "confidence": 0.773326575756073
+          },
+          {
+            "id": "i4-18-1",
+            "prediction": 4,
+            "confidence": 0.7510992288589478
+          },
+          {
+            "id": "i4-18-2",
+            "prediction": 4,
+            "confidence": 0.7546588182449341
+          },
+          {
+            "id": "i4-18-3",
+            "prediction": 4,
+            "confidence": 0.7665187120437622
+          },
+          {
+            "id": "i4-18-4",
+            "prediction": 4,
+            "confidence": 0.7969406247138977
+          },
+          {
+            "id": "i4-18-5",
+            "prediction": 4,
+            "confidence": 0.7740792036056519
+          },
+          {
+            "id": "i4-18-6",
+            "prediction": 4,
+            "confidence": 0.6992948651313782
+          },
+          {
+            "id": "i4-18-7",
+            "prediction": 4,
+            "confidence": 0.7782493829727173
+          },
+          {
+            "id": "i4-18-8",
+            "prediction": 4,
+            "confidence": 0.7731428146362305
+          },
+          {
+            "id": "i4-18-9",
+            "prediction": 4,
+            "confidence": 0.7710833549499512
+          },
+          {
+            "id": "i4-19-0",
+            "prediction": 4,
+            "confidence": 0.5973971486091614
+          },
+          {
+            "id": "i4-19-1",
+            "prediction": 4,
+            "confidence": 0.7349451780319214
+          },
+          {
+            "id": "i4-19-2",
+            "prediction": 4,
+            "confidence": 0.5943934321403503
+          },
+          {
+            "id": "i4-19-3",
+            "prediction": 4,
+            "confidence": 0.6371523141860962
+          },
+          {
+            "id": "i4-19-4",
+            "prediction": 4,
+            "confidence": 0.5884319543838501
+          },
+          {
+            "id": "i4-19-5",
+            "prediction": 4,
+            "confidence": 0.5947449207305908
+          },
+          {
+            "id": "i4-19-6",
+            "prediction": 4,
+            "confidence": 0.7361729741096497
+          },
+          {
+            "id": "i4-19-7",
+            "prediction": 4,
+            "confidence": 0.7324802279472351
+          },
+          {
+            "id": "i4-19-8",
+            "prediction": 4,
+            "confidence": 0.6603403091430664
+          },
+          {
+            "id": "i4-19-9",
+            "prediction": 4,
+            "confidence": 0.6449841856956482
+          },
+          {
+            "id": "i5-17-0",
+            "prediction": 5,
+            "confidence": 0.9123614430427551
+          },
+          {
+            "id": "i5-17-1",
+            "prediction": 5,
+            "confidence": 0.9155855774879456
+          },
+          {
+            "id": "i5-17-2",
+            "prediction": 5,
+            "confidence": 0.9106215238571167
+          },
+          {
+            "id": "i5-17-3",
+            "prediction": 5,
+            "confidence": 0.9178908467292786
+          },
+          {
+            "id": "i5-17-4",
+            "prediction": 5,
+            "confidence": 0.9236924648284912
+          },
+          {
+            "id": "i5-17-5",
+            "prediction": 5,
+            "confidence": 0.9129871129989624
+          },
+          {
+            "id": "i5-17-6",
+            "prediction": 5,
+            "confidence": 0.9177741408348083
+          },
+          {
+            "id": "i5-17-7",
+            "prediction": 5,
+            "confidence": 0.9203797578811646
+          },
+          {
+            "id": "i5-17-8",
+            "prediction": 5,
+            "confidence": 0.9159076809883118
+          },
+          {
+            "id": "i5-17-9",
+            "prediction": 5,
+            "confidence": 0.921029806137085
+          },
+          {
+            "id": "i5-18-0",
+            "prediction": 5,
+            "confidence": 0.9017373323440552
+          },
+          {
+            "id": "i5-18-1",
+            "prediction": 5,
+            "confidence": 0.896507978439331
+          },
+          {
+            "id": "i5-18-2",
+            "prediction": 5,
+            "confidence": 0.909369170665741
+          },
+          {
+            "id": "i5-18-3",
+            "prediction": 5,
+            "confidence": 0.9067513346672058
+          },
+          {
+            "id": "i5-18-4",
+            "prediction": 5,
+            "confidence": 0.8887068629264832
+          },
+          {
+            "id": "i5-18-5",
+            "prediction": 5,
+            "confidence": 0.8970705270767212
+          },
+          {
+            "id": "i5-18-6",
+            "prediction": 5,
+            "confidence": 0.9040011167526245
+          },
+          {
+            "id": "i5-18-7",
+            "prediction": 5,
+            "confidence": 0.9027408957481384
+          },
+          {
+            "id": "i5-18-8",
+            "prediction": 5,
+            "confidence": 0.8963457942008972
+          },
+          {
+            "id": "i5-18-9",
+            "prediction": 5,
+            "confidence": 0.9048875570297241
+          },
+          {
+            "id": "i5-19-0",
+            "prediction": 5,
+            "confidence": 0.688033401966095
+          },
+          {
+            "id": "i5-19-1",
+            "prediction": 5,
+            "confidence": 0.730339527130127
+          },
+          {
+            "id": "i5-19-2",
+            "prediction": 5,
+            "confidence": 0.7519237399101257
+          },
+          {
+            "id": "i5-19-3",
+            "prediction": 5,
+            "confidence": 0.6427043676376343
+          },
+          {
+            "id": "i5-19-4",
+            "prediction": 5,
+            "confidence": 0.7363173961639404
+          },
+          {
+            "id": "i5-19-5",
+            "prediction": 5,
+            "confidence": 0.7745931148529053
+          },
+          {
+            "id": "i5-19-6",
+            "prediction": 5,
+            "confidence": 0.801997721195221
+          },
+          {
+            "id": "i5-19-7",
+            "prediction": 5,
+            "confidence": 0.7988888621330261
+          },
+          {
+            "id": "i5-19-8",
+            "prediction": 5,
+            "confidence": 0.7032359838485718
+          },
+          {
+            "id": "i5-19-9",
+            "prediction": 5,
+            "confidence": 0.7748823165893555
+          },
+          {
+            "id": "i6-17-0",
+            "prediction": 6,
+            "confidence": 0.8996247053146362
+          },
+          {
+            "id": "i6-17-1",
+            "prediction": 6,
+            "confidence": 0.8912196755409241
+          },
+          {
+            "id": "i6-17-2",
+            "prediction": 6,
+            "confidence": 0.8962605595588684
+          },
+          {
+            "id": "i6-17-3",
+            "prediction": 6,
+            "confidence": 0.8978567123413086
+          },
+          {
+            "id": "i6-17-4",
+            "prediction": 6,
+            "confidence": 0.8943984508514404
+          },
+          {
+            "id": "i6-17-5",
+            "prediction": 6,
+            "confidence": 0.9029098153114319
+          },
+          {
+            "id": "i6-17-6",
+            "prediction": 6,
+            "confidence": 0.900326669216156
+          },
+          {
+            "id": "i6-17-7",
+            "prediction": 6,
+            "confidence": 0.898052990436554
+          },
+          {
+            "id": "i6-17-8",
+            "prediction": 6,
+            "confidence": 0.8967217803001404
+          },
+          {
+            "id": "i6-17-9",
+            "prediction": 6,
+            "confidence": 0.8989362716674805
+          },
+          {
+            "id": "i6-18-0",
+            "prediction": 6,
+            "confidence": 0.8439673781394958
+          },
+          {
+            "id": "i6-18-1",
+            "prediction": 6,
+            "confidence": 0.8693955540657043
+          },
+          {
+            "id": "i6-18-2",
+            "prediction": 6,
+            "confidence": 0.8616960644721985
+          },
+          {
+            "id": "i6-18-3",
+            "prediction": 6,
+            "confidence": 0.8510755300521851
+          },
+          {
+            "id": "i6-18-4",
+            "prediction": 6,
+            "confidence": 0.8466797471046448
+          },
+          {
+            "id": "i6-18-5",
+            "prediction": 6,
+            "confidence": 0.8706672191619873
+          },
+          {
+            "id": "i6-18-6",
+            "prediction": 6,
+            "confidence": 0.8605724573135376
+          },
+          {
+            "id": "i6-18-7",
+            "prediction": 6,
+            "confidence": 0.8683694005012512
+          },
+          {
+            "id": "i6-18-8",
+            "prediction": 6,
+            "confidence": 0.8643453121185303
+          },
+          {
+            "id": "i6-18-9",
+            "prediction": 6,
+            "confidence": 0.8621355295181274
+          },
+          {
+            "id": "i6-19-0",
+            "prediction": 6,
+            "confidence": 0.8907681703567505
+          },
+          {
+            "id": "i6-19-1",
+            "prediction": 6,
+            "confidence": 0.8975814580917358
+          },
+          {
+            "id": "i6-19-2",
+            "prediction": 6,
+            "confidence": 0.8734301328659058
+          },
+          {
+            "id": "i6-19-3",
+            "prediction": 6,
+            "confidence": 0.8859847187995911
+          },
+          {
+            "id": "i6-19-4",
+            "prediction": 6,
+            "confidence": 0.8889353275299072
+          },
+          {
+            "id": "i6-19-5",
+            "prediction": 6,
+            "confidence": 0.8990979194641113
+          },
+          {
+            "id": "i6-19-6",
+            "prediction": 6,
+            "confidence": 0.8946346640586853
+          },
+          {
+            "id": "i6-19-7",
+            "prediction": 6,
+            "confidence": 0.8872841596603394
+          },
+          {
+            "id": "i6-19-8",
+            "prediction": 6,
+            "confidence": 0.8918349146842957
+          },
+          {
+            "id": "i6-19-9",
+            "prediction": 6,
+            "confidence": 0.8937208652496338
+          }
+        ]
+      },
+      "seconds": 20.679710626602173
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+[
+  {
+    "category": "跨年趋势",
+    "question": "画出恒瑞医药2023年至2025年各年合并营业收入折线图，亿元，保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "恒瑞医药",
+          "code": "600276",
+          "year": 2023,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "22819784741.31",
+          "page": 147,
+          "sha": "4fe601137654acbb46898486bb61501678ba952426e66e7b0efbbd8fa48639cc",
+          "raw": "22,819,784,741.31",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2023 年度"
+        },
+        {
+          "company": "恒瑞医药",
+          "code": "600276",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "27984605342.06",
+          "page": 146,
+          "sha": "7fad40fef23755f81ce5322f45483ea257ef026ebf1f7f5655c8d5998d7049fc",
+          "raw": "27,984,605,342.06",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024 年度"
+        },
+        {
+          "company": "恒瑞医药",
+          "code": "600276",
+          "year": 2025,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "31629416193.83",
+          "page": 135,
+          "sha": "fae80e2d132f5b6f2bfbb8bcdfd40e1267edb91d689389d63c8e291b0856ace6",
+          "raw": "31,629,416,193.83",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2025 年度"
+        }
+      ],
+      "values": [
+        "228.20",
+        "279.85",
+        "316.29"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "chart": true
+    },
+    "id": "generalization-005"
+  },
+  {
+    "category": "跨年趋势",
+    "question": "画出顺丰控股2023年至2025年各年合并营业收入折线图，亿元，保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "顺丰控股",
+          "code": "002352",
+          "year": 2023,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "258409403000",
+          "page": 14,
+          "sha": "f6b8df37483caf043756a4c06249d99b994cae0157ed797a1344229091411a5c",
+          "raw": "258,409,403",
+          "raw_unit": "千元",
+          "row": "营业收入",
+          "column": "2023年"
+        },
+        {
+          "company": "顺丰控股",
+          "code": "002352",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "284420059000",
+          "page": 15,
+          "sha": "e17ec642bafcdade70524523a6fdda031d75accf57c034d96a3595933645025d",
+          "raw": "284,420,059",
+          "raw_unit": "千元",
+          "row": "营业收入",
+          "column": "2024年"
+        },
+        {
+          "company": "顺丰控股",
+          "code": "002352",
+          "year": 2025,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "308226647000",
+          "page": 14,
+          "sha": "240c05b80783bc350ba9fedf22487bc4ed0e370ccd3943ed6c2736de06050ae2",
+          "raw": "308,226,647",
+          "raw_unit": "千元",
+          "row": "营业收入",
+          "column": "2025年"
+        }
+      ],
+      "values": [
+        "2584.09",
+        "2844.20",
+        "3082.27"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "chart": true
+    },
+    "id": "generalization-010"
+  },
+  {
+    "category": "跨年趋势",
+    "question": "画出中国联通2023年至2025年各年合并营业收入折线图，亿元，保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国联通",
+          "code": "600050",
+          "year": 2023,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "372596794135",
+          "page": 84,
+          "sha": "744478c65f5194900185e52fc9f4b7b26905dd30331e6bd1cad175e91c53ca52",
+          "raw": "372,596,794,135",
+          "raw_unit": "元",
+          "row": "一、营业收入",
+          "column": "2023年度\n合并"
+        },
+        {
+          "company": "中国联通",
+          "code": "600050",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "389589219642",
+          "page": 7,
+          "sha": "7042aab8d1bd3b1583c216e7757d107c7db627d5284854eb18def52434c44d8b",
+          "raw": "389, 589, 219, 642",
+          "raw_unit": "元",
+          "row": "营业收入",
+          "column": "2024年"
+        },
+        {
+          "company": "中国联通",
+          "code": "600050",
+          "year": 2025,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "392222880560",
+          "page": 7,
+          "sha": "f13c0ee26f35fa8d3486c0464f372dd6189c6f591e36dc38c3110c89d4638c4b",
+          "raw": "392,222,880,560",
+          "raw_unit": "元",
+          "row": "营业收入",
+          "column": "2025年"
+        }
+      ],
+      "values": [
+        "3725.97",
+        "3895.89",
+        "3922.23"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "chart": true
+    },
+    "id": "generalization-015"
+  },
+  {
+    "category": "跨年趋势",
+    "question": "画出金山办公2023年至2025年各年合并营业收入折线图，亿元，保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "金山办公",
+          "code": "688111",
+          "year": 2023,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "4555968287.39",
+          "page": 7,
+          "sha": "e07701bbf871a58308efc05126c25377e37f8cc917fbec6ab52530c557829dce",
+          "raw": "4, 555, 968, 287. 39",
+          "raw_unit": "元",
+          "row": "营业收入",
+          "column": "2023 年"
+        },
+        {
+          "company": "金山办公",
+          "code": "688111",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "5120838798.82",
+          "page": 130,
+          "sha": "168fb9dcaaedb27756391912837ddb96098726829305d251a8f8bd64ee908848",
+          "raw": "5, 120, 838, 798. 82",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024 年度"
+        },
+        {
+          "company": "金山办公",
+          "code": "688111",
+          "year": 2025,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "5928744673.06",
+          "page": 109,
+          "sha": "bf6ade124527896edb1c1be6af04a7d6b4c0eb964de42a96a77db7dbc6cee281",
+          "raw": "5,928,744,673.06",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2025 年度"
+        }
+      ],
+      "values": [
+        "45.56",
+        "51.21",
+        "59.29"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "chart": true
+    },
+    "id": "generalization-020"
+  },
+  {
+    "category": "跨年趋势",
+    "question": "画出宝钢股份2023年至2025年各年合并营业收入折线图，亿元，保留两位小数。",
+    "group": null,
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "宝钢股份",
+          "code": "600019",
+          "year": 2023,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "344500428314.62",
+          "page": 123,
+          "sha": "2bd0a79214c24e45b43d5c64cd8bbc5b114c0fd727811b8865b5b3656f22db04",
+          "raw": "344, 500, 428, 314. 62",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2023 年度"
+        },
+        {
+          "company": "宝钢股份",
+          "code": "600019",
+          "year": 2024,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "322115845919.76",
+          "page": 118,
+          "sha": "0f607360d5977d9ede8ade0fc4c9de176545b04c30ec269059dd7754b4ebebaa",
+          "raw": "322,115,845,919.76",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024年度"
+        },
+        {
+          "company": "宝钢股份",
+          "code": "600019",
+          "year": 2025,
+          "period": "FY",
+          "metric": "operating_revenue",
+          "yuan": "317507793966.66",
+          "page": 97,
+          "sha": "9d910b7b6a78fe2ccae1345c8651ca2e592d83b04bc2705f51d611ec0e1545a8",
+          "raw": "317, 507, 793, 966. 66",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2025年度"
+        }
+      ],
+      "values": [
+        "3445.00",
+        "3221.16",
+        "3175.08"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false,
+      "chart": true
+    },
+    "id": "generalization-025"
+  }
+]

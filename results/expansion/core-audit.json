@@ -1,0 +1,422 @@
+[
+  {
+    "stock_code": "600276",
+    "year": 2023,
+    "metric": "operating_revenue",
+    "status": "verified",
+    "value": "22819784741.31"
+  },
+  {
+    "stock_code": "600276",
+    "year": 2023,
+    "metric": "attributable_net_profit",
+    "status": "verified",
+    "value": "4302435930.05"
+  },
+  {
+    "stock_code": "600276",
+    "year": 2023,
+    "metric": "operating_cash_flow",
+    "status": "verified",
+    "value": "7643665074.52"
+  },
+  {
+    "stock_code": "600276",
+    "year": 2023,
+    "metric": "total_assets",
+    "status": "verified",
+    "value": "43784506635.76"
+  },
+  {
+    "stock_code": "600276",
+    "year": 2024,
+    "metric": "operating_revenue",
+    "status": "verified",
+    "value": "27984605342.06"
+  },
+  {
+    "stock_code": "600276",
+    "year": 2024,
+    "metric": "attributable_net_profit",
+    "status": "verified",
+    "value": "6336527014.75"
+  },
+  {
+    "stock_code": "600276",
+    "year": 2024,
+    "metric": "operating_cash_flow",
+    "status": "verified",
+    "value": "7422753038.71"
+  },
+  {
+    "stock_code": "600276",
+    "year": 2024,
+    "metric": "total_assets",
+    "status": "verified",
+    "value": "50135645304.10"
+  },
+  {
+    "stock_code": "600276",
+    "year": 2025,
+    "metric": "operating_revenue",
+    "status": "verified",
+    "value": "31629416193.83"
+  },
+  {
+    "stock_code": "600276",
+    "year": 2025,
+    "metric": "attributable_net_profit",
+    "status": "verified",
+    "value": "7711054811.98"
+  },
+  {
+    "stock_code": "600276",
+    "year": 2025,
+    "metric": "operating_cash_flow",
+    "status": "verified",
+    "value": "11235378130.63"
+  },
+  {
+    "stock_code": "600276",
+    "year": 2025,
+    "metric": "total_assets",
+    "status": "verified",
+    "value": "69867315773.74"
+  },
+  {
+    "stock_code": "002352",
+    "year": 2023,
+    "metric": "operating_revenue",
+    "status": "verified",
+    "value": "258409403000"
+  },
+  {
+    "stock_code": "002352",
+    "year": 2023,
+    "metric": "attributable_net_profit",
+    "status": "verified",
+    "value": "8234493000"
+  },
+  {
+    "stock_code": "002352",
+    "year": 2023,
+    "metric": "total_assets",
+    "status": "verified",
+    "value": "221490655000"
+  },
+  {
+    "stock_code": "002352",
+    "year": 2023,
+    "metric": "operating_cash_flow",
+    "status": "verified",
+    "value": "26569819000"
+  },
+  {
+    "stock_code": "002352",
+    "year": 2024,
+    "metric": "operating_revenue",
+    "status": "verified",
+    "value": "284420059000"
+  },
+  {
+    "stock_code": "002352",
+    "year": 2024,
+    "metric": "attributable_net_profit",
+    "status": "verified",
+    "value": "10170427000"
+  },
+  {
+    "stock_code": "002352",
+    "year": 2024,
+    "metric": "total_assets",
+    "status": "verified",
+    "value": "213824213000"
+  },
+  {
+    "stock_code": "002352",
+    "year": 2024,
+    "metric": "operating_cash_flow",
+    "status": "verified",
+    "value": "32186373000"
+  },
+  {
+    "stock_code": "002352",
+    "year": 2025,
+    "metric": "operating_revenue",
+    "status": "verified",
+    "value": "308226647000"
+  },
+  {
+    "stock_code": "002352",
+    "year": 2025,
+    "metric": "attributable_net_profit",
+    "status": "verified",
+    "value": "11117216000"
+  },
+  {
+    "stock_code": "002352",
+    "year": 2025,
+    "metric": "total_assets",
+    "status": "verified",
+    "value": "216469037000"
+  },
+  {
+    "stock_code": "002352",
+    "year": 2025,
+    "metric": "operating_cash_flow",
+    "status": "verified",
+    "value": "27555275000"
+  },
+  {
+    "stock_code": "600050",
+    "year": 2023,
+    "metric": "operating_revenue",
+    "status": "verified",
+    "value": "372596794135"
+  },
+  {
+    "stock_code": "600050",
+    "year": 2023,
+    "metric": "attributable_net_profit",
+    "status": "verified",
+    "value": "8172679256"
+  },
+  {
+    "stock_code": "600050",
+    "year": 2023,
+    "metric": "operating_cash_flow",
+    "status": "verified",
+    "value": "104341628980"
+  },
+  {
+    "stock_code": "600050",
+    "year": 2023,
+    "metric": "total_assets",
+    "status": "verified",
+    "value": "662844796563"
+  },
+  {
+    "stock_code": "600050",
+    "year": 2024,
+    "metric": "operating_revenue",
+    "status": "verified",
+    "value": "389589219642"
+  },
+  {
+    "stock_code": "600050",
+    "year": 2024,
+    "metric": "attributable_net_profit",
+    "status": "verified",
+    "value": "9029899018"
+  },
+  {
+    "stock_code": "600050",
+    "year": 2024,
+    "metric": "operating_cash_flow",
+    "status": "verified",
+    "value": "91255016708"
+  },
+  {
+    "stock_code": "600050",
+    "year": 2024,
+    "metric": "total_assets",
+    "status": "verified",
+    "value": "672836701609"
+  },
+  {
+    "stock_code": "600050",
+    "year": 2025,
+    "metric": "operating_revenue",
+    "status": "verified",
+    "value": "392222880560"
+  },
+  {
+    "stock_code": "600050",
+    "year": 2025,
+    "metric": "attributable_net_profit",
+    "status": "verified",
+    "value": "9126662570"
+  },
+  {
+    "stock_code": "600050",
+    "year": 2025,
+    "metric": "operating_cash_flow",
+    "status": "verified",
+    "value": "91410552538"
+  },
+  {
+    "stock_code": "600050",
+    "year": 2025,
+    "metric": "total_assets",
+    "status": "verified",
+    "value": "671056308815"
+  },
+  {
+    "stock_code": "688111",
+    "year": 2023,
+    "metric": "operating_revenue",
+    "status": "verified",
+    "value": "4555968287.39"
+  },
+  {
+    "stock_code": "688111",
+    "year": 2023,
+    "metric": "attributable_net_profit",
+    "status": "verified",
+    "value": "1317737042.69"
+  },
+  {
+    "stock_code": "688111",
+    "year": 2023,
+    "metric": "operating_cash_flow",
+    "status": "verified",
+    "value": "2057547079.30"
+  },
+  {
+    "stock_code": "688111",
+    "year": 2023,
+    "metric": "total_assets",
+    "status": "verified",
+    "value": "13974021307.95"
+  },
+  {
+    "stock_code": "688111",
+    "year": 2024,
+    "metric": "operating_revenue",
+    "status": "verified",
+    "value": "5120838798.82"
+  },
+  {
+    "stock_code": "688111",
+    "year": 2024,
+    "metric": "attributable_net_profit",
+    "status": "verified",
+    "value": "1645080509.02"
+  },
+  {
+    "stock_code": "688111",
+    "year": 2024,
+    "metric": "operating_cash_flow",
+    "status": "verified",
+    "value": "2195573981.93"
+  },
+  {
+    "stock_code": "688111",
+    "year": 2024,
+    "metric": "total_assets",
+    "status": "verified",
+    "value": "15912888756.23"
+  },
+  {
+    "stock_code": "688111",
+    "year": 2025,
+    "metric": "operating_revenue",
+    "status": "verified",
+    "value": "5928744673.06"
+  },
+  {
+    "stock_code": "688111",
+    "year": 2025,
+    "metric": "attributable_net_profit",
+    "status": "verified",
+    "value": "1836468727.81"
+  },
+  {
+    "stock_code": "688111",
+    "year": 2025,
+    "metric": "total_assets",
+    "status": "verified",
+    "value": "18155801690.14"
+  },
+  {
+    "stock_code": "688111",
+    "year": 2025,
+    "metric": "operating_cash_flow",
+    "status": "verified",
+    "value": "2501503094.95"
+  },
+  {
+    "stock_code": "600019",
+    "year": 2023,
+    "metric": "operating_revenue",
+    "status": "verified",
+    "value": "344500428314.62"
+  },
+  {
+    "stock_code": "600019",
+    "year": 2023,
+    "metric": "attributable_net_profit",
+    "status": "verified",
+    "value": "11944052177.22"
+  },
+  {
+    "stock_code": "600019",
+    "year": 2023,
+    "metric": "operating_cash_flow",
+    "status": "verified",
+    "value": "25302147693.51"
+  },
+  {
+    "stock_code": "600019",
+    "year": 2023,
+    "metric": "total_assets",
+    "status": "verified",
+    "value": "376051483588.01"
+  },
+  {
+    "stock_code": "600019",
+    "year": 2024,
+    "metric": "operating_revenue",
+    "status": "verified",
+    "value": "322115845919.76"
+  },
+  {
+    "stock_code": "600019",
+    "year": 2024,
+    "metric": "attributable_net_profit",
+    "status": "verified",
+    "value": "7361925588.60"
+  },
+  {
+    "stock_code": "600019",
+    "year": 2024,
+    "metric": "operating_cash_flow",
+    "status": "verified",
+    "value": "27735926936.12"
+  },
+  {
+    "stock_code": "600019",
+    "year": 2024,
+    "metric": "total_assets",
+    "status": "verified",
+    "value": "364873528314.28"
+  },
+  {
+    "stock_code": "600019",
+    "year": 2025,
+    "metric": "operating_revenue",
+    "status": "verified",
+    "value": "317507793966.66"
+  },
+  {
+    "stock_code": "600019",
+    "year": 2025,
+    "metric": "attributable_net_profit",
+    "status": "verified",
+    "value": "10346000000"
+  },
+  {
+    "stock_code": "600019",
+    "year": 2025,
+    "metric": "operating_cash_flow",
+    "status": "verified",
+    "value": "33597182967.75"
+  },
+  {
+    "stock_code": "600019",
+    "year": 2025,
+    "metric": "total_assets",
+    "status": "verified",
+    "value": "363020038344.87"
+  }
+]

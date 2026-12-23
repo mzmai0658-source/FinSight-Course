@@ -1,0 +1,88 @@
+<svg width="1188" height="385" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="full" viewBox="0 0 1188 385">
+<rect width="1188" height="385" x="0" y="0" fill="#fff"></rect>
+<path d="M594 210.595L574.5937 224.6945L582.0062 247.508L605.9938 247.508L613.4063 224.6945L594 210.595L594 231ZM594 169.785L535.7811 212.0835L558.0187 280.524L629.9813 280.524L652.2189 212.0835L594 169.785L594 190.19L632.8126 218.389L617.9875 264.016L570.0125 264.016L555.1874 218.389L594 190.19ZM594 128.975L496.9685 199.4725L534.0312 313.54L653.9688 313.54L691.0315 199.4725L594 128.975L594 149.38L671.6252 205.778L641.975 297.032L546.025 297.032L516.3748 205.778L594 149.38Z" fill="rgb(234,237,245)" fill-opacity="0.5" class="zr1-cls-10"></path>
+<path d="M594 190.19L555.1874 218.389L570.0125 264.016L617.9875 264.016L632.8126 218.389L594 190.19L594 210.595L613.4063 224.6945L605.9938 247.508L582.0062 247.508L574.5937 224.6945L594 210.595ZM594 149.38L516.3748 205.778L546.025 297.032L641.975 297.032L671.6252 205.778L594 149.38L594 169.785L652.2189 212.0835L629.9813 280.524L558.0187 280.524L535.7811 212.0835L594 169.785Z" fill="rgb(255,255,255)" fill-opacity="0" class="zr1-cls-10"></path>
+<path d="M594 231M594 210.595L574.5937 224.6945L582.0062 247.508L605.9938 247.508L613.4063 224.6945L594 210.595M594 190.19L555.1874 218.389L570.0125 264.016L617.9875 264.016L632.8126 218.389L594 190.19M594 169.785L535.7811 212.0835L558.0187 280.524L629.9813 280.524L652.2189 212.0835L594 169.785M594 149.38L516.3748 205.778L546.025 297.032L641.975 297.032L671.6252 205.778L594 149.38M594 128.975L496.9685 199.4725L534.0312 313.54L653.9688 313.54L691.0315 199.4725L594 128.975" fill="none" stroke="#dbdee4" class="zr1-cls-10"></path>
+<path d="M594.5 231L594.5 128.975" fill="none" stroke="#cfd2d7" stroke-linecap="round" class="zr1-cls-10"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" y="-6" transform="translate(594 113.975)" fill="#54555a">初评</text>
+<path d="M594 231L496.9685 199.4725" fill="none" stroke="#cfd2d7" stroke-linecap="round" class="zr1-cls-10"></path>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(482.7026 194.8373)" fill="#54555a">数值</text>
+<path d="M594 231L534.0312 313.54" fill="none" stroke="#cfd2d7" stroke-linecap="round" class="zr1-cls-10"></path>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(525.2144 325.6752)" fill="#54555a">引用</text>
+<path d="M594 231L653.9688 313.54" fill="none" stroke="#cfd2d7" stroke-linecap="round" class="zr1-cls-10"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(662.7856 325.6752)" fill="#54555a">上下文</text>
+<path d="M594 231L691.0315 199.4725" fill="none" stroke="#cfd2d7" stroke-linecap="round" class="zr1-cls-10"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(705.2974 194.8373)" fill="#54555a">拒答</text>
+<polyline points="594 214 579.9 226.4 594 231 594 231 691 199.5 594 214" fill="none" stroke="#2456c1" stroke-width="2" stroke-linejoin="round" class="zr1-cls-11"></polyline>
+<polyline points="594 159.6 518.1 206.3 568.9 265.5 642 297 691 199.5 594 159.6" fill="none" stroke="#13a082" stroke-width="2" stroke-linejoin="round" class="zr1-cls-11"></polyline>
+<polyline points="594 140.9 509.3 203.5 540.6 304.5 594 231 691 199.5 594 140.9" fill="none" stroke="#df8726" stroke-width="2" stroke-linejoin="round" class="zr1-cls-11"></polyline>
+<polyline points="594 130.7 498.7 200 535.1 312.1 654 313.5 691 199.5 594 130.7" fill="none" stroke="#8265c3" stroke-width="2" stroke-linejoin="round" class="zr1-cls-11"></polyline>
+<path d="M1 0A1 1 0 1 1 1 -0.0001" transform="matrix(4,0,0,4,594,213.9618)" fill="#2456c1" class="zr1-cls-12"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.0001" transform="matrix(4,0,0,4,579.9304,226.4285)" fill="#2456c1" class="zr1-cls-12"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.0001" transform="matrix(4,0,0,4,594,231)" fill="#2456c1" class="zr1-cls-12"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.0001" transform="matrix(4,0,0,4,594,231)" fill="#2456c1" class="zr1-cls-12"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.0001" transform="matrix(4,0,0,4,691.0315,199.4725)" fill="#2456c1" class="zr1-cls-12"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.0001" transform="matrix(4,0,0,4,594,159.5825)" fill="#13a082" class="zr1-cls-13"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.0001" transform="matrix(4,0,0,4,518.1213,206.3455)" fill="#13a082" class="zr1-cls-13"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.0001" transform="matrix(4,0,0,4,568.933,265.5017)" fill="#13a082" class="zr1-cls-13"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.0001" transform="matrix(4,0,0,4,641.975,297.032)" fill="#13a082" class="zr1-cls-13"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.0001" transform="matrix(4,0,0,4,691.0315,199.4725)" fill="#13a082" class="zr1-cls-13"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.0001" transform="matrix(4,0,0,4,594,140.9119)" fill="#df8726" class="zr1-cls-14"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.0001" transform="matrix(4,0,0,4,509.2915,203.4765)" fill="#df8726" class="zr1-cls-14"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.0001" transform="matrix(4,0,0,4,540.5678,304.5431)" fill="#df8726" class="zr1-cls-14"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.0001" transform="matrix(4,0,0,4,594,231)" fill="#df8726" class="zr1-cls-14"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.0001" transform="matrix(4,0,0,4,691.0315,199.4725)" fill="#df8726" class="zr1-cls-14"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.0001" transform="matrix(4,0,0,4,594,130.7094)" fill="#8265c3" class="zr1-cls-15"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.0001" transform="matrix(4,0,0,4,498.715,200.04)" fill="#8265c3" class="zr1-cls-15"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.0001" transform="matrix(4,0,0,4,535.1106,312.0542)" fill="#8265c3" class="zr1-cls-15"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.0001" transform="matrix(4,0,0,4,653.9688,313.54)" fill="#8265c3" class="zr1-cls-15"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.0001" transform="matrix(4,0,0,4,691.0315,199.4725)" fill="#8265c3" class="zr1-cls-15"></path>
+<path d="M-5 -5.5l187.1406 0l0 25l-187.1406 0Z" transform="translate(505.4297 62.5)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#b7b9be" stroke-width="0" class="zr1-cls-10"></path>
+<path d="M3.5 0L21.5 0A3.5 3.5 0 0 1 25 3.5L25 10.5A3.5 3.5 0 0 1 21.5 14L3.5 14A3.5 3.5 0 0 1 0 10.5L0 3.5A3.5 3.5 0 0 1 3.5 0Z" transform="translate(505.4297 62.5)" fill="#2456c1" class="zr1-cls-10"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" x="30" y="7" transform="translate(505.4297 62.5)" fill="#54555a">A</text>
+<path d="M0 0l38.4434 0l0 14l-38.4434 0Z" transform="translate(505.4297 62.5)" fill="none" class="zr1-cls-16"></path>
+<path d="M3.5 0L21.5 0A3.5 3.5 0 0 1 25 3.5L25 10.5A3.5 3.5 0 0 1 21.5 14L3.5 14A3.5 3.5 0 0 1 0 10.5L0 3.5A3.5 3.5 0 0 1 3.5 0Z" transform="translate(551.873 62.5)" fill="#13a082" class="zr1-cls-10"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" x="30" y="7" transform="translate(551.873 62.5)" fill="#54555a">B</text>
+<path d="M0 0l37.5293 0l0 14l-37.5293 0Z" transform="translate(551.873 62.5)" fill="none" class="zr1-cls-16"></path>
+<path d="M3.5 0L21.5 0A3.5 3.5 0 0 1 25 3.5L25 10.5A3.5 3.5 0 0 1 21.5 14L3.5 14A3.5 3.5 0 0 1 0 10.5L0 3.5A3.5 3.5 0 0 1 3.5 0Z" transform="translate(597.4023 62.5)" fill="#df8726" class="zr1-cls-10"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" x="30" y="7" transform="translate(597.4023 62.5)" fill="#54555a">C</text>
+<path d="M0 0l38.0273 0l0 14l-38.0273 0Z" transform="translate(597.4023 62.5)" fill="none" class="zr1-cls-16"></path>
+<path d="M3.5 0L21.5 0A3.5 3.5 0 0 1 25 3.5L25 10.5A3.5 3.5 0 0 1 21.5 14L3.5 14A3.5 3.5 0 0 1 0 10.5L0 3.5A3.5 3.5 0 0 1 3.5 0Z" transform="translate(643.4297 62.5)" fill="#8265c3" class="zr1-cls-10"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" x="30" y="7" transform="translate(643.4297 62.5)" fill="#54555a">D</text>
+<path d="M0 0l39.1406 0l0 14l-39.1406 0Z" transform="translate(643.4297 62.5)" fill="none" class="zr1-cls-16"></path>
+<path d="M-5 -5l1183 0l0 51l-1183 0Z" transform="translate(5 5)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#3c3c41" stroke-width="0" class="zr1-cls-10"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:15px;font-family:Microsoft YaHei;font-weight:bold;" y="7.5" transform="translate(5 5)" fill="#14294a">能力雷达图</text>
+<path d="M0 25l1173 0l0 16l-1173 0Z" transform="translate(5 5)" fill="none" class="zr1-cls-10"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:11px;font-family:Microsoft YaHei;" xml:space="preserve" y="33" transform="translate(5 5)" fill="#86878c">n=240 · course-base-v1 · deepseek-flash · T=0 · 2026/12/14 22:29:20</text>
+<style ><![CDATA[
+.zr1-cls-10:hover {
+pointer-events:none;
+}
+.zr1-cls-11:hover {
+cursor:pointer;
+}
+.zr1-cls-12:hover {
+cursor:pointer;
+fill:rgba(39,94,212,1);
+}
+.zr1-cls-13:hover {
+cursor:pointer;
+fill:rgba(20,176,143,1);
+}
+.zr1-cls-14:hover {
+cursor:pointer;
+fill:rgba(245,148,41,1);
+}
+.zr1-cls-15:hover {
+cursor:pointer;
+fill:rgba(143,111,214,1);
+}
+.zr1-cls-16:hover {
+cursor:pointer;
+fill:rgba(0,0,0,0);
+}
+
+]]>
+
+</style>
+</svg>

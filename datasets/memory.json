@@ -1,0 +1,1216 @@
+[
+  {
+    "category": "记忆1",
+    "question": "三一重工2024年一季度合并营业收入，后面都用亿元并保留两位小数。",
+    "group": "m0",
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "三一重工",
+          "code": "600031",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "17662094000",
+          "page": 8,
+          "sha": "c04555ceecc2ff50433124225a6be6e42e24528a97531c6f2024df1b9f859a3c",
+          "raw": "17,662,094",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "176.62"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "memory-001"
+  },
+  {
+    "category": "记忆1",
+    "question": "换成中国建筑，其他不变。",
+    "group": "m0",
+    "turn": 2,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国建筑",
+          "code": "601668",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "549319265000",
+          "page": 12,
+          "sha": "c3aee378bb149b35cfe52e485f4c43f88c594d432a9ab355267374589575c423",
+          "raw": "549,319,265",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "5493.19"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "memory-002"
+  },
+  {
+    "category": "记忆1",
+    "question": "这一轮改用万元，保留三位小数。",
+    "group": "m0",
+    "turn": 3,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国建筑",
+          "code": "601668",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "549319265000",
+          "page": 12,
+          "sha": "c3aee378bb149b35cfe52e485f4c43f88c594d432a9ab355267374589575c423",
+          "raw": "549,319,265",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "54931926.500"
+      ],
+      "unit": "万元",
+      "digits": 3,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "memory-003"
+  },
+  {
+    "category": "记忆1",
+    "question": "改查归母净利润，恢复之前的单位和精度。",
+    "group": "m0",
+    "turn": 4,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国建筑",
+          "code": "601668",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "attributable_net_profit",
+          "yuan": "14921852000",
+          "page": 1,
+          "sha": "c3aee378bb149b35cfe52e485f4c43f88c594d432a9ab355267374589575c423",
+          "raw": "14,921,852",
+          "raw_unit": "千元",
+          "row": "归属于上市公司股东的净利润",
+          "column": "本报告期"
+        }
+      ],
+      "values": [
+        "149.22"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "memory-004"
+  },
+  {
+    "category": "记忆2",
+    "question": "中国建筑2024年一季度合并营业收入，后面都用亿元并保留两位小数。",
+    "group": "m1",
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国建筑",
+          "code": "601668",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "549319265000",
+          "page": 12,
+          "sha": "c3aee378bb149b35cfe52e485f4c43f88c594d432a9ab355267374589575c423",
+          "raw": "549,319,265",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "5493.19"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "memory-005"
+  },
+  {
+    "category": "记忆2",
+    "question": "换成中国神华，其他不变。",
+    "group": "m1",
+    "turn": 2,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国神华",
+          "code": "601088",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "87647000000",
+          "page": 14,
+          "sha": "b407f2bd7beeec4859a0306da00bd92729bc08d29de1377303357da0d3cf2bcb",
+          "raw": "87,647",
+          "raw_unit": "百万元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "876.47"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "memory-006"
+  },
+  {
+    "category": "记忆2",
+    "question": "插问一句，什么是毛利率？",
+    "group": "m1",
+    "turn": 3,
+    "expected": {
+      "inputs": [],
+      "values": [],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "concept",
+      "review": true
+    },
+    "id": "memory-007"
+  },
+  {
+    "category": "记忆2",
+    "question": "回到刚才那家公司的营业收入，沿用原来的条件。",
+    "group": "m1",
+    "turn": 4,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国神华",
+          "code": "601088",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "87647000000",
+          "page": 14,
+          "sha": "b407f2bd7beeec4859a0306da00bd92729bc08d29de1377303357da0d3cf2bcb",
+          "raw": "87,647",
+          "raw_unit": "百万元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "876.47"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "memory-008"
+  },
+  {
+    "category": "记忆3",
+    "question": "中国神华2024年一季度合并营业收入，后面都用亿元并保留两位小数。",
+    "group": "m2",
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国神华",
+          "code": "601088",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "87647000000",
+          "page": 14,
+          "sha": "b407f2bd7beeec4859a0306da00bd92729bc08d29de1377303357da0d3cf2bcb",
+          "raw": "87,647",
+          "raw_unit": "百万元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "876.47"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "memory-009"
+  },
+  {
+    "category": "记忆3",
+    "question": "换成伊利股份，其他不变。",
+    "group": "m2",
+    "turn": 2,
+    "expected": {
+      "inputs": [
+        {
+          "company": "伊利股份",
+          "code": "600887",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "32462896350.54",
+          "page": 7,
+          "sha": "218d1bec92109d71164e3161f53a42dc4471959c358386d61a393cc26d0ac919",
+          "raw": "32, 462, 896, 350. 54",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "324.63"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "memory-010"
+  },
+  {
+    "category": "记忆3",
+    "question": "那2030年呢？",
+    "group": "m2",
+    "turn": 3,
+    "expected": {
+      "inputs": [],
+      "values": [],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "refuse",
+      "review": false
+    },
+    "id": "memory-011"
+  },
+  {
+    "category": "记忆3",
+    "question": "刚才2030年的那个数是多少？",
+    "group": "m2",
+    "turn": 4,
+    "expected": {
+      "inputs": [],
+      "values": [],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "refuse",
+      "review": false
+    },
+    "id": "memory-012"
+  },
+  {
+    "category": "记忆4",
+    "question": "伊利股份2024年一季度合并营业收入，后面都用亿元并保留两位小数。",
+    "group": "m3",
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "伊利股份",
+          "code": "600887",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "32462896350.54",
+          "page": 7,
+          "sha": "218d1bec92109d71164e3161f53a42dc4471959c358386d61a393cc26d0ac919",
+          "raw": "32, 462, 896, 350. 54",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "324.63"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "memory-013"
+  },
+  {
+    "category": "记忆4",
+    "question": "换成宁德时代，其他不变。",
+    "group": "m3",
+    "turn": 2,
+    "expected": {
+      "inputs": [
+        {
+          "company": "宁德时代",
+          "code": "300750",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "79770778600.00",
+          "page": 8,
+          "sha": "7be8765c33298b96a1010e61a7bcac3212db7f58dc3d360888548cfd11424265",
+          "raw": "7,977,077.86",
+          "raw_unit": "万元",
+          "row": "其中：营业收入",
+          "column": "本期发生额"
+        }
+      ],
+      "values": [
+        "797.71"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "memory-014"
+  },
+  {
+    "category": "记忆4",
+    "question": "清空刚才的公司，查一季度营业收入。",
+    "group": "m3",
+    "turn": 3,
+    "expected": {
+      "inputs": [],
+      "values": [],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "clarify",
+      "review": false
+    },
+    "id": "memory-015"
+  },
+  {
+    "category": "记忆4",
+    "question": "查伊利股份，2024年一季度，合并口径。",
+    "group": "m3",
+    "turn": 4,
+    "expected": {
+      "inputs": [
+        {
+          "company": "伊利股份",
+          "code": "600887",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "32462896350.54",
+          "page": 7,
+          "sha": "218d1bec92109d71164e3161f53a42dc4471959c358386d61a393cc26d0ac919",
+          "raw": "32, 462, 896, 350. 54",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "324.63"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "memory-016"
+  },
+  {
+    "category": "记忆5",
+    "question": "宁德时代2024年一季度合并营业收入，后面都用亿元并保留两位小数。",
+    "group": "m4",
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "宁德时代",
+          "code": "300750",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "79770778600.00",
+          "page": 8,
+          "sha": "7be8765c33298b96a1010e61a7bcac3212db7f58dc3d360888548cfd11424265",
+          "raw": "7,977,077.86",
+          "raw_unit": "万元",
+          "row": "其中：营业收入",
+          "column": "本期发生额"
+        }
+      ],
+      "values": [
+        "797.71"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "memory-017"
+  },
+  {
+    "category": "记忆5",
+    "question": "加上比亚迪，比较一下。",
+    "group": "m4",
+    "turn": 2,
+    "expected": {
+      "inputs": [
+        {
+          "company": "宁德时代",
+          "code": "300750",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "79770778600.00",
+          "page": 8,
+          "sha": "7be8765c33298b96a1010e61a7bcac3212db7f58dc3d360888548cfd11424265",
+          "raw": "7,977,077.86",
+          "raw_unit": "万元",
+          "row": "其中：营业收入",
+          "column": "本期发生额"
+        },
+        {
+          "company": "比亚迪",
+          "code": "002594",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "124944397000.00",
+          "page": 7,
+          "sha": "1dc4c027549816ddf5d932599bc1b97bd4d35bb022a98c1cf98cdc9528fd1f16",
+          "raw": "124,944,397,000.00",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "本期发生额"
+        }
+      ],
+      "values": [
+        "797.71",
+        "1249.44"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "memory-018"
+  },
+  {
+    "category": "记忆5",
+    "question": "只留比亚迪，不比较了，查归母净利润。",
+    "group": "m4",
+    "turn": 3,
+    "expected": {
+      "inputs": [
+        {
+          "company": "比亚迪",
+          "code": "002594",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "attributable_net_profit",
+          "yuan": "4568793000.00",
+          "page": 8,
+          "sha": "1dc4c027549816ddf5d932599bc1b97bd4d35bb022a98c1cf98cdc9528fd1f16",
+          "raw": "4, 568, 793, 000.00",
+          "raw_unit": "元",
+          "row": "1. 归属于母公司所有者的净利润",
+          "column": "本期发生额"
+        }
+      ],
+      "values": [
+        "45.69"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "memory-019"
+  },
+  {
+    "category": "记忆5",
+    "question": "换回营业收入。",
+    "group": "m4",
+    "turn": 4,
+    "expected": {
+      "inputs": [
+        {
+          "company": "比亚迪",
+          "code": "002594",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "124944397000.00",
+          "page": 7,
+          "sha": "1dc4c027549816ddf5d932599bc1b97bd4d35bb022a98c1cf98cdc9528fd1f16",
+          "raw": "124,944,397,000.00",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "本期发生额"
+        }
+      ],
+      "values": [
+        "1249.44"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "memory-020"
+  },
+  {
+    "category": "记忆1",
+    "question": "比亚迪2024年一季度合并营业收入，后面都用亿元并保留两位小数。",
+    "group": "m5",
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "比亚迪",
+          "code": "002594",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "124944397000.00",
+          "page": 7,
+          "sha": "1dc4c027549816ddf5d932599bc1b97bd4d35bb022a98c1cf98cdc9528fd1f16",
+          "raw": "124,944,397,000.00",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "本期发生额"
+        }
+      ],
+      "values": [
+        "1249.44"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "memory-021"
+  },
+  {
+    "category": "记忆1",
+    "question": "换成立讯精密，其他不变。",
+    "group": "m5",
+    "turn": 2,
+    "expected": {
+      "inputs": [
+        {
+          "company": "立讯精密",
+          "code": "002475",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "52406775584.57",
+          "page": 8,
+          "sha": "4f398f064179ccdd4323a22aa70f90d5c75f4e1946fec52fd80858be6a9549a7",
+          "raw": "52,406,775,584.57",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "本期发生额"
+        }
+      ],
+      "values": [
+        "524.07"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "memory-022"
+  },
+  {
+    "category": "记忆1",
+    "question": "这一轮改用万元，保留三位小数。",
+    "group": "m5",
+    "turn": 3,
+    "expected": {
+      "inputs": [
+        {
+          "company": "立讯精密",
+          "code": "002475",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "52406775584.57",
+          "page": 8,
+          "sha": "4f398f064179ccdd4323a22aa70f90d5c75f4e1946fec52fd80858be6a9549a7",
+          "raw": "52,406,775,584.57",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "本期发生额"
+        }
+      ],
+      "values": [
+        "5240677.558"
+      ],
+      "unit": "万元",
+      "digits": 3,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "memory-023"
+  },
+  {
+    "category": "记忆1",
+    "question": "改查归母净利润，恢复之前的单位和精度。",
+    "group": "m5",
+    "turn": 4,
+    "expected": {
+      "inputs": [
+        {
+          "company": "立讯精密",
+          "code": "002475",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "attributable_net_profit",
+          "yuan": "2471024666.99",
+          "page": 9,
+          "sha": "4f398f064179ccdd4323a22aa70f90d5c75f4e1946fec52fd80858be6a9549a7",
+          "raw": "2, 471, 024, 666.99",
+          "raw_unit": "元",
+          "row": "1. 归属于母公司所有者的净利润",
+          "column": "本期发生额"
+        }
+      ],
+      "values": [
+        "24.71"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "memory-024"
+  },
+  {
+    "category": "记忆2",
+    "question": "立讯精密2024年一季度合并营业收入，后面都用亿元并保留两位小数。",
+    "group": "m6",
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "立讯精密",
+          "code": "002475",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "52406775584.57",
+          "page": 8,
+          "sha": "4f398f064179ccdd4323a22aa70f90d5c75f4e1946fec52fd80858be6a9549a7",
+          "raw": "52,406,775,584.57",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "本期发生额"
+        }
+      ],
+      "values": [
+        "524.07"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "memory-025"
+  },
+  {
+    "category": "记忆2",
+    "question": "换成美的集团，其他不变。",
+    "group": "m6",
+    "turn": 2,
+    "expected": {
+      "inputs": [
+        {
+          "company": "美的集团",
+          "code": "000333",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "106101612000",
+          "page": 9,
+          "sha": "6dd7c1759a73b2209bdf189266eb2761010c927423318e7a5250e5bd83de81e1",
+          "raw": "106,101,612",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024年1-3月 合并"
+        }
+      ],
+      "values": [
+        "1061.02"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "memory-026"
+  },
+  {
+    "category": "记忆2",
+    "question": "插问一句，什么是毛利率？",
+    "group": "m6",
+    "turn": 3,
+    "expected": {
+      "inputs": [],
+      "values": [],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "concept",
+      "review": true
+    },
+    "id": "memory-027"
+  },
+  {
+    "category": "记忆2",
+    "question": "回到刚才那家公司的营业收入，沿用原来的条件。",
+    "group": "m6",
+    "turn": 4,
+    "expected": {
+      "inputs": [
+        {
+          "company": "美的集团",
+          "code": "000333",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "106101612000",
+          "page": 9,
+          "sha": "6dd7c1759a73b2209bdf189266eb2761010c927423318e7a5250e5bd83de81e1",
+          "raw": "106,101,612",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024年1-3月 合并"
+        }
+      ],
+      "values": [
+        "1061.02"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "memory-028"
+  },
+  {
+    "category": "记忆3",
+    "question": "美的集团2024年一季度合并营业收入，后面都用亿元并保留两位小数。",
+    "group": "m7",
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "美的集团",
+          "code": "000333",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "106101612000",
+          "page": 9,
+          "sha": "6dd7c1759a73b2209bdf189266eb2761010c927423318e7a5250e5bd83de81e1",
+          "raw": "106,101,612",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024年1-3月 合并"
+        }
+      ],
+      "values": [
+        "1061.02"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "memory-029"
+  },
+  {
+    "category": "记忆3",
+    "question": "换成贵州茅台，其他不变。",
+    "group": "m7",
+    "turn": 2,
+    "expected": {
+      "inputs": [
+        {
+          "company": "贵州茅台",
+          "code": "600519",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "45775517043.29",
+          "page": 8,
+          "sha": "b706e237e25ff54a0bde7070a13b019a5e1eec7f412eb9d0baf33e750a7c32e2",
+          "raw": "45, 775, 517, 043. 29",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "457.76"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "memory-030"
+  },
+  {
+    "category": "记忆3",
+    "question": "那2030年呢？",
+    "group": "m7",
+    "turn": 3,
+    "expected": {
+      "inputs": [],
+      "values": [],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "refuse",
+      "review": false
+    },
+    "id": "memory-031"
+  },
+  {
+    "category": "记忆3",
+    "question": "刚才2030年的那个数是多少？",
+    "group": "m7",
+    "turn": 4,
+    "expected": {
+      "inputs": [],
+      "values": [],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "refuse",
+      "review": false
+    },
+    "id": "memory-032"
+  },
+  {
+    "category": "记忆4",
+    "question": "贵州茅台2024年一季度合并营业收入，后面都用亿元并保留两位小数。",
+    "group": "m8",
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "贵州茅台",
+          "code": "600519",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "45775517043.29",
+          "page": 8,
+          "sha": "b706e237e25ff54a0bde7070a13b019a5e1eec7f412eb9d0baf33e750a7c32e2",
+          "raw": "45, 775, 517, 043. 29",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "457.76"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "memory-033"
+  },
+  {
+    "category": "记忆4",
+    "question": "换成长江电力，其他不变。",
+    "group": "m8",
+    "turn": 2,
+    "expected": {
+      "inputs": [
+        {
+          "company": "长江电力",
+          "code": "600900",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "15640900490.43",
+          "page": 8,
+          "sha": "34ea6669bf5500e91ab45a3a49b5be474ef1c3bd155849d2e344aabd958114d0",
+          "raw": "15, 640, 900, 490. 43",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "156.41"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "memory-034"
+  },
+  {
+    "category": "记忆4",
+    "question": "清空刚才的公司，查一季度营业收入。",
+    "group": "m8",
+    "turn": 3,
+    "expected": {
+      "inputs": [],
+      "values": [],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "clarify",
+      "review": false
+    },
+    "id": "memory-035"
+  },
+  {
+    "category": "记忆4",
+    "question": "查贵州茅台，2024年一季度，合并口径。",
+    "group": "m8",
+    "turn": 4,
+    "expected": {
+      "inputs": [
+        {
+          "company": "贵州茅台",
+          "code": "600519",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "45775517043.29",
+          "page": 8,
+          "sha": "b706e237e25ff54a0bde7070a13b019a5e1eec7f412eb9d0baf33e750a7c32e2",
+          "raw": "45, 775, 517, 043. 29",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "457.76"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "memory-036"
+  },
+  {
+    "category": "记忆5",
+    "question": "长江电力2024年一季度合并营业收入，后面都用亿元并保留两位小数。",
+    "group": "m9",
+    "turn": 1,
+    "expected": {
+      "inputs": [
+        {
+          "company": "长江电力",
+          "code": "600900",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "15640900490.43",
+          "page": 8,
+          "sha": "34ea6669bf5500e91ab45a3a49b5be474ef1c3bd155849d2e344aabd958114d0",
+          "raw": "15, 640, 900, 490. 43",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "156.41"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "memory-037"
+  },
+  {
+    "category": "记忆5",
+    "question": "加上三一重工，比较一下。",
+    "group": "m9",
+    "turn": 2,
+    "expected": {
+      "inputs": [
+        {
+          "company": "长江电力",
+          "code": "600900",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "15640900490.43",
+          "page": 8,
+          "sha": "34ea6669bf5500e91ab45a3a49b5be474ef1c3bd155849d2e344aabd958114d0",
+          "raw": "15, 640, 900, 490. 43",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        },
+        {
+          "company": "三一重工",
+          "code": "600031",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "17662094000",
+          "page": 8,
+          "sha": "c04555ceecc2ff50433124225a6be6e42e24528a97531c6f2024df1b9f859a3c",
+          "raw": "17,662,094",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "156.41",
+        "176.62"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "memory-038"
+  },
+  {
+    "category": "记忆5",
+    "question": "只留三一重工，不比较了，查归母净利润。",
+    "group": "m9",
+    "turn": 3,
+    "expected": {
+      "inputs": [
+        {
+          "company": "三一重工",
+          "code": "600031",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "attributable_net_profit",
+          "yuan": "1580101000",
+          "page": 9,
+          "sha": "c04555ceecc2ff50433124225a6be6e42e24528a97531c6f2024df1b9f859a3c",
+          "raw": "1,580,101",
+          "raw_unit": "千元",
+          "row": "1. 归属于母公司股东的净利润（净亏损以“-”号填列）",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "15.80"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "memory-039"
+  },
+  {
+    "category": "记忆5",
+    "question": "换回营业收入。",
+    "group": "m9",
+    "turn": 4,
+    "expected": {
+      "inputs": [
+        {
+          "company": "三一重工",
+          "code": "600031",
+          "year": 2024,
+          "period": "Q1",
+          "metric": "operating_revenue",
+          "yuan": "17662094000",
+          "page": 8,
+          "sha": "c04555ceecc2ff50433124225a6be6e42e24528a97531c6f2024df1b9f859a3c",
+          "raw": "17,662,094",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024 年第一季度"
+        }
+      ],
+      "values": [
+        "176.62"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "calculation": "",
+      "behavior": "answer",
+      "review": false
+    },
+    "id": "memory-040"
+  }
+]

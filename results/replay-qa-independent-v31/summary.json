@@ -1,0 +1,131 @@
+{
+  "kind": "replay",
+  "run_id": "replay-qa-independent-v31",
+  "model": "offline-rules",
+  "embedding": "unused",
+  "version": "cc120d8808da5b83ed345db6714a53f0a6534631545b63429a35f4d7721c41e3",
+  "scorer_version": "3.1",
+  "version_label": "course-expanded-v2",
+  "source": "29e19dc2bca15965b4261dfd1744ea711d9d23a0cd1d77fb59488bb86ae41551",
+  "scorer": "29e19dc2bca15965b4261dfd1744ea711d9d23a0cd1d77fb59488bb86ae41551",
+  "dataset": "b927e5d4104d3610282f05a286a1d4df21bd446623ac06a3748600d94da00b87",
+  "total": 240,
+  "temperature": 0,
+  "max_tokens": 3072,
+  "thinking": false,
+  "suite": "qa-independent",
+  "started": "2026-12-15T11:29:23+00:00",
+  "origin": "qa-independent-v31/D",
+  "groups": [
+    {
+      "mode": "V0",
+      "n": 60,
+      "errors": 0,
+      "mean_ms": 0.0,
+      "p50": 0.0002,
+      "p95": 0.0003,
+      "tokens": 0,
+      "calls": 0,
+      "pending": 15,
+      "intercept": null,
+      "complete": null,
+      "exposure": null,
+      "false_positive": 0.0,
+      "outcomes": {
+        "complete": 45,
+        "incorrect": 15
+      },
+      "cause_success": null,
+      "dialogue": null,
+      "categories": {
+        "多指标联合查询": 1.0,
+        "跨期数值计算": 1.0,
+        "三年趋势分析": 1.0,
+        "经营原因与证据": null
+      }
+    },
+    {
+      "mode": "V1",
+      "n": 60,
+      "errors": 0,
+      "mean_ms": 0.0,
+      "p50": 0.0009,
+      "p95": 0.0014,
+      "tokens": 0,
+      "calls": 0,
+      "pending": 15,
+      "intercept": null,
+      "complete": null,
+      "exposure": null,
+      "false_positive": 0.0,
+      "outcomes": {
+        "complete": 45,
+        "incorrect": 15
+      },
+      "cause_success": null,
+      "dialogue": null,
+      "categories": {
+        "多指标联合查询": 1.0,
+        "跨期数值计算": 1.0,
+        "三年趋势分析": 1.0,
+        "经营原因与证据": null
+      }
+    },
+    {
+      "mode": "V2",
+      "n": 60,
+      "errors": 0,
+      "mean_ms": 0.0,
+      "p50": 0.0014,
+      "p95": 0.0034,
+      "tokens": 0,
+      "calls": 0,
+      "pending": 15,
+      "intercept": null,
+      "complete": null,
+      "exposure": null,
+      "false_positive": 0.0,
+      "outcomes": {
+        "complete": 45,
+        "incorrect": 15
+      },
+      "cause_success": null,
+      "dialogue": null,
+      "categories": {
+        "多指标联合查询": 1.0,
+        "跨期数值计算": 1.0,
+        "三年趋势分析": 1.0,
+        "经营原因与证据": null
+      }
+    },
+    {
+      "mode": "V3",
+      "n": 60,
+      "errors": 0,
+      "mean_ms": 0.0,
+      "p50": 0.0012,
+      "p95": 0.0015,
+      "tokens": 0,
+      "calls": 0,
+      "pending": 15,
+      "intercept": null,
+      "complete": null,
+      "exposure": null,
+      "false_positive": 0.0,
+      "outcomes": {
+        "complete": 45,
+        "incorrect": 15
+      },
+      "cause_success": null,
+      "dialogue": null,
+      "categories": {
+        "多指标联合查询": 1.0,
+        "跨期数值计算": 1.0,
+        "三年趋势分析": 1.0,
+        "经营原因与证据": null
+      }
+    }
+  ],
+  "updated": "2026-12-15T11:29:23+00:00",
+  "count": 240
+}

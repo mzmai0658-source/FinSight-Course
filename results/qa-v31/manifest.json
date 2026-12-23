@@ -1,0 +1,17 @@
+{
+  "kind": "qa",
+  "run_id": "qa-v31",
+  "model": "deepseek-flash",
+  "embedding": "text-embedding-v4",
+  "version": "caaa851bfac89f33498e0c8c4569582214a048b45c05dc49a173090889202b6a",
+  "scorer_version": "3.1",
+  "version_label": "course-base-v1",
+  "source": "c7282a75a673b72bd02813cf6b5b8c4bd82831c7e1d28c8604bc38a743e6d4c5",
+  "scorer": "37f5ecef8e64dfb42a241cc70b75eea16b1e4606a6e8a9f2d8cc7259e9f8d3e3",
+  "dataset": "74b57e0d665019d1e966a0617af1df4659c189aed50d19158c5fb4833c5ff881",
+  "total": 240,
+  "temperature": 0,
+  "max_tokens": 3072,
+  "thinking": false,
+  "started": "2026-12-15T11:05:27+00:00"
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "retrieval-001",
+    "gold_exact_rank": 60,
+    "min_norm": 0.9999998768198266,
+    "max_norm": 1.0000001425147276,
+    "hnsw_exact_top10_overlap": 10,
+    "cosine_document_refresh": 0.9999984592875705,
+    "embedding_requests": 2
+  },
+  {
+    "id": "retrieval-002",
+    "gold_exact_rank": 113,
+    "min_norm": 0.9999998768198266,
+    "max_norm": 1.0000001425147276,
+    "hnsw_exact_top10_overlap": 10,
+    "cosine_document_refresh": 0.9999983548647955,
+    "embedding_requests": 2
+  },
+  {
+    "id": "retrieval-003",
+    "gold_exact_rank": 85,
+    "min_norm": 0.9999998768198266,
+    "max_norm": 1.0000001425147276,
+    "hnsw_exact_top10_overlap": 10,
+    "cosine_document_refresh": 0.9999979254268346,
+    "embedding_requests": 2
+  }
+]

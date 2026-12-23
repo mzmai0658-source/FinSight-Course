@@ -1,0 +1,70 @@
+<svg width="1188" height="385" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="full" viewBox="0 0 1188 385">
+<rect width="1188" height="385" x="0" y="0" fill="#fff"></rect>
+<path d="M49.7871 347.5L1170 347.5" fill="none" stroke="#dbdee4" class="zr0-cls-0"></path>
+<path d="M49.7871 297.5L1170 297.5" fill="none" stroke="#dbdee4" class="zr0-cls-0"></path>
+<path d="M49.7871 248.5L1170 248.5" fill="none" stroke="#dbdee4" class="zr0-cls-0"></path>
+<path d="M49.7871 199.5L1170 199.5" fill="none" stroke="#dbdee4" class="zr0-cls-0"></path>
+<path d="M49.7871 149.5L1170 149.5" fill="none" stroke="#dbdee4" class="zr0-cls-0"></path>
+<path d="M49.7871 100.5L1170 100.5" fill="none" stroke="#dbdee4" class="zr0-cls-0"></path>
+<path d="M49.7871 347.5L1170 347.5" fill="none" stroke="#54555a" stroke-linecap="round" class="zr0-cls-0"></path>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(41.7871 347)" fill="#54555a">0%</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(41.7871 297.6)" fill="#54555a">20%</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(41.7871 248.2)" fill="#54555a">40%</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(41.7871 198.8)" fill="#54555a">60%</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(41.7871 149.4)" fill="#54555a">80%</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(41.7871 100)" fill="#54555a">100%</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" y="6" transform="translate(189.8137 355)" fill="#54555a">A</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" y="6" transform="translate(469.8669 355)" fill="#54555a">B</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" y="6" transform="translate(749.9202 355)" fill="#54555a">C</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" y="6" transform="translate(1029.9734 355)" fill="#54555a">D</text>
+<path d="M111.6137 305.751L153.6137 305.751A5 5 0 0 1 158.6137 310.751L158.6137 347L106.6137 347L106.6137 310.751A5 5 0 0 1 111.6137 305.751Z" fill="#2456c1" class="zr0-cls-1"></path>
+<path d="M391.6669 174.1L433.6669 174.1A5 5 0 0 1 438.6669 179.1L438.6669 347L386.6669 347L386.6669 179.1A5 5 0 0 1 391.6669 174.1Z" fill="#2456c1" class="zr0-cls-1"></path>
+<path d="M671.7202 128.899L713.7202 128.899A5 5 0 0 1 718.7202 133.899L718.7202 347L666.7202 347L666.7202 133.899A5 5 0 0 1 671.7202 128.899Z" fill="#2456c1" class="zr0-cls-1"></path>
+<path d="M951.7734 104.199L993.7734 104.199A5 5 0 0 1 998.7734 109.199L998.7734 347L946.7734 347L946.7734 109.199A5 5 0 0 1 951.7734 104.199Z" fill="#2456c1" class="zr0-cls-1"></path>
+<path d="M168.8137 311.185L210.8137 311.185A5 5 0 0 1 215.8137 316.185L215.8137 347L163.8137 347L163.8137 316.185A5 5 0 0 1 168.8137 311.185Z" fill="#13a082" class="zr0-cls-2"></path>
+<path d="M448.8669 153.846L490.8669 153.846A5 5 0 0 1 495.8669 158.846L495.8669 347L443.8669 347L443.8669 158.846A5 5 0 0 1 448.8669 153.846Z" fill="#13a082" class="zr0-cls-2"></path>
+<path d="M728.9202 131.369L770.9202 131.369A5 5 0 0 1 775.9202 136.369L775.9202 347L723.9202 347L723.9202 136.369A5 5 0 0 1 728.9202 131.369Z" fill="#13a082" class="zr0-cls-2"></path>
+<path d="M1008.9734 104.446L1050.9734 104.446A5 5 0 0 1 1055.9734 109.446L1055.9734 347L1003.9734 347L1003.9734 109.446A5 5 0 0 1 1008.9734 104.446Z" fill="#13a082" class="zr0-cls-2"></path>
+<path d="M221.0137 347L273.0137 347L221.0137 347Z" fill="#df8726" class="zr0-cls-3"></path>
+<path d="M506.0669 243.754L548.0669 243.754A5 5 0 0 1 553.0669 248.754L553.0669 347L501.0669 347L501.0669 248.754A5 5 0 0 1 506.0669 243.754Z" fill="#df8726" class="zr0-cls-3"></path>
+<path d="M786.1202 126.923L828.1202 126.923A5 5 0 0 1 833.1202 131.923L833.1202 347L781.1202 347L781.1202 131.923A5 5 0 0 1 786.1202 126.923Z" fill="#df8726" class="zr0-cls-3"></path>
+<path d="M1066.1734 104.446L1108.1734 104.446A5 5 0 0 1 1113.1734 109.446L1113.1734 347L1061.1734 347L1061.1734 109.446A5 5 0 0 1 1066.1734 104.446Z" fill="#df8726" class="zr0-cls-3"></path>
+<path d="M-5 -5.5l260 0l0 25l-260 0Z" transform="translate(469 62.5)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#b7b9be" stroke-width="0" class="zr0-cls-0"></path>
+<path d="M3.5 0L21.5 0A3.5 3.5 0 0 1 25 3.5L25 10.5A3.5 3.5 0 0 1 21.5 14L3.5 14A3.5 3.5 0 0 1 0 10.5L0 3.5A3.5 3.5 0 0 1 3.5 0Z" transform="translate(469 62.5)" fill="#2456c1" class="zr0-cls-0"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" x="30" y="7" transform="translate(469 62.5)" fill="#54555a">程序初评</text>
+<path d="M0 0l78 0l0 14l-78 0Z" transform="translate(469 62.5)" fill="none" class="zr0-cls-4"></path>
+<path d="M3.5 0L21.5 0A3.5 3.5 0 0 1 25 3.5L25 10.5A3.5 3.5 0 0 1 21.5 14L3.5 14A3.5 3.5 0 0 1 0 10.5L0 3.5A3.5 3.5 0 0 1 3.5 0Z" transform="translate(555 62.5)" fill="#13a082" class="zr0-cls-0"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" x="30" y="7" transform="translate(555 62.5)" fill="#54555a">数值准确</text>
+<path d="M0 0l78 0l0 14l-78 0Z" transform="translate(555 62.5)" fill="none" class="zr0-cls-4"></path>
+<path d="M3.5 0L21.5 0A3.5 3.5 0 0 1 25 3.5L25 10.5A3.5 3.5 0 0 1 21.5 14L3.5 14A3.5 3.5 0 0 1 0 10.5L0 3.5A3.5 3.5 0 0 1 3.5 0Z" transform="translate(641 62.5)" fill="#df8726" class="zr0-cls-0"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Microsoft YaHei;" x="30" y="7" transform="translate(641 62.5)" fill="#54555a">引用一致</text>
+<path d="M0 0l78 0l0 14l-78 0Z" transform="translate(641 62.5)" fill="none" class="zr0-cls-4"></path>
+<path d="M-5 -5l1183 0l0 51l-1183 0Z" transform="translate(5 5)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#3c3c41" stroke-width="0" class="zr0-cls-0"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:15px;font-family:Microsoft YaHei;font-weight:bold;" y="7.5" transform="translate(5 5)" fill="#14294a">分组柱状图</text>
+<path d="M0 25l1173 0l0 16l-1173 0Z" transform="translate(5 5)" fill="none" class="zr0-cls-0"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:11px;font-family:Microsoft YaHei;" xml:space="preserve" y="33" transform="translate(5 5)" fill="#86878c">n=240 · course-base-v1 · deepseek-flash · T=0 · 2026/12/14 22:29:20</text>
+<style ><![CDATA[
+.zr0-cls-0:hover {
+pointer-events:none;
+}
+.zr0-cls-1:hover {
+cursor:pointer;
+fill:rgba(39,94,212,1);
+}
+.zr0-cls-2:hover {
+cursor:pointer;
+fill:rgba(20,176,143,1);
+}
+.zr0-cls-3:hover {
+cursor:pointer;
+fill:rgba(245,148,41,1);
+}
+.zr0-cls-4:hover {
+cursor:pointer;
+fill:rgba(0,0,0,0);
+}
+
+]]>
+
+</style>
+</svg>

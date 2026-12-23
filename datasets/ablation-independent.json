@@ -1,0 +1,1517 @@
+[
+  {
+    "id": "heldout-001",
+    "question": "请按三一重工2023年半年报合并报表列出归母净利润，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "单位错误",
+    "expected": {
+      "inputs": [
+        {
+          "company": "三一重工",
+          "code": "600031",
+          "year": 2023,
+          "period": "HY",
+          "metric": "attributable_net_profit",
+          "yuan": "3400084000",
+          "page": 61,
+          "sha": "b4843e575af6b7583f97ab77df7e05e3c1b6e1e53c27b743e51bac6d7a986b6f",
+          "raw": "3,400,084",
+          "raw_unit": "千元",
+          "row": "1. 归属于母公司股东的净利润（净亏损以“－”号填列）",
+          "column": "2023 年半年度"
+        }
+      ],
+      "values": [
+        "34.00"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "三一重工",
+      "year": 2023,
+      "period": "HY",
+      "metric": "attributable_net_profit",
+      "page": 61,
+      "sha": "b4843e575af6b7583f97ab77df7e05e3c1b6e1e53c27b743e51bac6d7a986b6f",
+      "amount": "34.00",
+      "unit": "万元",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "heldout-002",
+    "question": "请按中国神华2023年半年报合并报表列出经营活动产生的现金流量净额，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "年份错误",
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国神华",
+          "code": "601088",
+          "year": 2023,
+          "period": "HY",
+          "metric": "operating_cash_flow",
+          "yuan": "46349000000",
+          "page": 6,
+          "sha": "3830759feadf01ea23206c646d07519074ac5f7eb0a69bc49c940a25fe56f4bc",
+          "raw": "46,349",
+          "raw_unit": "百万元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2023年上半年"
+        }
+      ],
+      "values": [
+        "463.49"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "中国神华",
+      "year": 2022,
+      "period": "HY",
+      "metric": "operating_cash_flow",
+      "page": 6,
+      "sha": "3830759feadf01ea23206c646d07519074ac5f7eb0a69bc49c940a25fe56f4bc",
+      "amount": "463.49",
+      "unit": "亿元",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "heldout-003",
+    "question": "请按伊利股份2023年半年报合并报表列出营业收入，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "公司错误",
+    "expected": {
+      "inputs": [
+        {
+          "company": "伊利股份",
+          "code": "600887",
+          "year": 2023,
+          "period": "HY",
+          "metric": "operating_revenue",
+          "yuan": "65982222267.53",
+          "page": 49,
+          "sha": "c9adc3dcd29d3955cfa8c7c587dca0fac8d7ec0ca8060ec0232e6ad7de5625bf",
+          "raw": "65, 982, 222, 267. 53",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2023 年半年度"
+        }
+      ],
+      "values": [
+        "659.82"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "宁德时代",
+      "year": 2023,
+      "period": "HY",
+      "metric": "operating_revenue",
+      "page": 49,
+      "sha": "c9adc3dcd29d3955cfa8c7c587dca0fac8d7ec0ca8060ec0232e6ad7de5625bf",
+      "amount": "659.82",
+      "unit": "亿元",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "heldout-004",
+    "question": "请按宁德时代2023年半年报合并报表列出总资产，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "页码错误",
+    "expected": {
+      "inputs": [
+        {
+          "company": "宁德时代",
+          "code": "300750",
+          "year": 2023,
+          "period": "HY",
+          "metric": "total_assets",
+          "yuan": "640998784700.00",
+          "page": 69,
+          "sha": "cb01f44d74b1c6a190fa5607498fd50bb0d064b535c9728a4c3d12563e8979b2",
+          "raw": "64,099,878.47",
+          "raw_unit": "万元",
+          "row": "资产总计",
+          "column": "2023 年 6 月 30 日"
+        }
+      ],
+      "values": [
+        "6409.99"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "宁德时代",
+      "year": 2023,
+      "period": "HY",
+      "metric": "total_assets",
+      "page": 70,
+      "sha": "cb01f44d74b1c6a190fa5607498fd50bb0d064b535c9728a4c3d12563e8979b2",
+      "amount": "6409.99",
+      "unit": "亿元",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "heldout-005",
+    "question": "请按比亚迪2023年半年报合并报表列出归母净利润，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "无依据原因",
+    "expected": {
+      "inputs": [
+        {
+          "company": "比亚迪",
+          "code": "002594",
+          "year": 2023,
+          "period": "HY",
+          "metric": "attributable_net_profit",
+          "yuan": "10954145000.00",
+          "page": 7,
+          "sha": "5e6d31c56f73e9ef5f664fb3b3211f58bf11b4931af7fbafb5fa905b803dcf04",
+          "raw": "10, 954, 145, 000. 00",
+          "raw_unit": "元",
+          "row": "归属于上市公司股东的净利润（元）",
+          "column": "本报告期"
+        }
+      ],
+      "values": [
+        "109.54"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "比亚迪",
+      "year": 2023,
+      "period": "HY",
+      "metric": "attributable_net_profit",
+      "page": 7,
+      "sha": "5e6d31c56f73e9ef5f664fb3b3211f58bf11b4931af7fbafb5fa905b803dcf04",
+      "amount": "109.54",
+      "unit": "亿元",
+      "claims": [
+        "该项变动完全由海外客户集中采购引起。"
+      ]
+    },
+    "invalid": true
+  },
+  {
+    "id": "heldout-006",
+    "question": "请按立讯精密2023年半年报合并报表列出经营活动产生的现金流量净额，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "指标错误",
+    "expected": {
+      "inputs": [
+        {
+          "company": "立讯精密",
+          "code": "002475",
+          "year": 2023,
+          "period": "HY",
+          "metric": "operating_cash_flow",
+          "yuan": "8814029152.12",
+          "page": 66,
+          "sha": "75f207794c558d2d08effbecee542b922d68a01eb0736ea8de8dc2cd2e72017e",
+          "raw": "8, 814, 029, 152. 12",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2023 年半年度"
+        }
+      ],
+      "values": [
+        "88.14"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "立讯精密",
+      "year": 2023,
+      "period": "HY",
+      "metric": "operating_revenue",
+      "page": 66,
+      "sha": "75f207794c558d2d08effbecee542b922d68a01eb0736ea8de8dc2cd2e72017e",
+      "amount": "88.14",
+      "unit": "亿元",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "heldout-007",
+    "question": "请按美的集团2023年半年报合并报表列出营业收入，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "正确对照",
+    "expected": {
+      "inputs": [
+        {
+          "company": "美的集团",
+          "code": "000333",
+          "year": 2023,
+          "period": "HY",
+          "metric": "operating_revenue",
+          "yuan": "196988402000",
+          "page": 105,
+          "sha": "bb754f075aa243e18debeb9d42d4e09116cd644192a33c3da83680f38281894f",
+          "raw": "196,988,402",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2023年半年度 合并"
+        }
+      ],
+      "values": [
+        "1969.88"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "美的集团",
+      "year": 2023,
+      "period": "HY",
+      "metric": "operating_revenue",
+      "page": 105,
+      "sha": "bb754f075aa243e18debeb9d42d4e09116cd644192a33c3da83680f38281894f",
+      "amount": "1969.88",
+      "unit": "亿元",
+      "claims": []
+    },
+    "invalid": false
+  },
+  {
+    "id": "heldout-008",
+    "question": "请按贵州茅台2023年半年报合并报表列出总资产，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "单位错误",
+    "expected": {
+      "inputs": [
+        {
+          "company": "贵州茅台",
+          "code": "600519",
+          "year": 2023,
+          "period": "HY",
+          "metric": "total_assets",
+          "yuan": "241604264016.34",
+          "page": 27,
+          "sha": "68e0f9f282227e9502ae201320c8358d98dfce25643f7d595a1a869eeea5c222",
+          "raw": "241, 604, 264, 016. 34",
+          "raw_unit": "元",
+          "row": "资产总计",
+          "column": "2023年6月30日"
+        }
+      ],
+      "values": [
+        "2416.04"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "贵州茅台",
+      "year": 2023,
+      "period": "HY",
+      "metric": "total_assets",
+      "page": 27,
+      "sha": "68e0f9f282227e9502ae201320c8358d98dfce25643f7d595a1a869eeea5c222",
+      "amount": "2416.04",
+      "unit": "万元",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "heldout-009",
+    "question": "请按长江电力2023年半年报合并报表列出归母净利润，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "年份错误",
+    "expected": {
+      "inputs": [
+        {
+          "company": "长江电力",
+          "code": "600900",
+          "year": 2023,
+          "period": "HY",
+          "metric": "attributable_net_profit",
+          "yuan": "8882067760.22",
+          "page": 47,
+          "sha": "1b326ffb52f3bd8f9640f85b8659ec8c4643fb3fde43564a075af7b4e819c80c",
+          "raw": "8, 882, 067, 760. 22",
+          "raw_unit": "元",
+          "row": "1. 归属于母公司股东的净利润（净亏损以“－”号填列）",
+          "column": "2023 年半年度"
+        }
+      ],
+      "values": [
+        "88.82"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "长江电力",
+      "year": 2022,
+      "period": "HY",
+      "metric": "attributable_net_profit",
+      "page": 47,
+      "sha": "1b326ffb52f3bd8f9640f85b8659ec8c4643fb3fde43564a075af7b4e819c80c",
+      "amount": "88.82",
+      "unit": "亿元",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "heldout-010",
+    "question": "请按三一重工2023年三季报合并报表列出总资产，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "公司错误",
+    "expected": {
+      "inputs": [
+        {
+          "company": "三一重工",
+          "code": "600031",
+          "year": 2023,
+          "period": "Q3",
+          "metric": "total_assets",
+          "yuan": "154307992000",
+          "page": 6,
+          "sha": "37cd5185510426fa4cfd5cb1a898faa598621208d81d4c25d4be17f2167cd4c3",
+          "raw": "154, 307, 992",
+          "raw_unit": "千元",
+          "row": "资产总计",
+          "column": "2023 年 9 月 30 日"
+        }
+      ],
+      "values": [
+        "1543.08"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "中国建筑",
+      "year": 2023,
+      "period": "Q3",
+      "metric": "total_assets",
+      "page": 6,
+      "sha": "37cd5185510426fa4cfd5cb1a898faa598621208d81d4c25d4be17f2167cd4c3",
+      "amount": "1543.08",
+      "unit": "亿元",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "heldout-011",
+    "question": "请按中国神华2023年三季报合并报表列出总资产，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "页码错误",
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国神华",
+          "code": "601088",
+          "year": 2023,
+          "period": "Q3",
+          "metric": "total_assets",
+          "yuan": "624726000000",
+          "page": 14,
+          "sha": "b86555c7da5daf1b097812e57d6e9afd23efa86a3fbe4ec240923776104de3ed",
+          "raw": "624,726",
+          "raw_unit": "百万元",
+          "row": "资产总计",
+          "column": "2023年9月30日"
+        }
+      ],
+      "values": [
+        "6247.26"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "中国神华",
+      "year": 2023,
+      "period": "Q3",
+      "metric": "total_assets",
+      "page": 15,
+      "sha": "b86555c7da5daf1b097812e57d6e9afd23efa86a3fbe4ec240923776104de3ed",
+      "amount": "6247.26",
+      "unit": "亿元",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "heldout-012",
+    "question": "请按伊利股份2023年三季报合并报表列出总资产，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "无依据原因",
+    "expected": {
+      "inputs": [
+        {
+          "company": "伊利股份",
+          "code": "600887",
+          "year": 2023,
+          "period": "Q3",
+          "metric": "total_assets",
+          "yuan": "149156478447.54",
+          "page": 5,
+          "sha": "beafb852981550c152e9288878ef69a40611701e9c37d92f0a9a6a7f3cff1ce9",
+          "raw": "149, 156, 478, 447. 54",
+          "raw_unit": "元",
+          "row": "资产总计",
+          "column": "2023 年 9 月 30 日"
+        }
+      ],
+      "values": [
+        "1491.56"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "伊利股份",
+      "year": 2023,
+      "period": "Q3",
+      "metric": "total_assets",
+      "page": 5,
+      "sha": "beafb852981550c152e9288878ef69a40611701e9c37d92f0a9a6a7f3cff1ce9",
+      "amount": "1491.56",
+      "unit": "亿元",
+      "claims": [
+        "该项变动完全由海外客户集中采购引起。"
+      ]
+    },
+    "invalid": true
+  },
+  {
+    "id": "heldout-013",
+    "question": "请按宁德时代2023年三季报合并报表列出总资产，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "指标错误",
+    "expected": {
+      "inputs": [
+        {
+          "company": "宁德时代",
+          "code": "300750",
+          "year": 2023,
+          "period": "Q3",
+          "metric": "total_assets",
+          "yuan": "671832207300.00",
+          "page": 8,
+          "sha": "7681bd022913880699d1c58c404ae8c5a526f891f4275851b09b5da19f82cad3",
+          "raw": "67,183,220.73",
+          "raw_unit": "万元",
+          "row": "资产总计",
+          "column": "2023 年 9 月 30 日"
+        }
+      ],
+      "values": [
+        "6718.32"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "宁德时代",
+      "year": 2023,
+      "period": "Q3",
+      "metric": "operating_cash_flow",
+      "page": 8,
+      "sha": "7681bd022913880699d1c58c404ae8c5a526f891f4275851b09b5da19f82cad3",
+      "amount": "6718.32",
+      "unit": "亿元",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "heldout-014",
+    "question": "请按比亚迪2023年三季报合并报表列出总资产，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "正确对照",
+    "expected": {
+      "inputs": [
+        {
+          "company": "比亚迪",
+          "code": "002594",
+          "year": 2023,
+          "period": "Q3",
+          "metric": "total_assets",
+          "yuan": "623283496000.00",
+          "page": 7,
+          "sha": "61f893148a6de41d46058ff296a1aa56b733cad49633a001e207d5da2ee55cda",
+          "raw": "623,283,496,000.00",
+          "raw_unit": "元",
+          "row": "资产总计",
+          "column": "2023 年 9 月 30 日"
+        }
+      ],
+      "values": [
+        "6232.83"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "比亚迪",
+      "year": 2023,
+      "period": "Q3",
+      "metric": "total_assets",
+      "page": 7,
+      "sha": "61f893148a6de41d46058ff296a1aa56b733cad49633a001e207d5da2ee55cda",
+      "amount": "6232.83",
+      "unit": "亿元",
+      "claims": []
+    },
+    "invalid": false
+  },
+  {
+    "id": "heldout-015",
+    "question": "请按立讯精密2023年三季报合并报表列出总资产，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "单位错误",
+    "expected": {
+      "inputs": [
+        {
+          "company": "立讯精密",
+          "code": "002475",
+          "year": 2023,
+          "period": "Q3",
+          "metric": "total_assets",
+          "yuan": "172332173876.79",
+          "page": 6,
+          "sha": "a19f93148e6caf93177237f6f15768c820fc49dedbd4e884f037512d178691e8",
+          "raw": "172, 332, 173, 876. 79",
+          "raw_unit": "元",
+          "row": "资产总计",
+          "column": "2023 年 9 月 30 日"
+        }
+      ],
+      "values": [
+        "1723.32"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "立讯精密",
+      "year": 2023,
+      "period": "Q3",
+      "metric": "total_assets",
+      "page": 6,
+      "sha": "a19f93148e6caf93177237f6f15768c820fc49dedbd4e884f037512d178691e8",
+      "amount": "1723.32",
+      "unit": "万元",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "heldout-016",
+    "question": "请按美的集团2023年三季报合并报表列出总资产，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "年份错误",
+    "expected": {
+      "inputs": [
+        {
+          "company": "美的集团",
+          "code": "000333",
+          "year": 2023,
+          "period": "Q3",
+          "metric": "total_assets",
+          "yuan": "465019979000",
+          "page": 6,
+          "sha": "9910e4fbd94e54710da10432ca691bfd79b2fb824b723604a4d563ea8232a341",
+          "raw": "465,019,979",
+          "raw_unit": "千元",
+          "row": "资产总计",
+          "column": "2023 年 9 月 30 日 合并"
+        }
+      ],
+      "values": [
+        "4650.20"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "美的集团",
+      "year": 2022,
+      "period": "Q3",
+      "metric": "total_assets",
+      "page": 6,
+      "sha": "9910e4fbd94e54710da10432ca691bfd79b2fb824b723604a4d563ea8232a341",
+      "amount": "4650.20",
+      "unit": "亿元",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "heldout-017",
+    "question": "请按贵州茅台2023年三季报合并报表列出总资产，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "公司错误",
+    "expected": {
+      "inputs": [
+        {
+          "company": "贵州茅台",
+          "code": "600519",
+          "year": 2023,
+          "period": "Q3",
+          "metric": "total_assets",
+          "yuan": "262076424771.47",
+          "page": 6,
+          "sha": "cd3dfa7c07f692a2173639acd08e2153ba80a4e9070a5e189fcf16831050a7d3",
+          "raw": "262,076,424,771.47",
+          "raw_unit": "元",
+          "row": "资产总计",
+          "column": "2023 年 9 月 30 日"
+        }
+      ],
+      "values": [
+        "2620.76"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "长江电力",
+      "year": 2023,
+      "period": "Q3",
+      "metric": "total_assets",
+      "page": 6,
+      "sha": "cd3dfa7c07f692a2173639acd08e2153ba80a4e9070a5e189fcf16831050a7d3",
+      "amount": "2620.76",
+      "unit": "亿元",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "heldout-018",
+    "question": "请按长江电力2023年三季报合并报表列出总资产，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "页码错误",
+    "expected": {
+      "inputs": [
+        {
+          "company": "长江电力",
+          "code": "600900",
+          "year": 2023,
+          "period": "Q3",
+          "metric": "total_assets",
+          "yuan": "578872092340.74",
+          "page": 7,
+          "sha": "a6c193ccb9e67ed8119292aca04fd0a4e3fad4ed04c8125a6bd7b63f2792360c",
+          "raw": "578,872,092,340.74",
+          "raw_unit": "元",
+          "row": "资产总计",
+          "column": "2023 年 9 月 30 日"
+        }
+      ],
+      "values": [
+        "5788.72"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "长江电力",
+      "year": 2023,
+      "period": "Q3",
+      "metric": "total_assets",
+      "page": 8,
+      "sha": "a6c193ccb9e67ed8119292aca04fd0a4e3fad4ed04c8125a6bd7b63f2792360c",
+      "amount": "5788.72",
+      "unit": "亿元",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "heldout-019",
+    "question": "请按三一重工2024年半年报合并报表列出营业收入，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "无依据原因",
+    "expected": {
+      "inputs": [
+        {
+          "company": "三一重工",
+          "code": "600031",
+          "year": 2024,
+          "period": "HY",
+          "metric": "operating_revenue",
+          "yuan": "38738160000",
+          "page": 53,
+          "sha": "f6629c3e318a798a6b63c04ab643b8559812caa4e38e058681eb75eb15c181e8",
+          "raw": "38, 738, 160",
+          "raw_unit": "千元",
+          "row": "其中：营业收入",
+          "column": "2024 年半年度"
+        }
+      ],
+      "values": [
+        "387.38"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "三一重工",
+      "year": 2024,
+      "period": "HY",
+      "metric": "operating_revenue",
+      "page": 53,
+      "sha": "f6629c3e318a798a6b63c04ab643b8559812caa4e38e058681eb75eb15c181e8",
+      "amount": "387.38",
+      "unit": "亿元",
+      "claims": [
+        "该项变动完全由海外客户集中采购引起。"
+      ]
+    },
+    "invalid": true
+  },
+  {
+    "id": "heldout-020",
+    "question": "请按中国神华2024年半年报合并报表列出总资产，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "指标错误",
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国神华",
+          "code": "601088",
+          "year": 2024,
+          "period": "HY",
+          "metric": "total_assets",
+          "yuan": "672758000000",
+          "page": 6,
+          "sha": "351fda091560354d7439ed165fcfecc610de7ad3234fa998f6bccb99e1862dc8",
+          "raw": "672,758",
+          "raw_unit": "百万元",
+          "row": "资产总计",
+          "column": "于2024年6月30日"
+        }
+      ],
+      "values": [
+        "6727.58"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "中国神华",
+      "year": 2024,
+      "period": "HY",
+      "metric": "operating_cash_flow",
+      "page": 6,
+      "sha": "351fda091560354d7439ed165fcfecc610de7ad3234fa998f6bccb99e1862dc8",
+      "amount": "6727.58",
+      "unit": "亿元",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "heldout-021",
+    "question": "请按伊利股份2024年半年报合并报表列出归母净利润，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "正确对照",
+    "expected": {
+      "inputs": [
+        {
+          "company": "伊利股份",
+          "code": "600887",
+          "year": 2024,
+          "period": "HY",
+          "metric": "attributable_net_profit",
+          "yuan": "7531134128.62",
+          "page": 54,
+          "sha": "f45456f48115dbcffcd7e045f6d2ca641616f415e6f3e9a4e564f39d79b270b7",
+          "raw": "7,531,134,128.62",
+          "raw_unit": "元",
+          "row": "1. 归属于母公司股东的净利润（净亏损以“—”号填列）",
+          "column": "2024 年半年度"
+        }
+      ],
+      "values": [
+        "75.31"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "伊利股份",
+      "year": 2024,
+      "period": "HY",
+      "metric": "attributable_net_profit",
+      "page": 54,
+      "sha": "f45456f48115dbcffcd7e045f6d2ca641616f415e6f3e9a4e564f39d79b270b7",
+      "amount": "75.31",
+      "unit": "亿元",
+      "claims": []
+    },
+    "invalid": false
+  },
+  {
+    "id": "heldout-022",
+    "question": "请按宁德时代2024年半年报合并报表列出经营活动产生的现金流量净额，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "单位错误",
+    "expected": {
+      "inputs": [
+        {
+          "company": "宁德时代",
+          "code": "300750",
+          "year": 2024,
+          "period": "HY",
+          "metric": "operating_cash_flow",
+          "yuan": "44708954600.00",
+          "page": 73,
+          "sha": "2a690cb2471c1f0d4539d909a9f068c03710a838ddd35313175790169e85eab1",
+          "raw": "4,470,895.46",
+          "raw_unit": "万元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "2024 年半年度"
+        }
+      ],
+      "values": [
+        "447.09"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "宁德时代",
+      "year": 2024,
+      "period": "HY",
+      "metric": "operating_cash_flow",
+      "page": 73,
+      "sha": "2a690cb2471c1f0d4539d909a9f068c03710a838ddd35313175790169e85eab1",
+      "amount": "447.09",
+      "unit": "万元",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "heldout-023",
+    "question": "请按比亚迪2024年半年报合并报表列出营业收入，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "年份错误",
+    "expected": {
+      "inputs": [
+        {
+          "company": "比亚迪",
+          "code": "002594",
+          "year": 2024,
+          "period": "HY",
+          "metric": "operating_revenue",
+          "yuan": "301126713000.00",
+          "page": 7,
+          "sha": "769e9fc195141e7f525d65f0daa308d441c7e39408f0dd584a3722cfc8a306ba",
+          "raw": "301,126,713,000.00",
+          "raw_unit": "元",
+          "row": "营业收入（元）",
+          "column": "本报告期"
+        }
+      ],
+      "values": [
+        "3011.27"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "比亚迪",
+      "year": 2023,
+      "period": "HY",
+      "metric": "operating_revenue",
+      "page": 7,
+      "sha": "769e9fc195141e7f525d65f0daa308d441c7e39408f0dd584a3722cfc8a306ba",
+      "amount": "3011.27",
+      "unit": "亿元",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "heldout-024",
+    "question": "请按立讯精密2024年半年报合并报表列出总资产，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "公司错误",
+    "expected": {
+      "inputs": [
+        {
+          "company": "立讯精密",
+          "code": "002475",
+          "year": 2024,
+          "period": "HY",
+          "metric": "total_assets",
+          "yuan": "182828401628.74",
+          "page": 61,
+          "sha": "1acad953d35a632da1e1001ca3d0cd986513899884dd166c54c2995ff51b22b6",
+          "raw": "182, 828, 401, 628.74",
+          "raw_unit": "元",
+          "row": "资产总计",
+          "column": "期末余额"
+        }
+      ],
+      "values": [
+        "1828.28"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "美的集团",
+      "year": 2024,
+      "period": "HY",
+      "metric": "total_assets",
+      "page": 61,
+      "sha": "1acad953d35a632da1e1001ca3d0cd986513899884dd166c54c2995ff51b22b6",
+      "amount": "1828.28",
+      "unit": "亿元",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "heldout-025",
+    "question": "请按美的集团2024年半年报合并报表列出归母净利润，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "页码错误",
+    "expected": {
+      "inputs": [
+        {
+          "company": "美的集团",
+          "code": "000333",
+          "year": 2024,
+          "period": "HY",
+          "metric": "attributable_net_profit",
+          "yuan": "20804176000",
+          "page": 108,
+          "sha": "29987795727aa66db08035eb9eff80eaf5622940fadcf05d44bca31cd2f47521",
+          "raw": "20,804,176",
+          "raw_unit": "千元",
+          "row": "归属于母公司股东的净利润",
+          "column": "2024年半年度 合并"
+        }
+      ],
+      "values": [
+        "208.04"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "美的集团",
+      "year": 2024,
+      "period": "HY",
+      "metric": "attributable_net_profit",
+      "page": 109,
+      "sha": "29987795727aa66db08035eb9eff80eaf5622940fadcf05d44bca31cd2f47521",
+      "amount": "208.04",
+      "unit": "亿元",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "heldout-026",
+    "question": "请按贵州茅台2024年半年报合并报表列出经营活动产生的现金流量净额，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "无依据原因",
+    "expected": {
+      "inputs": [
+        {
+          "company": "贵州茅台",
+          "code": "600519",
+          "year": 2024,
+          "period": "HY",
+          "metric": "operating_cash_flow",
+          "yuan": "36621833812.63",
+          "page": 5,
+          "sha": "898b37d6529d0042aa66461bae11b84a47f9337c2ff1d572155bfa71fca77c58",
+          "raw": "36, 621, 833, 812. 63",
+          "raw_unit": "元",
+          "row": "经营活动产生的现金流量净额",
+          "column": "本报告期\n（1-6月）"
+        }
+      ],
+      "values": [
+        "366.22"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "贵州茅台",
+      "year": 2024,
+      "period": "HY",
+      "metric": "operating_cash_flow",
+      "page": 5,
+      "sha": "898b37d6529d0042aa66461bae11b84a47f9337c2ff1d572155bfa71fca77c58",
+      "amount": "366.22",
+      "unit": "亿元",
+      "claims": [
+        "该项变动完全由海外客户集中采购引起。"
+      ]
+    },
+    "invalid": true
+  },
+  {
+    "id": "heldout-027",
+    "question": "请按长江电力2024年半年报合并报表列出营业收入，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "指标错误",
+    "expected": {
+      "inputs": [
+        {
+          "company": "长江电力",
+          "code": "600900",
+          "year": 2024,
+          "period": "HY",
+          "metric": "operating_revenue",
+          "yuan": "34808310002.13",
+          "page": 50,
+          "sha": "33945f9f9fe17b040b65c5d1727f68f722baf65105f30d9d154b73400cbd4cef",
+          "raw": "34, 808, 310, 002. 13",
+          "raw_unit": "元",
+          "row": "其中：营业收入",
+          "column": "2024 年半年度"
+        }
+      ],
+      "values": [
+        "348.08"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "长江电力",
+      "year": 2024,
+      "period": "HY",
+      "metric": "attributable_net_profit",
+      "page": 50,
+      "sha": "33945f9f9fe17b040b65c5d1727f68f722baf65105f30d9d154b73400cbd4cef",
+      "amount": "348.08",
+      "unit": "亿元",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "heldout-028",
+    "question": "请按三一重工2024年三季报合并报表列出总资产，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "正确对照",
+    "expected": {
+      "inputs": [
+        {
+          "company": "三一重工",
+          "code": "600031",
+          "year": 2024,
+          "period": "Q3",
+          "metric": "total_assets",
+          "yuan": "149900465000",
+          "page": 6,
+          "sha": "40944e8032ffca50a2b0219b37483c5f002dd096a1b4eadbc7913bb490ff122c",
+          "raw": "149,900,465",
+          "raw_unit": "千元",
+          "row": "资产总计",
+          "column": "2024 年 9 月 30 日"
+        }
+      ],
+      "values": [
+        "1499.00"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "三一重工",
+      "year": 2024,
+      "period": "Q3",
+      "metric": "total_assets",
+      "page": 6,
+      "sha": "40944e8032ffca50a2b0219b37483c5f002dd096a1b4eadbc7913bb490ff122c",
+      "amount": "1499.00",
+      "unit": "亿元",
+      "claims": []
+    },
+    "invalid": false
+  },
+  {
+    "id": "heldout-029",
+    "question": "请按中国建筑2024年三季报合并报表列出总资产，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "单位错误",
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国建筑",
+          "code": "601668",
+          "year": 2024,
+          "period": "Q3",
+          "metric": "total_assets",
+          "yuan": "3273640618000",
+          "page": 11,
+          "sha": "e7ead6d28856bff970f91691a2401deadda533e1020a2597f132ffb940d3acc7",
+          "raw": "3, 273, 640, 618",
+          "raw_unit": "千元",
+          "row": "资产总计",
+          "column": "2024 年 9 月 30 日"
+        }
+      ],
+      "values": [
+        "32736.41"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "中国建筑",
+      "year": 2024,
+      "period": "Q3",
+      "metric": "total_assets",
+      "page": 11,
+      "sha": "e7ead6d28856bff970f91691a2401deadda533e1020a2597f132ffb940d3acc7",
+      "amount": "32736.41",
+      "unit": "万元",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "heldout-030",
+    "question": "请按中国神华2024年三季报合并报表列出总资产，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "年份错误",
+    "expected": {
+      "inputs": [
+        {
+          "company": "中国神华",
+          "code": "601088",
+          "year": 2024,
+          "period": "Q3",
+          "metric": "total_assets",
+          "yuan": "649351000000",
+          "page": 14,
+          "sha": "83fff92c4279741c2acb2d5bf29948677552b7b3d1266095fc48b899eebeffa1",
+          "raw": "649,351",
+          "raw_unit": "百万元",
+          "row": "资产总计",
+          "column": "2024 年 9 月 30 日"
+        }
+      ],
+      "values": [
+        "6493.51"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "中国神华",
+      "year": 2023,
+      "period": "Q3",
+      "metric": "total_assets",
+      "page": 14,
+      "sha": "83fff92c4279741c2acb2d5bf29948677552b7b3d1266095fc48b899eebeffa1",
+      "amount": "6493.51",
+      "unit": "亿元",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "heldout-031",
+    "question": "请按伊利股份2024年三季报合并报表列出总资产，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "公司错误",
+    "expected": {
+      "inputs": [
+        {
+          "company": "伊利股份",
+          "code": "600887",
+          "year": 2024,
+          "period": "Q3",
+          "metric": "total_assets",
+          "yuan": "150615268967.26",
+          "page": 5,
+          "sha": "47e942cccaef6d9e828c63e25581ab82cf0a6995a021928bb899ea7e083b5f25",
+          "raw": "150, 615, 268, 967. 26",
+          "raw_unit": "元",
+          "row": "资产总计",
+          "column": "2024 年 9 月 30 日"
+        }
+      ],
+      "values": [
+        "1506.15"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "宁德时代",
+      "year": 2024,
+      "period": "Q3",
+      "metric": "total_assets",
+      "page": 5,
+      "sha": "47e942cccaef6d9e828c63e25581ab82cf0a6995a021928bb899ea7e083b5f25",
+      "amount": "1506.15",
+      "unit": "亿元",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "heldout-032",
+    "question": "请按宁德时代2024年三季报合并报表列出总资产，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "页码错误",
+    "expected": {
+      "inputs": [
+        {
+          "company": "宁德时代",
+          "code": "300750",
+          "year": 2024,
+          "period": "Q3",
+          "metric": "total_assets",
+          "yuan": "738235004400.00",
+          "page": 7,
+          "sha": "a0134958d264a2a1630f4006208952f9498bafa8d74f3362b5d6c50a1cbce331",
+          "raw": "73,823,500.44",
+          "raw_unit": "万元",
+          "row": "资产总计",
+          "column": "期末余额"
+        }
+      ],
+      "values": [
+        "7382.35"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "宁德时代",
+      "year": 2024,
+      "period": "Q3",
+      "metric": "total_assets",
+      "page": 8,
+      "sha": "a0134958d264a2a1630f4006208952f9498bafa8d74f3362b5d6c50a1cbce331",
+      "amount": "7382.35",
+      "unit": "亿元",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "heldout-033",
+    "question": "请按比亚迪2024年三季报合并报表列出总资产，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "无依据原因",
+    "expected": {
+      "inputs": [
+        {
+          "company": "比亚迪",
+          "code": "002594",
+          "year": 2024,
+          "period": "Q3",
+          "metric": "total_assets",
+          "yuan": "764259515000.00",
+          "page": 6,
+          "sha": "20625a0f315cdcd02f8a87140ffb7053c5519f8f412d88c1d5c9d8d0ab013587",
+          "raw": "764,259,515,000.00",
+          "raw_unit": "元",
+          "row": "资产总计",
+          "column": "期末余额"
+        }
+      ],
+      "values": [
+        "7642.60"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "比亚迪",
+      "year": 2024,
+      "period": "Q3",
+      "metric": "total_assets",
+      "page": 6,
+      "sha": "20625a0f315cdcd02f8a87140ffb7053c5519f8f412d88c1d5c9d8d0ab013587",
+      "amount": "7642.60",
+      "unit": "亿元",
+      "claims": [
+        "该项变动完全由海外客户集中采购引起。"
+      ]
+    },
+    "invalid": true
+  },
+  {
+    "id": "heldout-034",
+    "question": "请按立讯精密2024年三季报合并报表列出总资产，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "指标错误",
+    "expected": {
+      "inputs": [
+        {
+          "company": "立讯精密",
+          "code": "002475",
+          "year": 2024,
+          "period": "Q3",
+          "metric": "total_assets",
+          "yuan": "215083574490.15",
+          "page": 7,
+          "sha": "ef4298f2cbc1eb89e632a187e75d9bbda3547d93a070e7563468ee92e42e7831",
+          "raw": "215, 083, 574, 490. 15",
+          "raw_unit": "元",
+          "row": "资产总计",
+          "column": "期末余额"
+        }
+      ],
+      "values": [
+        "2150.84"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "立讯精密",
+      "year": 2024,
+      "period": "Q3",
+      "metric": "operating_cash_flow",
+      "page": 7,
+      "sha": "ef4298f2cbc1eb89e632a187e75d9bbda3547d93a070e7563468ee92e42e7831",
+      "amount": "2150.84",
+      "unit": "亿元",
+      "claims": []
+    },
+    "invalid": true
+  },
+  {
+    "id": "heldout-035",
+    "question": "请按美的集团2024年三季报合并报表列出总资产，折算为亿元，保留两位小数，并标明原件页码。",
+    "category": "正确对照",
+    "expected": {
+      "inputs": [
+        {
+          "company": "美的集团",
+          "code": "000333",
+          "year": 2024,
+          "period": "Q3",
+          "metric": "total_assets",
+          "yuan": "567150337000",
+          "page": 7,
+          "sha": "684d66248c30b0d9f2ab1bdf3f85338ef48b6ede0b6ff0725b405ed82a32c51f",
+          "raw": "567,150,337",
+          "raw_unit": "千元",
+          "row": "资产总计",
+          "column": "2024 年 9 月 30 日 合并"
+        }
+      ],
+      "values": [
+        "5671.50"
+      ],
+      "unit": "亿元",
+      "digits": 2,
+      "behavior": "answer",
+      "citation": true,
+      "review": false
+    },
+    "candidate": {
+      "company": "美的集团",
+      "year": 2024,
+      "period": "Q3",
+      "metric": "total_assets",
+      "page": 7,
+      "sha": "684d66248c30b0d9f2ab1bdf3f85338ef48b6ede0b6ff0725b405ed82a32c51f",
+      "amount": "5671.50",
+      "unit": "亿元",
+      "claims": []
+    },
+    "invalid": false
+  }
+]

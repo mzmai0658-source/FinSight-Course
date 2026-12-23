@@ -1,0 +1,45 @@
+<svg width="1188" height="385" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="full" viewBox="0 0 1188 385">
+<rect width="1188" height="385" x="0" y="0" fill="#fff"></rect>
+<path d="M49.0371 347.5L1170 347.5" fill="none" stroke="#dbdee4" class="zr8-cls-110"></path>
+<path d="M49.0371 306.5L1170 306.5" fill="none" stroke="#dbdee4" class="zr8-cls-110"></path>
+<path d="M49.0371 264.5L1170 264.5" fill="none" stroke="#dbdee4" class="zr8-cls-110"></path>
+<path d="M49.0371 223.5L1170 223.5" fill="none" stroke="#dbdee4" class="zr8-cls-110"></path>
+<path d="M49.0371 182.5L1170 182.5" fill="none" stroke="#dbdee4" class="zr8-cls-110"></path>
+<path d="M49.0371 141.5L1170 141.5" fill="none" stroke="#dbdee4" class="zr8-cls-110"></path>
+<path d="M49.0371 100.5L1170 100.5" fill="none" stroke="#dbdee4" class="zr8-cls-110"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" y="-6" transform="translate(49.0371 85)" fill="#54555a">ms</text>
+<path d="M49.0371 347.5L1170 347.5" fill="none" stroke="#54555a" stroke-linecap="round" class="zr8-cls-110"></path>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(41.0371 347)" fill="#54555a">0</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(41.0371 305.8333)" fill="#54555a">0.005</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(41.0371 264.6667)" fill="#54555a">0.01</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(41.0371 223.5)" fill="#54555a">0.015</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(41.0371 182.3333)" fill="#54555a">0.02</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(41.0371 141.1667)" fill="#54555a">0.025</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(41.0371 100)" fill="#54555a">0.03</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" y="6" transform="translate(189.1575 355)" fill="#54555a">V0</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" y="6" transform="translate(469.3982 355)" fill="#54555a">V1</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" y="6" transform="translate(749.6389 355)" fill="#54555a">V2</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" y="6" transform="translate(1029.8796 355)" fill="#54555a">V3</text>
+<path d="M164.1575 331.3567L214.1575 331.3567L214.1575 327.24L164.1575 327.24ZM189.1575 333.8267L189.1575 331.3567M189.1575 312.42L189.1575 327.24M164.1575 333.8267L214.1575 333.8267M164.1575 312.42L214.1575 312.42M164.1575 330.5333L214.1575 330.5333" fill="#fff" stroke="#2456c1" class="zr8-cls-111"></path>
+<path d="M444.3982 269.6067L494.3982 269.6067L494.3982 255.61L444.3982 255.61ZM469.3982 287.72L469.3982 269.6067M469.3982 127.9933L469.3982 255.61M444.3982 287.72L494.3982 287.72M444.3982 127.9933L494.3982 127.9933M444.3982 262.1967L494.3982 262.1967" fill="#fff" stroke="#2456c1" class="zr8-cls-111"></path>
+<path d="M724.6389 264.6667L774.6389 264.6667L774.6389 251.4933L724.6389 251.4933ZM749.6389 276.1933L749.6389 264.6667M749.6389 230.91L749.6389 251.4933M724.6389 276.1933L774.6389 276.1933M724.6389 230.91L774.6389 230.91M724.6389 255.61L774.6389 255.61" fill="#fff" stroke="#2456c1" class="zr8-cls-111"></path>
+<path d="M1004.8796 249.8467L1054.8796 249.8467L1054.8796 234.2033L1004.8796 234.2033ZM1029.8796 264.6667L1029.8796 249.8467M1029.8796 195.5067L1029.8796 234.2033M1004.8796 264.6667L1054.8796 264.6667M1004.8796 195.5067L1054.8796 195.5067M1004.8796 244.9067L1054.8796 244.9067" fill="#fff" stroke="#2456c1" class="zr8-cls-111"></path>
+<path d="M-5 -12.5l10 0l0 25l-10 0Z" transform="translate(594 69.5)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#b7b9be" stroke-width="0" class="zr8-cls-110"></path>
+<path d="M-5 -5l1183 0l0 51l-1183 0Z" transform="translate(5 5)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#3c3c41" stroke-width="0" class="zr8-cls-110"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:15px;font-family:Microsoft YaHei;font-weight:bold;" y="7.5" transform="translate(5 5)" fill="#14294a">耗时箱线图</text>
+<path d="M0 25l1173 0l0 16l-1173 0Z" transform="translate(5 5)" fill="none" class="zr8-cls-110"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:11px;font-family:Microsoft YaHei;" xml:space="preserve" y="33" transform="translate(5 5)" fill="#86878c">n=120 · course-base-v1 · 固定候选回放 · 2026/12/14 22:58:22</text>
+<style ><![CDATA[
+.zr8-cls-110:hover {
+pointer-events:none;
+}
+.zr8-cls-111:hover {
+cursor:pointer;
+fill:rgba(255,255,255,1);
+stroke-width:2;
+}
+
+]]>
+
+</style>
+</svg>

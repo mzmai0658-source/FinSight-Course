@@ -1,0 +1,15 @@
+{
+  "kind": "chartcheck",
+  "run_id": "chartcheck-course",
+  "model": "deepseek-flash",
+  "embedding": "text-embedding-v4",
+  "version": "eba58e986717dd21887a5a759c4fc633bfed16bb84bb8f7189b5fd11f33c1d18",
+  "source": "5443e8455b43c22e6eb44f37fa5243f252c03394900eab631ea8b756570bd4e5",
+  "scorer": "875d5ef726d0fe9c2611d5edae003a944ec33a78c26bfab4c25198afc8d7bc76",
+  "dataset": "7cfc108587b8c2041b650f7f3dbfa9d0199efb6c064f50e720facd26eb215b41",
+  "total": 5,
+  "temperature": 0,
+  "max_tokens": 3072,
+  "thinking": false,
+  "started": "2026-12-14T15:18:04+00:00"
+}

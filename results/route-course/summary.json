@@ -1,0 +1,67 @@
+{
+  "kind": "route",
+  "run_id": "route-course",
+  "model": "deepseek-flash",
+  "embedding": "text-embedding-v4",
+  "version": "caaa851bfac89f33498e0c8c4569582214a048b45c05dc49a173090889202b6a",
+  "source": "e3e9702059c486262f74c18d658c1c4ae32b9d7f8ecbc21ee5b29c234dd0f5f6",
+  "scorer": "b145280493773fd59441cf282abe72dd5e20ebf453ae1a69897e619d97276446",
+  "dataset": "c014f7ee47f527f2a34947a5a49e01c746e7ac29393b62d6acc00b2fca081bda",
+  "total": 80,
+  "temperature": 0,
+  "max_tokens": 3072,
+  "thinking": false,
+  "started": "2026-12-14T15:10:33+00:00",
+  "groups": [
+    {
+      "mode": "single",
+      "n": 40,
+      "errors": 0,
+      "mean_ms": 2377.65,
+      "p50": 2219.0,
+      "p95": 3671.0,
+      "tokens": 570649,
+      "calls": 40,
+      "pending": 0,
+      "wrong_inheritance": null,
+      "provisional": 1.0,
+      "complete": 1.0,
+      "unsupported_proxy": 0.0,
+      "numeric": 1.0,
+      "wrong_value": 0.0,
+      "context": null,
+      "citation": 1.0,
+      "refusal": null,
+      "dialogue": null,
+      "categories": {
+        "分类路由": 1.0
+      }
+    },
+    {
+      "mode": "routed",
+      "n": 40,
+      "errors": 0,
+      "mean_ms": 2685.53,
+      "p50": 2375.0,
+      "p95": 3640.0,
+      "tokens": 570649,
+      "calls": 40,
+      "pending": 0,
+      "wrong_inheritance": null,
+      "provisional": 1.0,
+      "complete": 1.0,
+      "unsupported_proxy": 0.0,
+      "numeric": 1.0,
+      "wrong_value": 0.0,
+      "context": null,
+      "citation": 1.0,
+      "refusal": null,
+      "dialogue": null,
+      "categories": {
+        "分类路由": 1.0
+      }
+    }
+  ],
+  "updated": "2026-12-14T15:13:56+00:00",
+  "count": 80
+}

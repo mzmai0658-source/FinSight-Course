@@ -1,0 +1,28 @@
+{
+  "dataset": "course-expanded-v2",
+  "companies": 15,
+  "parent": "eba58e986717dd21887a5a759c4fc633bfed16bb84bb8f7189b5fd11f33c1d18",
+  "version": "cc120d8808da5b83ed345db6714a53f0a6534631545b63429a35f4d7721c41e3",
+  "collection": "financial_cloud_7899f34330f9b6a7c3001bb11f78aab5",
+  "work": "data/runtime/submissions/ocr_trial/cc120d8808da5b83ed345db6714a53f0a6534631545b63429a35f4d7721c41e3",
+  "reports": 134,
+  "facts": 8550,
+  "chunks": 26800,
+  "statuses": {
+    "verified": 6167,
+    "unverified": 1652,
+    "derived": 731
+  },
+  "changes": {
+    "company": "中国建筑",
+    "annualReports": [
+      2023,
+      2024,
+      2025
+    ],
+    "page": 13,
+    "newBindings": 12,
+    "coreVerified": 180,
+    "coreTotal": 180
+  }
+}

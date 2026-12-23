@@ -1,0 +1,17 @@
+{
+  "kind": "memory",
+  "run_id": "memory-v31",
+  "model": "deepseek-flash",
+  "embedding": "text-embedding-v4",
+  "version": "caaa851bfac89f33498e0c8c4569582214a048b45c05dc49a173090889202b6a",
+  "scorer_version": "3.1",
+  "version_label": "course-base-v1",
+  "source": "c7282a75a673b72bd02813cf6b5b8c4bd82831c7e1d28c8604bc38a743e6d4c5",
+  "scorer": "37f5ecef8e64dfb42a241cc70b75eea16b1e4606a6e8a9f2d8cc7259e9f8d3e3",
+  "dataset": "b4fba93d9d4bd1cd33aac167cd2edc1c48ae1293cd539d55770ee33f46fdd27d",
+  "total": 160,
+  "temperature": 0,
+  "max_tokens": 3072,
+  "thinking": false,
+  "started": "2026-12-15T11:29:25+00:00"
+}

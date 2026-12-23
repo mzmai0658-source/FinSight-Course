@@ -1,0 +1,17 @@
+{
+  "kind": "multi",
+  "run_id": "multi-v31",
+  "model": "deepseek-flash",
+  "embedding": "text-embedding-v4",
+  "version": "caaa851bfac89f33498e0c8c4569582214a048b45c05dc49a173090889202b6a",
+  "scorer_version": "3.1",
+  "version_label": "course-base-v1",
+  "source": "35c20f0f345656581134678e30b4982f1019731ae7e6510f7317bfdc2932203a",
+  "scorer": "37f5ecef8e64dfb42a241cc70b75eea16b1e4606a6e8a9f2d8cc7259e9f8d3e3",
+  "dataset": "bfddb651302fd522a2b11e39cb455f581b4cf5f07c97b0592bd76c1240b1dc7c",
+  "total": 80,
+  "temperature": 0,
+  "max_tokens": 3072,
+  "thinking": false,
+  "started": "2026-12-15T11:38:29+00:00"
+}

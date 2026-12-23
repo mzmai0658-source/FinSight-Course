@@ -1,0 +1,41 @@
+<svg width="1188" height="385" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="full" viewBox="0 0 1188 385">
+<rect width="1188" height="385" x="0" y="0" fill="#fff"></rect>
+<path d="M42 347.5L1170 347.5" fill="none" stroke="#dbdee4" class="zr8-cls-110"></path>
+<path d="M42 285.5L1170 285.5" fill="none" stroke="#dbdee4" class="zr8-cls-110"></path>
+<path d="M42 223.5L1170 223.5" fill="none" stroke="#dbdee4" class="zr8-cls-110"></path>
+<path d="M42 162.5L1170 162.5" fill="none" stroke="#dbdee4" class="zr8-cls-110"></path>
+<path d="M42 100.5L1170 100.5" fill="none" stroke="#dbdee4" class="zr8-cls-110"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" y="-6" transform="translate(42 85)" fill="#54555a">ms</text>
+<path d="M42 347.5L1170 347.5" fill="none" stroke="#54555a" stroke-linecap="round" class="zr8-cls-110"></path>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(34 347)" fill="#54555a">0</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(34 285.25)" fill="#54555a">0.01</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(34 223.5)" fill="#54555a">0.02</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(34 161.75)" fill="#54555a">0.03</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Microsoft YaHei;" transform="translate(34 100)" fill="#54555a">0.04</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" y="6" transform="translate(183 355)" fill="#54555a">V0</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" y="6" transform="translate(465 355)" fill="#54555a">V1</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" y="6" transform="translate(747 355)" fill="#54555a">V2</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Microsoft YaHei;" y="6" transform="translate(1029 355)" fill="#54555a">V3</text>
+<path d="M158 335.885L208 335.885L208 332.18L158 332.18ZM183 337.12L183 335.885M183 251.905L183 332.18M158 337.12L208 337.12M158 251.905L208 251.905M158 334.0325L208 334.0325" fill="#fff" stroke="#2456c1" class="zr8-cls-111"></path>
+<path d="M440 285.25L490 285.25L490 270.43L440 270.43ZM465 303.1575L465 285.25M465 192.625L465 270.43M440 303.1575L490 303.1575M440 192.625L490 192.625M440 276.605L490 276.605" fill="#fff" stroke="#2456c1" class="zr8-cls-111"></path>
+<path d="M722 288.955L772 288.955L772 270.43L722 270.43ZM747 298.2175L747 288.955M747 126.5525L747 270.43M722 298.2175L772 298.2175M722 126.5525L772 126.5525M722 275.9875L772 275.9875" fill="#fff" stroke="#2456c1" class="zr8-cls-111"></path>
+<path d="M1004 276.605L1054 276.605L1054 256.2275L1004 256.2275ZM1029 286.485L1029 276.605M1029 217.325L1029 256.2275M1004 286.485L1054 286.485M1004 217.325L1054 217.325M1004 269.195L1054 269.195" fill="#fff" stroke="#2456c1" class="zr8-cls-111"></path>
+<path d="M-5 -12.5l10 0l0 25l-10 0Z" transform="translate(594 69.5)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#b7b9be" stroke-width="0" class="zr8-cls-110"></path>
+<path d="M-5 -5l1183 0l0 51l-1183 0Z" transform="translate(5 5)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#3c3c41" stroke-width="0" class="zr8-cls-110"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:15px;font-family:Microsoft YaHei;font-weight:bold;" y="7.5" transform="translate(5 5)" fill="#14294a">耗时箱线图</text>
+<path d="M0 25l1173 0l0 16l-1173 0Z" transform="translate(5 5)" fill="none" class="zr8-cls-110"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:11px;font-family:Microsoft YaHei;" xml:space="preserve" y="33" transform="translate(5 5)" fill="#86878c">n=140 · course-base-v1 · 固定候选回放 · 2026/12/15 19:35:10</text>
+<style ><![CDATA[
+.zr8-cls-110:hover {
+pointer-events:none;
+}
+.zr8-cls-111:hover {
+cursor:pointer;
+fill:rgba(255,255,255,1);
+stroke-width:2;
+}
+
+]]>
+
+</style>
+</svg>
