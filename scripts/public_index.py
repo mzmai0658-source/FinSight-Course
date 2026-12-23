@@ -1,11 +1,9 @@
 """Load frozen, non-text vectors with page-aligned PDF passages into a new index."""
 from collections import Counter
-import hashlib
-import json
 import os
 import sys
-from public_assets import ROOT, STATE, load, sha, inside, CACHE, RELEASE
-from public_pages import DATA, LEVELS, write, sources, digest
+from public_assets import ROOT, STATE, load, CACHE
+from public_pages import DATA, LEVELS, write, sources
 
 sys.path.insert(0,str(ROOT))
 
@@ -122,7 +120,7 @@ def restore():
             if len(saved["ids"])!=len(batch):
                 raise ValueError("Missing public vector")
             for ident,metadata,vec in zip(saved["ids"],saved["metadatas"],saved["embeddings"]):
-                _,doc,num,_,_,slot=by_id[ident]
+                _,doc,num,_,_,_,slot=by_id[ident]
                 if metadata["page"]!=num or metadata["document_version"]!=idx["refs"][doc] or not np.allclose(vec,matrix[slot],rtol=1e-5,atol=1e-6):
                     raise ValueError("Index content differs")
         coverage=[dict(stock_code=catalog[k]["stock_code"],year=catalog[k]["year"],
