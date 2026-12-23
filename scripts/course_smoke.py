@@ -45,12 +45,16 @@ if "--resume" in sys.argv and output.is_file():
         raise ValueError("SSE question set changed")
     if len(summary) == 1:
         raise ValueError("Follow-up needs the original session")
-started_batch = time.monotonic()
-for position, (label, q) in enumerate(questions[len(summary) :]):
-    # Honor the portal's six questions per minute, even on very fast cache hits.
-    if position > 0 and position % 6 == 0:
-        time.sleep(max(0, 62 - (time.monotonic() - started_batch)))
-        started_batch = time.monotonic()
+from collections import deque
+
+# The API uses a sliding window. Count all previous starts, including the
+# second batch. Do not repeat a paid response if resuming after a 429.
+previous = deque(maxlen=6)
+if summary and len(summary) < len(questions):
+    time.sleep(max(0, 62 - (time.time() - output.stat().st_mtime)))
+for label, q in questions[len(summary) :]:
+    if len(previous) == 6:
+        time.sleep(max(0, 62 - (time.monotonic() - previous[0])))
     if label != "followup":
         uid = client.post(url + "/chat/sessions").json()["data"]["sessionUid"]
     token = str(uuid.uuid4())
@@ -58,6 +62,7 @@ for position, (label, q) in enumerate(questions[len(summary) :]):
     result = {}
     live = []
     cancelled = False
+    previous.append(time.monotonic())
     with client.post(
         url + "/chat/stream",
         json=dict(sessionUid=uid, clientRequestId=token, question=q),

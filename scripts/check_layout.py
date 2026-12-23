@@ -29,7 +29,8 @@ suites = {
 
 
 env = dotenv_values(".env")
-BASE = "http://127.0.0.1:5210"
+BASE = "http://127.0.0.1:" + str(int(env.get("COURSE_UI_PORT") or 5210))
+REPORT = Path(".runtime/public" if env.get("PUBLIC_INSTALL_ID") else "results")
 out = Path(".runtime/views")
 out.mkdir(exist_ok=True)
 with sync_playwright() as p:
@@ -153,7 +154,7 @@ with sync_playwright() as p:
                         assert download.value.suggested_filename.startswith(
                             current["id"] + "-"
                         )
-                        target = Path("results/charts-v31")
+                        target = (REPORT / "charts-v31")
                         target.mkdir(exist_ok=True)
                         download.value.save_as(
                             target / download.value.suggested_filename
@@ -161,7 +162,7 @@ with sync_playwright() as p:
                 page.set_viewport_size({"width": 390, "height": 844})
                 check(chart)
                 page.set_viewport_size({"width": 1366, "height": 768})
-    Path("results/layout-v31.json").write_text(
+    (REPORT / "layout-v31.json").write_text(
         json.dumps(dict(visits=visits, errors=errors), ensure_ascii=False, indent=2),
         "utf8",
     )
