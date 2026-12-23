@@ -17,6 +17,7 @@ if ($env:DB_PASSWORD -cne $env:MYSQL_PASSWORD) { throw "DB_PASSWORD must match M
 $logs = Join-Path $Root ".runtime\logs"
 $python = Join-Path $Root ".venv\Scripts\python.exe"
 $frontend = Join-Path $Root "frontend"
+$uiPort = if ($env:COURSE_UI_PORT) { [int]$env:COURSE_UI_PORT } else { 5210 }
 $java = if ($env:JAVA_HOME) { Join-Path $env:JAVA_HOME "bin\java.exe" } else { (Get-Command java.exe).Source }
 $jar = Get-Item -LiteralPath (Join-Path $Root "backend-java\target\finsight-api-3.1.0.jar") -ErrorAction SilentlyContinue
 if (-not $jar) { throw "Package backend-java first." }
@@ -65,5 +66,9 @@ if (-not (Test-CourseQueues)) {
 }
 Start-CourseComponent "course-agent" $Root $python @("-m","uvicorn","src.api.main:app","--host","127.0.0.1","--port",$env:API_PORT) $env:API_PORT "/api/health" '"knowledge_base"'
 Start-CourseComponent "course-api" $Root $java @("-jar","backend-java/target/$($jar.Name)","--server.address=127.0.0.1") $env:SERVER_PORT "/actuator/health" '"status"\s*:\s*"UP"'
-Start-CourseComponent "course-ui" $frontend (Get-Command node.exe).Source @("node_modules/vite/bin/vite.js","--host","127.0.0.1","--port","5210","--strictPort") 5210 "/" "FinSight"
-Write-Output "Open http://127.0.0.1:5210/experiments"
+# Keep service credentials out of Vite and its plugins.
+foreach ($key in @("LLM_API_KEY","DASHSCOPE_API_KEY","ADMIN_PASSWORD","JWT_SECRET","INTERNAL_API_TOKEN","DB_PASSWORD","SQL_DB_PASSWORD","MYSQL_PASSWORD","RABBITMQ_PASSWORD","REDIS_PASSWORD","PADDLEOCR_API_TOKEN","RABBITMQ_ERLANG_COOKIE","ERL_FLAGS")) {
+    [Environment]::SetEnvironmentVariable($key, $null, "Process")
+}
+Start-CourseComponent "course-ui" $frontend (Get-Command node.exe).Source @("node_modules/vite/bin/vite.js","--host","127.0.0.1","--port","$uiPort","--strictPort") $uiPort "/" "FinSight"
+Write-Output "Open http://127.0.0.1:$uiPort/experiments"

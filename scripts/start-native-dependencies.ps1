@@ -1,4 +1,4 @@
-﻿param([string]$EnvFile = ".env")
+param([string]$EnvFile = ".env")
 $ErrorActionPreference = "Stop"
 $Root = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
 . (Join-Path $PSScriptRoot "Load-Env.ps1") -EnvFile $EnvFile -Override
@@ -28,8 +28,8 @@ $rabbitDirectory = Get-ChildItem -LiteralPath (Join-Path $Runtime "native\rabbit
 if (-not $rabbitDirectory -or -not (Test-Path -LiteralPath (Join-Path $env:ERLANG_HOME "bin\erl.exe"))) { throw "Native Erlang and RabbitMQ packages must be prepared first" }
 $env:RABBITMQ_BASE = Join-Path $Runtime "rabbitmq"
 New-Item -ItemType Directory -Force -Path $env:RABBITMQ_BASE | Out-Null
-$env:RABBITMQ_NODENAME = "finsight_course@localhost"
-$env:RABBITMQ_DIST_PORT = "25678"
+$env:RABBITMQ_NODENAME = if ($env:COURSE_RABBIT_NAME) { $env:COURSE_RABBIT_NAME } else { "finsight_course@localhost" }
+$env:RABBITMQ_DIST_PORT = if ($env:COURSE_DIST_PORT) { $env:COURSE_DIST_PORT } else { "25678" }
 $env:RABBITMQ_CONFIG_FILE = Join-Path $env:RABBITMQ_BASE "rabbitmq"
 $cookieFile = Join-Path $env:RABBITMQ_BASE "node.cookie"
 if (-not (Test-Path -LiteralPath $cookieFile)) {
