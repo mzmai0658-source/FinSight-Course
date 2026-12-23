@@ -1,8 +1,8 @@
-# FinSight Course v3.1.1 · 财报分析智能体
+# FinSight Course v3.1.2 · 财报分析智能体
 
 FinSight 用 DeepSeek Flash 和 LangGraph 拆解财报问题，用 SQL 和计算工具核对数值，再把结论连回财报原件的物理页。课程实验比较了直接问答、RAG、结构化工具和完整智能体。BERT 意图分类器、快速路由和多智能体保留为独立实验。
 
-[下载 v3.1.1](https://github.com/mzmai0658-source/FinSight-Course/releases/tag/v3.1.1) · [数据和三套权重](https://github.com/mzmai0658-source/FinSight-Course/releases/tag/course-assets-v1) · [复现说明与实测记录](docs/REPRODUCTION.md) · [实验结果与局限](docs/COURSE-3.1.md)
+[下载 v3.1.2](https://github.com/mzmai0658-source/FinSight-Course/releases/tag/v3.1.2) · [数据和三套权重](https://github.com/mzmai0658-source/FinSight-Course/releases/tag/course-assets-v1) · [复现说明与实测记录](docs/REPRODUCTION.md) · [实验结果与局限](docs/COURSE-3.1.md)
 
 ## 选择运行方式
 
@@ -16,17 +16,19 @@ FinSight 用 DeepSeek Flash 和 LangGraph 拆解财报问题，用 SQL 和计算
 ## Windows 一键部署
 
 1. 使用 Windows x64，准备 Python 3.11 x64、Node.js 20 或更高版本、JDK 17 或更高版本、Maven 3.9、MySQL Server 8.4 或更高版本与 `redis-server.exe`。将 `py` 或 `python`、`node`、`npm`、`java`、`mvn` 和 `redis-server` 加入 PATH。MySQL 可使用标准安装目录，或设置 `FINSIGHT_MYSQLD` 指向 `mysqld.exe`。仅恢复数据和模型只需要 Python。无需 CUDA。建议预留 15 GB 可用磁盘空间。
-2. 下载 [FinSight-Course-v3.1.1.zip](https://github.com/mzmai0658-source/FinSight-Course/releases/download/v3.1.1/FinSight-Course-v3.1.1.zip) 并解压至不含空格的短英文路径，或在 PowerShell 执行以下命令。使用新目录，保留自动生成的配置。**不要预先把 `.env.example` 复制成 `.env`。**
+2. 下载 [FinSight-Course-v3.1.2.zip](https://github.com/mzmai0658-source/FinSight-Course/releases/download/v3.1.2/FinSight-Course-v3.1.2.zip) 并解压至不含空格的短英文路径，或在 PowerShell 执行以下命令。使用新目录，保留自动生成的配置。**不要预先把 `.env.example` 复制成 `.env`。**
 3. 在项目根目录双击 `Start-FinSight.cmd`，或用下面的命令启动。完成后在根目录生成的 `.env` 中查找 `ADMIN_USERNAME` 和 `ADMIN_PASSWORD`。每次新安装都会生成独立密码。
 
 ```powershell
-git clone --branch v3.1.1 --depth 1 https://github.com/mzmai0658-source/FinSight-Course.git D:\FinSight
+git clone --branch v3.1.2 --depth 1 https://github.com/mzmai0658-source/FinSight-Course.git D:\FinSight
 Set-Location D:\FinSight
 py -3.11 scripts\verify_download.py
 .\Start-FinSight.cmd
 ```
 
-默认打开 [登录页](http://127.0.0.1:25210/login)、[公司数据](http://127.0.0.1:25210/market)、[资料库](http://127.0.0.1:25210/reports)、[实验中心](http://127.0.0.1:25210/experiments) 或 [工作台](http://127.0.0.1:25210/workspace)。安装会创建本目录专用的 Python 环境、MySQL 数据目录、Chroma 索引及本机服务。首次需要从 GitHub、巨潮资讯和软件源下载资源，之后再次运行可复用已完成步骤。
+**关闭服务** 请先结束正在进行的问答和实验，再双击 `Stop-FinSight.cmd`。脚本检查进程归属后关停本目录的服务，保留本机数据。
+
+启动后可打开 [登录页](http://127.0.0.1:25210/login)、[公司数据](http://127.0.0.1:25210/market)、[资料库](http://127.0.0.1:25210/reports)、[实验中心](http://127.0.0.1:25210/experiments) 或 [工作台](http://127.0.0.1:25210/workspace)。安装会创建本目录专用的 Python 环境、MySQL 数据目录、Chroma 索引及本机服务。首次需要从 GitHub、巨潮资讯和软件源下载资源，之后再次运行可复用已完成步骤。
 
 ## 启用真实问答
 

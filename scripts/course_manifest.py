@@ -29,6 +29,7 @@ ROOTS = (
 )
 TOP = (
     "Start-FinSight.cmd",
+    "Stop-FinSight.cmd",
     ".env.example",
     ".env.demo.example",
     ".gitattributes",

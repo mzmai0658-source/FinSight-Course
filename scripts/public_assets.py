@@ -47,7 +47,7 @@ def download(url, dest, expected, size=None, *, source=None, ceiling=150_000_000
                 shutil.copyfile(source, tmp)
             else:
                 start = tmp.stat().st_size if tmp.exists() else 0
-                headers = {"User-Agent": "FinSight-Course-Reproduction/3.1.1"}
+                headers = {"User-Agent": "FinSight-Course-Reproduction/3.1.2"}
                 if start:
                     headers["Range"] = f"bytes={start}-"
                 req = urllib.request.Request(url, headers=headers)
