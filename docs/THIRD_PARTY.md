@@ -9,7 +9,7 @@
 | DeepSeek 云端服务 | 配置模型 `deepseek-flash`。服务端版本由服务方维护 | 服务及账号条款需使用者核对。不在此声明托管权重许可证 | 统一承担规划、解释、审核、标题与其他生成任务，通过 httpx 调用 | 使用者准备私有 API 密钥并核对费用、服务和数据处理条款。不分发服务端权重，不报价。缺配置或失败不回退本地模型 |
 | 百炼云端向量 | `text-embedding-v4`，1024维 | 云端服务及账号条款另行适用，不分发服务端权重 | 通过HTTP生成document/query向量，本地Chroma保存 | 同一索引固定模型、维度与算法指纹。私有密钥不进入持久化的向量函数配置 |
 | [BAAI/bge-small-zh-v1.5](https://huggingface.co/BAAI/bge-small-zh-v1.5) | v1.5 | MIT | 旧索引兼容模式，新库不加载BGE权重 | 权重不入仓库。保留模型卡与MIT归属，不能作为云端失败回退 |
-| [PaddleOCR / PaddleOCR-VL](https://github.com/PaddlePaddle/PaddleOCR) | `PaddleOCR-VL-1.6` | Apache-2.0。托管服务条款另行适用 | 新120份原件重新提交识别，保存JSON、MD和远端作业号。只续用本轮已完成作业 | 凭据仅在私有配置。账号额度需按实际服务核对，不分发模型权重 |
+| [PaddleOCR / PaddleOCR-VL](https://github.com/PaddlePaddle/PaddleOCR) | `PaddleOCR-VL-1.6` | Apache-2.0。托管服务条款另行适用 | 历史数据处理使用该服务。公开部署读取原件和已冻结的向量，不会提交新 OCR 任务 | 凭据仅在私有配置。账号额度需按实际服务核对，不分发模型权重 |
 | MySQL Server | 9.3.0（既有环境记录） | GPL-2.0 | 外部财务数据与业务数据库 | 用户自行安装。本项目通过标准网络协议访问 |
 | Redis | 本机验收使用 5.0.14.1 | BSD-3-Clause | 外部缓存、配额、热点与 UV | 用户自行安装。不随仓库再分发 |
 | RabbitMQ | 本机验收使用 4.3.6 | MPL-2.0 | 外部异步任务、发布确认与死信队列 | 用户自行安装。修改其 MPL 文件时需遵循文件级义务 |
@@ -100,8 +100,8 @@ Maven 传递依赖不在本表逐项展开，解析版本可由 `mvn dependency:
 
 ## 课程模型与数据
 
-本地意图分类器基于 [Google 中文 BERT](https://huggingface.co/google-bert/bert-base-chinese) 微调。预训练权重按上游模型卡标注的 Apache-2.0 使用。训练使用 PyTorch、Transformers 与 scikit-learn。模型和训练记录在本机保存。
+本地意图分类器基于 [Google 中文 BERT](https://huggingface.co/google-bert/bert-base-chinese) 微调。预训练权重按上游模型卡标注的 Apache-2.0 使用。训练使用 PyTorch、Transformers 与 scikit-learn。[三个微调检查点](https://github.com/mzmai0658-source/FinSight-Course/releases/tag/course-assets-v1) 单独分发，含分词器、模型配置、训练记录、改动说明与 Apache-2.0 许可。上游版本见 [Google BERT 固定快照](https://huggingface.co/google-bert/bert-base-chinese/tree/8f23c25b06e129b6c986331a13d8d025a92cf0ea)。
 
-云端生成、文本嵌入和 OCR 的服务条款分别适用。真实公司资料的原件来自[巨潮资讯](https://www.cninfo.com.cn/new/index)等公开披露渠道。单份来源、物理页数和摘要见课程数据清单。来源文件、提取文本、向量和训练权重均留在本机。合成样例只用于离线回归。
+云端生成、文本嵌入和 OCR 的服务条款分别适用。真实公司资料的原件来自[巨潮资讯](https://www.cninfo.com.cn/new/index)等公开披露渠道。单份来源、物理页数和摘要见[披露清单](../datasets/disclosures-134.json)。安装器从原始站点下载报告。结构化财务事实、证据坐标、查询特征与数值向量单独提供，未再分发完整 PDF、OCR 全文或云端模型权重。使用者应按来源网站和所用服务的条款处理本地文件。合成样例只用于离线回归。
 
 项目原始代码的 Apache-2.0 许可及 PyMuPDF 等依赖的说明见根目录 LICENSE 和 NOTICE。请同时保留上游相应通知及许可证。

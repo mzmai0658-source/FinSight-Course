@@ -1,5 +1,7 @@
 # 部署与数据恢复
 
+> **GitHub 公开版 v3.1.1** 请先读[公开版复现指南](REPRODUCTION.md)，从空目录运行根目录的 `Start-FinSight.cmd`，默认地址为 [127.0.0.1:25210](http://127.0.0.1:25210)。脚本会创建本机专用配置、数据库和索引。下文保留 v3.1 原开发环境的端口、私有快照及维护步骤，请勿混用。
+
 ## 已配置主机
 
 在 PowerShell 中进入 `D:\FinSight-Course`。当前系统使用 Windows x64、Python 3.11、Node.js、Maven、JDK 23（项目目标 Java 17）和本机 MySQL。启动前确认 MySQL 正在运行。
@@ -118,4 +120,4 @@ py -3.11 -m venv .runtime/browser
 .\.venv\Scripts\python.exe scripts/course_results.py v31 v30
 ```
 
-源码包含模型训练与推理程序，三套权重单独留在 `results/bert`，摘要见 `results/bert/weights.json`。在全新目录可将两份导出包合并查看结果。若需要完整问答与训练推理，另行恢复授权快照、配置私有参数并使用本机权重或重新训练。结果包用于查阅，复核重算与同批次继续运行必须使用完整的内部记录。
+公开数据和三个种子的 BERT 权重通过 [GitHub Releases](https://github.com/mzmai0658-source/FinSight-Course/releases/tag/course-assets-v1) 单独分发。校验摘要见 `results/bert/weights.json`。原开发环境需要完整内部记录才能继续原批次。公开版可按[复现指南](REPRODUCTION.md)检查原件、复算检索和分类，并在新批次运行实验。

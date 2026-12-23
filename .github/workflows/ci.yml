@@ -18,6 +18,8 @@ jobs:
           python-version: "3.11"
       - name: Check release contents
         run: python scripts/check_release.py
+      - name: Verify file and result checksums
+        run: python scripts/verify_download.py
 
   python:
     runs-on: ubuntu-latest
